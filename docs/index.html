@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De onde vêm os profissionais das big techs e fintechs no Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0D2619; --card:#123222; --line:#1f4a33; --lime:#C5F03A; --txt:#E8F1EA; --mut:#8FA898; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.55 Montserrat, system-ui, sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
+  h1 { font-size:clamp(26px,5vw,40px); line-height:1.1; margin:0 0 12px; font-weight:800; }
+  h1 em { color:var(--lime); font-style:normal; }
+  h2 { font-size:18px; margin:40px 0 12px; }
+  p.lead { color:var(--mut); max-width:640px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:16px 0; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  .tabs button { background:transparent; color:var(--txt); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
+  .tabs button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
+  .row { display:grid; grid-template-columns:110px 1fr 70px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
+  .bar { height:16px; border-radius:4px; background:var(--lime); }
+  .bar.priv { background:var(--mut); }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--mut); font-weight:600; }
+  .legend { font-size:12px; color:var(--mut); margin-top:8px; }
+  .legend span { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 12px; vertical-align:middle; }
+  .status { border-left:4px solid var(--lime); }
+  ul.lim li { margin:6px 0; color:var(--mut); }
+  a { color:var(--lime); }
+  footer { margin-top:48px; font-size:12px; color:var(--mut); }
+</style>
+</head>
+<body>
+<main>
+  <h1>De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil</h1>
+  <p class="lead">Contagem agregada de quantos profissionais de cada empresa no Brasil estudaram em cada universidade, segundo as páginas públicas do LinkedIn. Mostramos o número bruto e o número ajustado pelo tamanho da universidade.</p>
+
+  <div id="app"><div class="card">Carregando…</div></div>
+
+  <h2>Limites do estudo</h2>
+  <ul class="lim">
+    <li>Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem em que ano.</li>
+    <li>Só entra quem tem perfil no LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.</li>
+    <li>O LinkedIn mostra só as escolas com mais gente em cada empresa. Universidade que não aparece fica como "sem dado", nunca como zero.</li>
+    <li>Uma pessoa com duas formações conta para as duas universidades.</li>
+    <li>Só números totais. Nenhum nome ou perfil individual foi coletado.</li>
+  </ul>
+
+  <footer>Código e dados abertos em <a href="https://github.com/tavarestn/universidades-tech">github.com/tavarestn/universidades-tech</a>. Licença MIT (código) e CC BY 4.0 (dados).</footer>
+</main>
+<script>
+const fmt = (n, d = 0) => n == null || isNaN(n) ? "sem dado" : Number(n).toLocaleString("pt-BR", { maximumFractionDigits: d, minimumFractionDigits: d });
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function bars(rows, campo, dec) {
+  const r = rows.filter(x => x[campo] != null).sort((a, b) => b[campo] - a[campo]).slice(0, 15);
+  if (!r.length) return "<p>Sem dados para esta visão.</p>";
+  const max = r[0][campo];
+  return r.map(x => `<div class="row"><b>${esc(x.sigla)}</b><div class="bar ${x.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(2, 100 * x[campo] / max)}%"></div><div class="num">${fmt(x[campo], dec)}</div></div>`).join("") +
+    `<div class="legend"><span style="background:var(--lime)"></span>pública<span style="background:var(--mut)"></span>privada</div>`;
+}
+
+function render(d) {
+  const app = document.getElementById("app");
+  if (d.status !== "ok") {
+    app.innerHTML = `<div class="card status"><b>Coleta em andamento.</b><br>Os números ainda estão sendo levantados. Esta página atualiza sozinha quando os dados entrarem no repositório.</div>`;
+    return;
+  }
+  const visoes = { geral: d.ranking_geral, ...d.ranking_por_categoria };
+  const nomes = { geral: "Todas", ...d.categorias };
+  let visao = "geral", campo = "profissionais";
+  app.innerHTML = `
+    <div class="card">
+      <div class="tabs" id="cats">${Object.keys(nomes).map(k => `<button data-k="${k}">${esc(nomes[k])}</button>`).join("")}</div>
+      <div class="tabs" id="campos"><button data-c="profissionais">Número total</button><button data-c="por_mil_ex_alunos">A cada mil ex-alunos</button></div>
+      <div id="chart"></div>
+    </div>
+    <h2>Quanto cada empresa depende de poucas universidades</h2>
+    <div class="card"><table><thead><tr><th>Empresa</th><th>5 universidades com mais gente</th><th class="num">% da empresa</th><th class="num">% públicas*</th></tr></thead><tbody>
+    ${d.concentracao.map(c => `<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades)}</td><td class="num">${fmt(c.pct_top5, 1)}</td><td class="num">${fmt(c.pct_publicas_listadas, 0)}</td></tr>`).join("")}
+    </tbody></table><div class="legend">* entre as universidades que apareceram na lista da empresa.</div></div>
+    <h2>Públicas x privadas por tipo de empresa</h2>
+    <div class="card">${d.publica_vs_privada.map(p => `<div class="row"><b>${esc(d.categorias[p.categoria] || p.categoria)}</b><div class="bar" style="width:${p.pct_publica}%"></div><div class="num">${fmt(p.pct_publica, 0)}%</div></div>`).join("")}
+    <div class="legend">Fatia dos profissionais listados que veio de universidade pública.</div></div>
+    <p class="legend">Dados coletados até ${esc(d.gerado_em)} · ${fmt(d.linhas_coletadas)} combinações empresa e universidade.</p>`;
+  const draw = () => {
+    document.querySelectorAll("#cats button").forEach(b => b.classList.toggle("on", b.dataset.k === visao));
+    document.querySelectorAll("#campos button").forEach(b => b.classList.toggle("on", b.dataset.c === campo));
+    document.getElementById("chart").innerHTML = bars(visoes[visao], campo, campo === "profissionais" ? 0 : 1);
+  };
+  document.getElementById("cats").onclick = e => { if (e.target.dataset.k) { visao = e.target.dataset.k; draw(); } };
+  document.getElementById("campos").onclick = e => { if (e.target.dataset.c) { campo = e.target.dataset.c; draw(); } };
+  draw();
+}
+
+fetch("data/resultados.json", { cache: "no-store" }).then(r => r.json()).then(render)
+  .catch(() => { document.getElementById("app").innerHTML = `<div class="card">Não foi possível carregar os dados.</div>`; });
+</script>
+</body>
+</html>

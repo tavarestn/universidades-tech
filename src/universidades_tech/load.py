@@ -22,8 +22,17 @@ def load(data_dir: str | Path) -> dict[str, pd.DataFrame]:
     coleta = pd.read_csv(d / "coleta.csv", dtype={"funcionarios_formados": "Float64"})
     aliases = pd.read_csv(d / "aliases.csv")
     validate(unis, emps, coleta)
+    coleta = remove_nao_universidades(coleta, d / "nao_universidades.csv")
     coleta = resolve_universidades(coleta, aliases, unis)
     return {"universidades": unis, "empresas": emps, "coleta": coleta}
+
+
+def remove_nao_universidades(coleta: pd.DataFrame, arquivo: Path) -> pd.DataFrame:
+    """Tira da coleta instituições que o LinkedIn lista em 'Onde estudaram' mas não são universidades."""
+    if not arquivo.exists():
+        return coleta
+    fora = {_norm(n) for n in pd.read_csv(arquivo)["nome_no_linkedin"]}
+    return coleta[~coleta["universidade"].map(_norm).isin(fora)].reset_index(drop=True)
 
 
 def validate(unis: pd.DataFrame, emps: pd.DataFrame, coleta: pd.DataFrame) -> None:

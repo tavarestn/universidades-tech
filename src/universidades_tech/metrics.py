@@ -5,6 +5,8 @@ Regra de ouro: universidade que não apareceu na lista de uma empresa é DESCONH
 """
 from __future__ import annotations
 
+import json
+
 import pandas as pd
 
 
@@ -61,3 +63,46 @@ def publica_vs_privada(b: pd.DataFrame) -> pd.DataFrame:
     p = x.pivot_table(index="categoria", columns="tipo", values="funcionarios_formados", aggfunc="sum").fillna(0)
     p["pct_publica"] = 100 * p.get("publica", 0) / (p.get("publica", 0) + p.get("privada", 0))
     return p.reset_index()
+
+
+def curiosidades(b: pd.DataFrame, dados: dict[str, pd.DataFrame]) -> dict:
+    """Números-chave para as curiosidades da página. Tudo calculado, nada digitado à mão."""
+    n_emp = int(b["empresa"].nunique())
+    est = b[~b["sigla"].str.startswith("OUTRA")]
+    por_uni = est.groupby("sigla")["empresa"].nunique().sort_values(ascending=False)
+    sem_top5 = sorted(set(dados["universidades"]["sigla"]) - set(por_uni.index))
+    # maior dependência de uma única instituição em uma empresa
+    i = b["pct_da_empresa"].idxmax()
+    local = b.loc[i]
+    # célula empresa x universidade (do estudo) com maior taxa por mil ex-alunos
+    j = est["por_mil_ex_alunos"].idxmax()
+    celula = est.loc[j]
+    outras = (
+        b[b["sigla"].str.startswith("OUTRA")]
+        .assign(nome=lambda x: x["sigla"].str.replace("OUTRA: ", "", regex=False))
+        .groupby("nome", as_index=False)
+        .agg(profissionais=("funcionarios_formados", "sum"), empresas=("empresa", "nunique"))
+        .sort_values("profissionais", ascending=False)
+    )
+    sem_publica = [
+        e for e, g in b.groupby("empresa") if not (g["tipo"] == "publica").any()
+    ]
+    unis = dados["universidades"].set_index("sigla")["ex_alunos_linkedin"].dropna()
+    return {
+        "n_empresas": n_emp,
+        "n_universidades_estudo": int(len(dados["universidades"])),
+        "n_universidades_no_top5": int(len(por_uni)),
+        "empresas_por_universidade": {k: int(v) for k, v in por_uni.items()},
+        "sem_top5": sem_top5,
+        "dependencia_maxima": {
+            "empresa": local["empresa"], "instituicao": str(local["sigla"]).replace("OUTRA: ", ""),
+            "pct": float(local["pct_da_empresa"]),
+        },
+        "celula_maior_taxa": {
+            "empresa": celula["empresa"], "sigla": celula["sigla"], "por_mil": float(celula["por_mil_ex_alunos"]),
+        },
+        "outras_top": json.loads(outras.head(10).to_json(orient="records", force_ascii=False)),
+        "empresas_sem_publica_no_top5": sem_publica,
+        "maior_universidade": {"sigla": unis.idxmax(), "ex_alunos": float(unis.max())},
+        "menor_universidade": {"sigla": unis.idxmin(), "ex_alunos": float(unis.min())},
+    }

@@ -65,6 +65,8 @@ def main():
     resultado["publica_vs_privada"] = _records(metrics.publica_vs_privada(b))
     resultado["categorias"] = CATS
     resultado["empresas"] = _records(dados["empresas"][["empresa", "categoria", "funcionarios_brasil_linkedin"]])
+    resultado["curiosidades"] = metrics.curiosidades(b, dados)
+    resultado["universidades"] = _records(dados["universidades"][["sigla", "nome", "tipo", "uf", "ex_alunos_linkedin"]])
     resultado["base"] = _records(b[["empresa", "categoria", "sigla", "tipo", "funcionarios_formados", "pct_da_empresa", "por_mil_ex_alunos"]])
     (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
 

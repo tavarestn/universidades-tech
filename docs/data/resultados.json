@@ -1,6 +1,6 @@
 {
   "gerado_em": "2026-12-29",
-  "linhas_coletadas": 140,
+  "linhas_coletadas": 136,
   "status": "ok",
   "ranking_geral": [
     {
@@ -92,6 +92,17 @@
       "rank_ajustado": 3
     },
     {
+      "sigla": "PUCMINAS",
+      "nome": "Pontifícia Universidade Católica de Minas Gerais",
+      "tipo": "privada",
+      "profissionais": 1502.0,
+      "empresas_com_dado": 2,
+      "ex_alunos_linkedin": 261847.0,
+      "por_mil_ex_alunos": 5.7361741781,
+      "rank_bruto": 9,
+      "rank_ajustado": 11
+    },
+    {
       "sigla": "UFMG",
       "nome": "Universidade Federal de Minas Gerais",
       "tipo": "publica",
@@ -99,7 +110,7 @@
       "empresas_com_dado": 3,
       "ex_alunos_linkedin": 145182.0,
       "por_mil_ex_alunos": 5.8616081883,
-      "rank_bruto": 9,
+      "rank_bruto": 10,
       "rank_ajustado": 10
     },
     {
@@ -110,8 +121,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 126035.0,
       "por_mil_ex_alunos": 3.657714127,
-      "rank_bruto": 10,
-      "rank_ajustado": 11
+      "rank_bruto": 11,
+      "rank_ajustado": 12
     },
     {
       "sigla": "PUCRS",
@@ -121,8 +132,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 222851.0,
       "por_mil_ex_alunos": 1.8173577861,
-      "rank_bruto": 11,
-      "rank_ajustado": 12
+      "rank_bruto": 12,
+      "rank_ajustado": 13
     },
     {
       "sigla": "INSPER",
@@ -132,7 +143,7 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 49606.0,
       "por_mil_ex_alunos": 7.882111035,
-      "rank_bruto": 12,
+      "rank_bruto": 13,
       "rank_ajustado": 8
     },
     {
@@ -143,8 +154,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 156702.0,
       "por_mil_ex_alunos": 1.7613048972,
-      "rank_bruto": 13,
-      "rank_ajustado": 13
+      "rank_bruto": 14,
+      "rank_ajustado": 14
     },
     {
       "sigla": "UFPR",
@@ -154,8 +165,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 124145.0,
       "por_mil_ex_alunos": 1.055217689,
-      "rank_bruto": 14,
-      "rank_ajustado": 14
+      "rank_bruto": 15,
+      "rank_ajustado": 15
     },
     {
       "sigla": "PUCRIO",
@@ -165,8 +176,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 102777.0,
       "por_mil_ex_alunos": 0.6421670218,
-      "rank_bruto": 15,
-      "rank_ajustado": 15
+      "rank_bruto": 16,
+      "rank_ajustado": 16
     },
     {
       "sigla": "UTFPR",
@@ -176,8 +187,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 89313.0,
       "por_mil_ex_alunos": 0.6158118079,
-      "rank_bruto": 16,
-      "rank_ajustado": 16
+      "rank_bruto": 17,
+      "rank_ajustado": 17
     },
     {
       "sigla": "PUCSP",
@@ -187,8 +198,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 131595.0,
       "por_mil_ex_alunos": 0.3115619894,
-      "rank_bruto": 17,
-      "rank_ajustado": 18
+      "rank_bruto": 18,
+      "rank_ajustado": 19
     },
     {
       "sigla": "UFRJ",
@@ -198,8 +209,8 @@
       "empresas_com_dado": 1,
       "ex_alunos_linkedin": 114001.0,
       "por_mil_ex_alunos": 0.359645968,
-      "rank_bruto": 17,
-      "rank_ajustado": 17
+      "rank_bruto": 18,
+      "rank_ajustado": 18
     }
   ],
   "ranking_por_categoria": {
@@ -394,6 +405,17 @@
         "rank_ajustado": 7
       },
       {
+        "sigla": "PUCMINAS",
+        "nome": "Pontifícia Universidade Católica de Minas Gerais",
+        "tipo": "privada",
+        "profissionais": 349.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 261847.0,
+        "por_mil_ex_alunos": 1.3328394062,
+        "rank_bruto": 7,
+        "rank_ajustado": 8
+      },
+      {
         "sigla": "FIAP",
         "nome": "FIAP",
         "tipo": "privada",
@@ -401,7 +423,7 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 75913.0,
         "por_mil_ex_alunos": 4.4392923478,
-        "rank_bruto": 7,
+        "rank_bruto": 8,
         "rank_ajustado": 2
       },
       {
@@ -412,8 +434,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 145182.0,
         "por_mil_ex_alunos": 1.1296166191,
-        "rank_bruto": 8,
-        "rank_ajustado": 8
+        "rank_bruto": 9,
+        "rank_ajustado": 9
       },
       {
         "sigla": "PUCRIO",
@@ -423,8 +445,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 102777.0,
         "por_mil_ex_alunos": 0.6421670218,
-        "rank_bruto": 9,
-        "rank_ajustado": 9
+        "rank_bruto": 10,
+        "rank_ajustado": 10
       },
       {
         "sigla": "UFRJ",
@@ -434,8 +456,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 114001.0,
         "por_mil_ex_alunos": 0.359645968,
-        "rank_bruto": 10,
-        "rank_ajustado": 10
+        "rank_bruto": 11,
+        "rank_ajustado": 11
       }
     ],
     "fintech": [
@@ -459,7 +481,7 @@
         "ex_alunos_linkedin": 1279236.0,
         "por_mil_ex_alunos": 1.8354705465,
         "rank_bruto": 2,
-        "rank_ajustado": 9
+        "rank_ajustado": 10
       },
       {
         "sigla": "UNIP",
@@ -470,7 +492,7 @@
         "ex_alunos_linkedin": 963196.0,
         "por_mil_ex_alunos": 2.047350695,
         "rank_bruto": 3,
-        "rank_ajustado": 8
+        "rank_ajustado": 9
       },
       {
         "sigla": "USP",
@@ -492,7 +514,7 @@
         "ex_alunos_linkedin": 454208.0,
         "por_mil_ex_alunos": 3.2430076088,
         "rank_bruto": 5,
-        "rank_ajustado": 7
+        "rank_ajustado": 8
       },
       {
         "sigla": "MACKENZIE",
@@ -506,6 +528,17 @@
         "rank_ajustado": 3
       },
       {
+        "sigla": "PUCMINAS",
+        "nome": "Pontifícia Universidade Católica de Minas Gerais",
+        "tipo": "privada",
+        "profissionais": 1153.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 261847.0,
+        "por_mil_ex_alunos": 4.4033347718,
+        "rank_bruto": 7,
+        "rank_ajustado": 6
+      },
+      {
         "sigla": "FIAP",
         "nome": "FIAP",
         "tipo": "privada",
@@ -513,7 +546,7 @@
         "empresas_com_dado": 3,
         "ex_alunos_linkedin": 75913.0,
         "por_mil_ex_alunos": 12.896341865,
-        "rank_bruto": 7,
+        "rank_bruto": 8,
         "rank_ajustado": 1
       },
       {
@@ -524,8 +557,8 @@
         "empresas_com_dado": 3,
         "ex_alunos_linkedin": 835100.0,
         "por_mil_ex_alunos": 1.1148365465,
-        "rank_bruto": 8,
-        "rank_ajustado": 11
+        "rank_bruto": 9,
+        "rank_ajustado": 12
       },
       {
         "sigla": "UFMG",
@@ -535,8 +568,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 145182.0,
         "por_mil_ex_alunos": 3.6850298246,
-        "rank_bruto": 9,
-        "rank_ajustado": 6
+        "rank_bruto": 10,
+        "rank_ajustado": 7
       },
       {
         "sigla": "INSPER",
@@ -546,7 +579,7 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 49606.0,
         "por_mil_ex_alunos": 7.882111035,
-        "rank_bruto": 10,
+        "rank_bruto": 11,
         "rank_ajustado": 2
       },
       {
@@ -557,8 +590,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 156702.0,
         "por_mil_ex_alunos": 1.7613048972,
-        "rank_bruto": 11,
-        "rank_ajustado": 10
+        "rank_bruto": 12,
+        "rank_ajustado": 11
       },
       {
         "sigla": "UFPR",
@@ -568,8 +601,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 124145.0,
         "por_mil_ex_alunos": 1.055217689,
-        "rank_bruto": 12,
-        "rank_ajustado": 12
+        "rank_bruto": 13,
+        "rank_ajustado": 13
       },
       {
         "sigla": "UTFPR",
@@ -579,8 +612,8 @@
         "empresas_com_dado": 1,
         "ex_alunos_linkedin": 89313.0,
         "por_mil_ex_alunos": 0.6158118079,
-        "rank_bruto": 13,
-        "rank_ajustado": 13
+        "rank_bruto": 14,
+        "rank_ajustado": 14
       }
     ],
     "banco_tradicional": [
@@ -684,7 +717,7 @@
     {
       "empresa": "Banco Inter",
       "categoria": "fintech",
-      "top_universidades": "PUC Minas, UFMG, Una, ESTACIO, FGV",
+      "top_universidades": "PUCMINAS, UFMG, Una, ESTACIO, FGV",
       "pct_top5": 47.4213606437,
       "pct_publicas_listadas": 20.6324720401
     },
@@ -738,24 +771,10 @@
       "pct_publicas_listadas": 0.0
     },
     {
-      "empresa": "Santander Brasil",
-      "categoria": "banco_tradicional",
-      "top_universidades": "FGV, ANBIMA, ESTACIO, UNIP, ANHANGUERA",
-      "pct_top5": 25.8633306617,
-      "pct_publicas_listadas": 0.0
-    },
-    {
       "empresa": "Creditas",
       "categoria": "fintech",
       "top_universidades": "UNINOVE, UNIP, Anhembi Morumbi, FMU, ANHANGUERA",
       "pct_top5": 25.5800118977,
-      "pct_publicas_listadas": 0.0
-    },
-    {
-      "empresa": "Itaú Unibanco",
-      "categoria": "banco_tradicional",
-      "top_universidades": "FGV, ESTACIO, UNIP, MACKENZIE, ANBIMA",
-      "pct_top5": 24.7825304457,
       "pct_publicas_listadas": 0.0
     },
     {
@@ -794,17 +813,17 @@
       "pct_publicas_listadas": 10.8320251177
     },
     {
-      "empresa": "PicPay",
-      "categoria": "fintech",
-      "top_universidades": "J&F Investimentos, ESTACIO, FGV, FIAP, UNIP",
-      "pct_top5": 20.3301742586,
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "top_universidades": "FGV, ESTACIO, UNIP, MACKENZIE",
+      "pct_top5": 20.8290839283,
       "pct_publicas_listadas": 0.0
     },
     {
-      "empresa": "Bradesco",
+      "empresa": "Santander Brasil",
       "categoria": "banco_tradicional",
-      "top_universidades": "UNIP, ANBIMA, FGV, ESTACIO, UNINOVE",
-      "pct_top5": 18.787271868,
+      "top_universidades": "FGV, ESTACIO, UNIP, ANHANGUERA",
+      "pct_top5": 20.2634421717,
       "pct_publicas_listadas": 0.0
     },
     {
@@ -822,6 +841,13 @@
       "pct_publicas_listadas": 21.62027833
     },
     {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "top_universidades": "ESTACIO, FGV, FIAP, UNIP",
+      "pct_top5": 15.5304188322,
+      "pct_publicas_listadas": 0.0
+    },
+    {
       "empresa": "Mercado Livre",
       "categoria": "tech_br",
       "top_universidades": "ANHANGUERA, ESTACIO, UNIP, UNINOVE, FGV",
@@ -836,6 +862,13 @@
       "pct_publicas_listadas": 33.1932773109
     },
     {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "top_universidades": "UNIP, FGV, ESTACIO, UNINOVE",
+      "pct_top5": 14.786101672,
+      "pct_publicas_listadas": 0.0
+    },
+    {
       "empresa": "iFood",
       "categoria": "tech_br",
       "top_universidades": "USP, ESTACIO, FGV, MBA USP/Esalq, FIAP",
@@ -845,7 +878,7 @@
     {
       "empresa": "Hotmart",
       "categoria": "tech_br",
-      "top_universidades": "PUC Minas, UFMG, Una, ESTACIO, FGV",
+      "top_universidades": "PUCMINAS, UFMG, Una, ESTACIO, FGV",
       "pct_top5": 10.4987212276,
       "pct_publicas_listadas": 19.9756394641
     }
@@ -865,15 +898,15 @@
     },
     {
       "categoria": "fintech",
-      "privada": 13034.0,
+      "privada": 14187.0,
       "publica": 2803.0,
-      "pct_publica": 17.6990591652
+      "pct_publica": 16.4979399647
     },
     {
       "categoria": "tech_br",
-      "privada": 14795.0,
+      "privada": 15144.0,
       "publica": 746.0,
-      "pct_publica": 4.800205907
+      "pct_publica": 4.694776589
     }
   ],
   "categorias": {
@@ -1024,6 +1057,380 @@
       "funcionarios_brasil_linkedin": 28697.0
     }
   ],
+  "curiosidades": {
+    "n_empresas": 28,
+    "n_universidades_estudo": 35,
+    "n_universidades_no_top5": 19,
+    "empresas_por_universidade": {
+      "FGV": 26,
+      "UNIP": 17,
+      "ESTACIO": 15,
+      "USP": 12,
+      "MACKENZIE": 10,
+      "UNINOVE": 9,
+      "ANHANGUERA": 8,
+      "FIAP": 7,
+      "UFMG": 3,
+      "PUCMINAS": 2,
+      "INSPER": 1,
+      "UFF": 1,
+      "PUCSP": 1,
+      "PUCRS": 1,
+      "PUCRIO": 1,
+      "UFRJ": 1,
+      "UFRGS": 1,
+      "UFPR": 1,
+      "UTFPR": 1
+    },
+    "sem_top5": [
+      "FATEC",
+      "FEI",
+      "IME",
+      "ITA",
+      "MAUA",
+      "UERJ",
+      "UFABC",
+      "UFBA",
+      "UFC",
+      "UFPE",
+      "UFSC",
+      "UFSCAR",
+      "UNB",
+      "UNESP",
+      "UNICAMP",
+      "UNIFESP"
+    ],
+    "dependencia_maxima": {
+      "empresa": "SAP",
+      "instituicao": "Unisinos",
+      "pct": 21.21904761904762
+    },
+    "celula_maior_taxa": {
+      "empresa": "Itaú Unibanco",
+      "sigla": "MACKENZIE",
+      "por_mil": 20.344696501280133
+    },
+    "outras_top": [
+      {
+        "nome": "Unisinos",
+        "profissionais": 1114.0,
+        "empresas": 1
+      },
+      {
+        "nome": "Anhembi Morumbi",
+        "profissionais": 823.0,
+        "empresas": 4
+      },
+      {
+        "nome": "Una",
+        "profissionais": 595.0,
+        "empresas": 2
+      },
+      {
+        "nome": "Ibmec",
+        "profissionais": 442.0,
+        "empresas": 1
+      },
+      {
+        "nome": "ESPM",
+        "profissionais": 425.0,
+        "empresas": 3
+      },
+      {
+        "nome": "PUC-Campinas",
+        "profissionais": 377.0,
+        "empresas": 1
+      },
+      {
+        "nome": "MBA USP/Esalq",
+        "profissionais": 352.0,
+        "empresas": 1
+      },
+      {
+        "nome": "Feevale",
+        "profissionais": 221.0,
+        "empresas": 1
+      },
+      {
+        "nome": "PUCPR",
+        "profissionais": 101.0,
+        "empresas": 1
+      },
+      {
+        "nome": "FMU",
+        "profissionais": 69.0,
+        "empresas": 1
+      }
+    ],
+    "empresas_sem_publica_no_top5": [
+      "Bradesco",
+      "C6 Bank",
+      "Creditas",
+      "IBM",
+      "Itaú Unibanco",
+      "Mercado Livre",
+      "PagBank",
+      "PicPay",
+      "QuintoAndar",
+      "Santander Brasil",
+      "TOTVS"
+    ],
+    "maior_universidade": {
+      "sigla": "ESTACIO",
+      "ex_alunos": 1279236.0
+    },
+    "menor_universidade": {
+      "sigla": "IME",
+      "ex_alunos": 5804.0
+    }
+  },
+  "universidades": [
+    {
+      "sigla": "USP",
+      "nome": "Universidade de São Paulo",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 387412.0
+    },
+    {
+      "sigla": "UNICAMP",
+      "nome": "Universidade Estadual de Campinas",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 127383.0
+    },
+    {
+      "sigla": "UNESP",
+      "nome": "Universidade Estadual Paulista",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 155415.0
+    },
+    {
+      "sigla": "UFSCAR",
+      "nome": "Universidade Federal de São Carlos",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 20258.0
+    },
+    {
+      "sigla": "UNIFESP",
+      "nome": "Universidade Federal de São Paulo",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 66284.0
+    },
+    {
+      "sigla": "UFABC",
+      "nome": "Universidade Federal do ABC",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 32015.0
+    },
+    {
+      "sigla": "ITA",
+      "nome": "Instituto Tecnológico de Aeronáutica",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 15745.0
+    },
+    {
+      "sigla": "FATEC",
+      "nome": "Faculdade de Tecnologia do Estado de São Paulo (Fatec)",
+      "tipo": "publica",
+      "uf": "SP",
+      "ex_alunos_linkedin": 42418.0
+    },
+    {
+      "sigla": "UFRJ",
+      "nome": "Universidade Federal do Rio de Janeiro",
+      "tipo": "publica",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 114001.0
+    },
+    {
+      "sigla": "UFF",
+      "nome": "Universidade Federal Fluminense",
+      "tipo": "publica",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 156702.0
+    },
+    {
+      "sigla": "UERJ",
+      "nome": "Universidade do Estado do Rio de Janeiro",
+      "tipo": "publica",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 114624.0
+    },
+    {
+      "sigla": "IME",
+      "nome": "Instituto Militar de Engenharia",
+      "tipo": "publica",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 5804.0
+    },
+    {
+      "sigla": "UFMG",
+      "nome": "Universidade Federal de Minas Gerais",
+      "tipo": "publica",
+      "uf": "MG",
+      "ex_alunos_linkedin": 145182.0
+    },
+    {
+      "sigla": "UFRGS",
+      "nome": "Universidade Federal do Rio Grande do Sul",
+      "tipo": "publica",
+      "uf": "RS",
+      "ex_alunos_linkedin": 126035.0
+    },
+    {
+      "sigla": "UFSC",
+      "nome": "Universidade Federal de Santa Catarina",
+      "tipo": "publica",
+      "uf": "SC",
+      "ex_alunos_linkedin": 107923.0
+    },
+    {
+      "sigla": "UFPR",
+      "nome": "Universidade Federal do Paraná",
+      "tipo": "publica",
+      "uf": "PR",
+      "ex_alunos_linkedin": 124145.0
+    },
+    {
+      "sigla": "UTFPR",
+      "nome": "Universidade Tecnológica Federal do Paraná",
+      "tipo": "publica",
+      "uf": "PR",
+      "ex_alunos_linkedin": 89313.0
+    },
+    {
+      "sigla": "UNB",
+      "nome": "Universidade de Brasília",
+      "tipo": "publica",
+      "uf": "DF",
+      "ex_alunos_linkedin": 122609.0
+    },
+    {
+      "sigla": "UFPE",
+      "nome": "Universidade Federal de Pernambuco",
+      "tipo": "publica",
+      "uf": "PE",
+      "ex_alunos_linkedin": 102937.0
+    },
+    {
+      "sigla": "UFC",
+      "nome": "Universidade Federal do Ceará",
+      "tipo": "publica",
+      "uf": "CE",
+      "ex_alunos_linkedin": 68528.0
+    },
+    {
+      "sigla": "UFBA",
+      "nome": "Universidade Federal da Bahia",
+      "tipo": "publica",
+      "uf": "BA",
+      "ex_alunos_linkedin": 87417.0
+    },
+    {
+      "sigla": "INSPER",
+      "nome": "Insper",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 49606.0
+    },
+    {
+      "sigla": "FGV",
+      "nome": "Fundação Getulio Vargas",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 646895.0
+    },
+    {
+      "sigla": "MACKENZIE",
+      "nome": "Universidade Presbiteriana Mackenzie",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 218337.0
+    },
+    {
+      "sigla": "PUCSP",
+      "nome": "Pontifícia Universidade Católica de São Paulo",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 131595.0
+    },
+    {
+      "sigla": "FIAP",
+      "nome": "FIAP",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 75913.0
+    },
+    {
+      "sigla": "FEI",
+      "nome": "Centro Universitário FEI",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 45583.0
+    },
+    {
+      "sigla": "MAUA",
+      "nome": "Instituto Mauá de Tecnologia",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 21704.0
+    },
+    {
+      "sigla": "PUCRIO",
+      "nome": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "tipo": "privada",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 102777.0
+    },
+    {
+      "sigla": "PUCRS",
+      "nome": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "tipo": "privada",
+      "uf": "RS",
+      "ex_alunos_linkedin": 222851.0
+    },
+    {
+      "sigla": "PUCMINAS",
+      "nome": "Pontifícia Universidade Católica de Minas Gerais",
+      "tipo": "privada",
+      "uf": "MG",
+      "ex_alunos_linkedin": 261847.0
+    },
+    {
+      "sigla": "UNIP",
+      "nome": "Universidade Paulista",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 963196.0
+    },
+    {
+      "sigla": "UNINOVE",
+      "nome": "Universidade Nove de Julho",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 454208.0
+    },
+    {
+      "sigla": "ESTACIO",
+      "nome": "Universidade Estácio de Sá",
+      "tipo": "privada",
+      "uf": "RJ",
+      "ex_alunos_linkedin": 1279236.0
+    },
+    {
+      "sigla": "ANHANGUERA",
+      "nome": "Anhanguera Educacional",
+      "tipo": "privada",
+      "uf": "SP",
+      "ex_alunos_linkedin": 835100.0
+    }
+  ],
   "base": [
     {
       "empresa": "Amazon",
@@ -1136,20 +1543,20 @@
     {
       "empresa": "Banco Inter",
       "categoria": "fintech",
-      "sigla": "OUTRA: PUC Minas",
-      "tipo": "outra",
-      "funcionarios_formados": 1153.0,
-      "pct_da_empresa": 21.0863204097,
-      "por_mil_ex_alunos": null
-    },
-    {
-      "empresa": "Banco Inter",
-      "categoria": "fintech",
       "sigla": "OUTRA: Una",
       "tipo": "outra",
       "funcionarios_formados": 473.0,
       "pct_da_empresa": 8.650329188,
       "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "PUCMINAS",
+      "tipo": "privada",
+      "funcionarios_formados": 1153.0,
+      "pct_da_empresa": 21.0863204097,
+      "por_mil_ex_alunos": 4.4033347718
     },
     {
       "empresa": "Banco Inter",
@@ -1177,15 +1584,6 @@
       "funcionarios_formados": 3388.0,
       "pct_da_empresa": 3.8121385332,
       "por_mil_ex_alunos": 5.2373259957
-    },
-    {
-      "empresa": "Bradesco",
-      "categoria": "banco_tradicional",
-      "sigla": "OUTRA: ANBIMA",
-      "tipo": "outra",
-      "funcionarios_formados": 3556.0,
-      "pct_da_empresa": 4.001170196,
-      "por_mil_ex_alunos": null
     },
     {
       "empresa": "Bradesco",
@@ -1406,20 +1804,20 @@
     {
       "empresa": "Hotmart",
       "categoria": "tech_br",
-      "sigla": "OUTRA: PUC Minas",
-      "tipo": "outra",
-      "funcionarios_formados": 349.0,
-      "pct_da_empresa": 4.462915601,
-      "por_mil_ex_alunos": null
-    },
-    {
-      "empresa": "Hotmart",
-      "categoria": "tech_br",
       "sigla": "OUTRA: Una",
       "tipo": "outra",
       "funcionarios_formados": 122.0,
       "pct_da_empresa": 1.5601023018,
       "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "PUCMINAS",
+      "tipo": "privada",
+      "funcionarios_formados": 349.0,
+      "pct_da_empresa": 4.462915601,
+      "por_mil_ex_alunos": 1.3328394062
     },
     {
       "empresa": "Hotmart",
@@ -1501,15 +1899,6 @@
       "funcionarios_formados": 4442.0,
       "pct_da_empresa": 4.4413782071,
       "por_mil_ex_alunos": 20.3446965013
-    },
-    {
-      "empresa": "Itaú Unibanco",
-      "categoria": "banco_tradicional",
-      "sigla": "OUTRA: ANBIMA",
-      "tipo": "outra",
-      "funcionarios_formados": 3954.0,
-      "pct_da_empresa": 3.9534465175,
-      "por_mil_ex_alunos": null
     },
     {
       "empresa": "Itaú Unibanco",
@@ -1865,15 +2254,6 @@
     {
       "empresa": "PicPay",
       "categoria": "fintech",
-      "sigla": "OUTRA: J&F Investimentos",
-      "tipo": "outra",
-      "funcionarios_formados": 314.0,
-      "pct_da_empresa": 4.7997554265,
-      "por_mil_ex_alunos": null
-    },
-    {
-      "empresa": "PicPay",
-      "categoria": "fintech",
       "sigla": "UNIP",
       "tipo": "privada",
       "funcionarios_formados": 247.0,
@@ -2041,15 +2421,6 @@
       "funcionarios_formados": 1828.0,
       "pct_da_empresa": 6.3700038332,
       "por_mil_ex_alunos": 2.8258063519
-    },
-    {
-      "empresa": "Santander Brasil",
-      "categoria": "banco_tradicional",
-      "sigla": "OUTRA: ANBIMA",
-      "tipo": "outra",
-      "funcionarios_formados": 1607.0,
-      "pct_da_empresa": 5.5998884901,
-      "por_mil_ex_alunos": null
     },
     {
       "empresa": "Santander Brasil",

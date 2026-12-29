@@ -1,71 +1,76 @@
-# De onde vêm os profissionais das big techs e fintechs no Brasil
+[![CI](https://github.com/tavarestn/universidades-tech/actions/workflows/ci.yml/badge.svg)](https://github.com/tavarestn/universidades-tech/actions) ![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-C5F03A) ![Code: MIT](https://img.shields.io/badge/code-MIT-0D2619)
 
-Estudo aberto sobre **quais universidades mais aparecem entre os profissionais de big techs, fintechs, techs brasileiras e bancos tradicionais no Brasil**, com o ranking bruto e o ranking ajustado pelo tamanho de cada universidade.
+# Where Brazil's big tech, fintech and bank talent studied
 
-> **Status:** primeira coleta feita em 2026-12-29 (28 empresas, 35 universidades, 140 linhas). **Limitação importante:** o LinkedIn só mostra o número das 5 primeiras instituições de cada empresa. Por isso o estudo retrata o **top 5 de cada empresa**, não o ranking completo. Universidade fora do top 5 de uma empresa é **sem dado**, não zero, e o ranking geral tende a favorecer universidades grandes. Leia os números com isso em mente.
+An open study of **which universities show up most among the workforce of 28 companies in Brazil** (big techs, Brazilian tech companies, fintechs and traditional banks), with raw rankings and rankings **adjusted for each university's size**. Aggregated public LinkedIn totals only. **No names, no profiles.**
 
-📊 **Página interativa:** https://tavarestn.github.io/universidades-tech/
+🇧🇷 **Português:** [README.pt-BR.md](README.pt-BR.md)
 
-## A pergunta
+📊 **Interactive page (EN/PT, explore by company or by university):** https://tavarestn.github.io/universidades-tech/
 
-Todo mundo "sabe" que USP, Unicamp e ITA dominam as big techs. Mas a USP também forma muito mais gente que quase todas as outras. Então a pergunta que interessa é dupla:
+> **Read this first:** LinkedIn only shows totals for the **top 5 institutions** of each company. This study therefore shows each company's **top 5**, not the full ranking. A university outside a company's top 5 is **no data**, never zero. Collected on 2026-12-29.
 
-1. **Em números absolutos**, de onde vem mais gente?
-2. **Proporcionalmente**, a cada mil ex-alunos de cada universidade, quantos estão nessas empresas?
+## The question
 
-O estudo também compara **públicas e privadas** e mede **quanto cada empresa depende de poucas universidades**.
+Everyone "knows" USP and Unicamp dominate big tech. But USP also graduates far more people than most others. So the interesting question is twofold:
 
-## Escopo
+1. **In absolute numbers**, where do most people come from?
+2. **Proportionally**, out of every 1,000 alumni of a university, how many are at these companies?
 
-- **35 universidades**: federais, estaduais, institutos como ITA e IME, Fatec, privadas de elite como Insper e FGV, e privadas de grande porte como Unip e Uninove, para comparação.
-- **28 empresas** em quatro grupos: big techs (Google, Microsoft, Amazon, Meta e outras), techs brasileiras (Mercado Livre, iFood, VTEX e outras), fintechs (Nubank, PicPay, Inter, C6, Stone, XP e outras) e bancos tradicionais (Itaú, Bradesco, Santander) como grupo de controle.
+It also compares **public vs. private** universities and measures **how much each company relies on a few institutions**.
 
-As listas estão em [`data/universidades.csv`](data/universidades.csv) e [`data/empresas.csv`](data/empresas.csv). Sugestões de inclusão são bem-vindas.
+## A few findings (first collection)
 
-## Fonte e ética
+- FGV is in the top 5 of **26 of 28 companies**. USP is in 12.
+- 16 of the 35 listed universities, including **Unicamp and ITA**, did not make any company's top 5 (that is "no data", not "zero").
+- Adjusting for size moves **Mackenzie** and **FIAP** up sharply; Estácio and Unip lead raw counts mostly because they are huge.
+- 11 of 28 companies have **no public university** in their top 5.
 
-Totais agregados das páginas públicas do LinkedIn (aba Pessoas das empresas e aba Ex-alunos das universidades), sempre filtrados por quem mora no Brasil. **Nenhum nome ou perfil é coletado**, só os números que o LinkedIn já mostra. A coleta é manual, sem robôs. O passo a passo completo e todos os limites estão em [METODOLOGIA.md](METODOLOGIA.md).
+All numbers are recomputed from `data/` on every push; see the page for the live version.
 
-## Como rodar
+## Scope
+
+- **35 universities**: federal, state, institutes (ITA, IME), Fatec, elite private (Insper, FGV) and large private ones (Unip, Uninove) for comparison.
+- **28 companies** in four groups: big techs, Brazilian techs, fintechs, and traditional banks as a control group.
+
+## Data and ethics
+
+Aggregated totals from public LinkedIn pages (company *People* tab and university *Alumni* tab), always filtered to people living in Brazil. **No names or profiles collected**, collected manually with no bots. Details and limits in [METHODOLOGY.md](METHODOLOGY.md) (English) and [METODOLOGIA.md](METODOLOGIA.md) (Portuguese).
+
+## Run it
 
 ```bash
 pip install -e ".[dev]"
-pytest -q                  # testes com dados fictícios
-python scripts/build.py    # gera docs/data/ (JSON, CSVs e gráficos)
+pytest -q                  # tests (synthetic fixtures + real-data checks)
+python scripts/build.py    # writes docs/data/ (JSON, CSVs, charts)
 ```
 
-A cada push na `main`, o GitHub Actions roda os testes, recalcula os resultados e atualiza a página.
+On every push to `main`, GitHub Actions runs the tests, rebuilds results and updates the page.
 
-## Estrutura
+## Layout
 
 ```
-data/                 listas e coleta (CSV)
-  universidades.csv   35 universidades, tipo, UF e total de ex-alunos
-  empresas.csv        28 empresas, categoria e total de funcionários no Brasil
-  coleta.csv          empresa × universidade × número de profissionais
-  aliases.csv         nomes do LinkedIn → sigla da universidade
-src/universidades_tech/
-  load.py             leitura, validação e unificação de nomes
-  metrics.py          rankings, concentração, públicas x privadas
-scripts/build.py      gera resultados e gráficos
-docs/                 página interativa (GitHub Pages)
-tests/                testes com dados fictícios
+data/                    inputs (CSV)
+  universidades.csv      35 universities, type, state, LinkedIn alumni total
+  empresas.csv           28 companies, category, LinkedIn Brazil headcount
+  coleta.csv             company x institution x professionals (top 5 per company)
+  aliases.csv            LinkedIn names -> university code
+  nao_universidades.csv  institutions LinkedIn lists that are not universities (e.g. ANBIMA)
+src/universidades_tech/  loading, validation, metrics
+scripts/build.py         builds results and charts
+docs/                    interactive page (GitHub Pages)
+tests/                   tests
 ```
 
-## Limites importantes
+## Limits
 
-- Mostra onde os ex-alunos **trabalham hoje**, não quem foi contratado nem quando.
-- Só conta quem tem LinkedIn e preencheu a formação.
-- Universidade que não aparece na lista de uma empresa é tratada como **sem dado**, nunca como zero.
+- Shows where alumni **work today**, not hiring or timing.
+- Only people with a LinkedIn profile and education filled in.
+- "No data" is never zero. A person with two degrees counts for both.
+- University size is measured only via LinkedIn alumni totals.
 
-## Como contribuir
+## Cite and contribute
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md). Dá para ajudar coletando números de uma empresa, sugerindo universidades ou melhorando a análise.
+Data CC BY 4.0, code MIT. See [CITATION.cff](CITATION.cff). Found an error or want a university added? Open an [issue](https://github.com/tavarestn/universidades-tech/issues).
 
-## Licença
-
-Código sob MIT. Dados sob CC BY 4.0: pode usar citando a fonte.
-
----
-
-Feito por [Antonio Tavares](https://www.linkedin.com/in/antonio-tavares-7951061b2), acadêmico de Banco de Dados na Universidade Presbiteriana Mackenzie.
+**Topics:** universities, big tech, fintech, banks, LinkedIn, open data, Brazil, labor market, education, FGV, USP.

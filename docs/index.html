@@ -3,102 +3,272 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>De onde vêm os profissionais das big techs e fintechs no Brasil</title>
+<title>De onde vêm os profissionais das big techs, fintechs e bancos no Brasil | Where Brazil's tech and finance talent studied</title>
+<meta name="description" content="Estudo aberto com dados públicos do LinkedIn: quais universidades mais aparecem em big techs, fintechs e bancos no Brasil. Open study: which universities show up most at big tech, fintechs and banks in Brazil.">
+<meta name="keywords" content="universidades, big techs, fintechs, bancos, LinkedIn, Brasil, FGV, USP, dados abertos, open data, universities, Brazil, tech talent, education">
+<meta property="og:title" content="De onde vêm os profissionais das big techs e fintechs no Brasil">
+<meta property="og:description" content="Dados abertos, ranking bruto e ajustado pelo tamanho, explorador interativo. PT / EN.">
+<meta property="og:image" content="https://tavarestn.github.io/universidades-tech/data/ranking_ajustado.png">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Universities behind Brazil's big tech, fintech and bank workforce (LinkedIn aggregates)","alternateName":"De onde vêm os profissionais das big techs, fintechs e bancos no Brasil","description":"Aggregated public LinkedIn totals: top 5 education institutions per company (28 companies) and alumni totals for 35 universities in Brazil. No personal data.","url":"https://tavarestn.github.io/universidades-tech/","creator":{"@type":"Person","name":"Antonio Tavares"},"license":"https://creativecommons.org/licenses/by/4.0/","inLanguage":["pt-BR","en"],"keywords":["universities","big tech","fintech","banks","Brazil","LinkedIn","open data"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#0D2619; --card:#123222; --line:#1f4a33; --lime:#C5F03A; --txt:#E8F1EA; --mut:#8FA898; }
+  :root { --bg:#0D2619; --card:#123222; --line:#1f4a33; --lime:#C5F03A; --txt:#E8F1EA; --mut:#9DB3A4; --warn:#F0B83A; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.55 Montserrat, system-ui, sans-serif; }
-  main { max-width:880px; margin:0 auto; padding:40px 20px 80px; }
-  h1 { font-size:clamp(26px,5vw,40px); line-height:1.1; margin:0 0 12px; font-weight:800; }
+  main { max-width:920px; margin:0 auto; padding:28px 18px 80px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:13px; }
+  .lang button { background:transparent; color:var(--txt); border:1px solid var(--line); padding:5px 12px; font:inherit; font-size:12px; cursor:pointer; }
+  .lang button:first-child { border-radius:999px 0 0 999px; } .lang button:last-child { border-radius:0 999px 999px 0; }
+  .lang button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
+  h1 { font-size:clamp(26px,5vw,40px); line-height:1.1; margin:22px 0 12px; font-weight:800; }
   h1 em { color:var(--lime); font-style:normal; }
-  h2 { font-size:18px; margin:40px 0 12px; }
-  p.lead { color:var(--mut); max-width:640px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:16px 0; }
-  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  h2 { font-size:19px; margin:44px 0 6px; }
+  p.sub { color:var(--mut); margin:0 0 12px; font-size:13.5px; max-width:680px; }
+  p.lead { color:var(--mut); max-width:680px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:14px 0; }
+  .warn { border-left:4px solid var(--warn); font-size:13.5px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; }
+  .fact { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .fact b.big { display:block; font-size:30px; color:var(--lime); font-weight:800; line-height:1.1; margin-bottom:6px; }
+  .fact span { font-size:13.5px; color:var(--txt); }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
   .tabs button { background:transparent; color:var(--txt); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
   .tabs button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
-  .row { display:grid; grid-template-columns:110px 1fr 70px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
-  .bar { height:16px; border-radius:4px; background:var(--lime); }
-  .bar.priv { background:var(--mut); }
+  select { background:var(--bg); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; font-size:14px; width:100%; max-width:420px; }
+  .row { display:grid; grid-template-columns:120px 1fr 78px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
+  .bar { height:16px; border-radius:4px; background:var(--lime); min-width:2px; }
+  .bar.priv { background:var(--mut); } .bar.out { background:transparent; border:1px dashed var(--mut); }
   .num { text-align:right; font-variant-numeric:tabular-nums; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
-  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
   th { color:var(--mut); font-weight:600; }
+  .tw { overflow-x:auto; }
   .legend { font-size:12px; color:var(--mut); margin-top:8px; }
-  .legend span { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 12px; vertical-align:middle; }
-  .status { border-left:4px solid var(--lime); }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 12px; vertical-align:middle; font-style:normal; }
+  .legend i:first-child { margin-left:0; }
+  svg text { fill:var(--mut); font:11px Montserrat,sans-serif; }
+  #tip { position:fixed; pointer-events:none; background:#06150d; border:1px solid var(--lime); border-radius:8px; padding:6px 10px; font-size:12px; display:none; z-index:5; }
+  details { margin:8px 0; } summary { cursor:pointer; font-weight:600; }
   ul.lim li { margin:6px 0; color:var(--mut); }
   a { color:var(--lime); }
   footer { margin-top:48px; font-size:12px; color:var(--mut); }
+  .chip { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:11.5px; margin:2px 4px 2px 0; color:var(--mut); }
 </style>
 </head>
 <body>
 <main>
-  <h1>De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil</h1>
-  <p class="lead">Contagem agregada de quantos profissionais de cada empresa no Brasil estudaram em cada universidade, segundo as páginas públicas do LinkedIn. Mostramos o número bruto e o número ajustado pelo tamanho da universidade.</p>
+  <div class="top"><a href="https://github.com/tavarestn/universidades-tech" id="gh">github.com/tavarestn/universidades-tech</a>
+    <div class="lang"><button data-l="pt">PT</button><button data-l="en">EN</button></div></div>
 
-  <div id="app"><div class="card">Carregando…</div></div>
+  <h1 id="h1"></h1>
+  <p class="lead" id="lead"></p>
+  <div class="card warn" id="warn"></div>
 
-  <h2>Limites do estudo</h2>
-  <ul class="lim">
-    <li>Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem em que ano.</li>
-    <li>Só entra quem tem perfil no LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.</li>
-    <li>O LinkedIn mostra só as escolas com mais gente em cada empresa. Universidade que não aparece fica como "sem dado", nunca como zero.</li>
-    <li>Uma pessoa com duas formações conta para as duas universidades.</li>
-    <li>Só números totais. Nenhum nome ou perfil individual foi coletado.</li>
-  </ul>
+  <div id="app"><div class="card">…</div></div>
 
-  <footer>Código e dados abertos em <a href="https://github.com/tavarestn/universidades-tech">github.com/tavarestn/universidades-tech</a>. Licença MIT (código) e CC BY 4.0 (dados).</footer>
+  <footer id="foot"></footer>
 </main>
+<div id="tip"></div>
 <script>
-const fmt = (n, d = 0) => n == null || isNaN(n) ? "sem dado" : Number(n).toLocaleString("pt-BR", { maximumFractionDigits: d, minimumFractionDigits: d });
+const T = {
+pt: {
+  h1: 'De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil',
+  lead: 'Quais universidades mais aparecem entre os profissionais de 28 empresas no Brasil? Só totais agregados das páginas públicas do LinkedIn, sem nenhum nome. Mostramos o número bruto e o ajustado pelo tamanho de cada universidade.',
+  warn: '<b>Leia isto antes dos números.</b> O LinkedIn só exibe totais para as <b>5 primeiras instituições</b> de cada empresa. Então este estudo mostra o <b>top 5 de cada empresa</b>, não o ranking completo. Universidade fora do top 5 é <b>sem dado</b>, nunca zero. Os rankings gerais tendem a favorecer universidades grandes.',
+  curTitle: 'Curiosidades', curSub: 'Todos os números abaixo são calculados a partir dos dados, não digitados à mão.',
+  rankTitle: 'Ranking', rankSub: 'Escolha o tipo de empresa e a medida. Barra verde = pública, cinza = privada.',
+  all: 'Todas', total: 'Número total', perK: 'A cada mil ex-alunos',
+  pub: 'pública', priv: 'privada', noData: 'sem dado',
+  expCoTitle: 'Explorador: por empresa', expCoSub: 'Escolha uma empresa e veja as 5 instituições com mais gente nela.',
+  expUniTitle: 'Explorador: por universidade', expUniSub: 'Escolha uma universidade e veja em quais empresas ela entrou no top 5.',
+  pickCo: 'Empresa', pickUni: 'Universidade', ofCo: 'da empresa',
+  appears: n => `Aparece no top 5 de <b>${n}</b> empresa(s):`,
+  notIn: (n, t) => `Em outras ${t - n} empresas não ficou no top 5 (<b>sem dado</b>, não é zero).`,
+  noneTop5: 'Esta universidade não entrou no top 5 de nenhuma das empresas coletadas. Isso não significa que ninguém de lá trabalhe nessas empresas.',
+  scatTitle: 'Tamanho x presença', scatSub: 'Cada ponto é uma universidade. Eixo horizontal: ex-alunos no LinkedIn (escala log). Vertical: profissionais somados no top 5 das empresas. Passe o mouse (ou toque) nos pontos.',
+  alumni: 'ex-alunos', pros: 'profissionais', companies: 'empresas',
+  concTitle: 'Quanto cada empresa depende de poucas instituições', concSub: 'Fatia dos funcionários da empresa no Brasil (no LinkedIn) que vem das 5 instituições mais citadas.',
+  cCo: 'Empresa', cTop: 'Top instituições', cPct: '% da empresa', cPub: '% públicas*', cNote: '* entre as instituições listadas da empresa.',
+  pvpTitle: 'Públicas x privadas', pvpSub: 'Fatia de universidade pública entre os profissionais listados.',
+  outTitle: 'Instituições fora da nossa lista', outSub: 'Apareceram no top 5 de alguma empresa mas não estavam entre as 35 universidades do estudo.',
+  limTitle: 'Limites do estudo',
+  lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn, e inclui gente fora do Brasil ou de outras áreas.','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
+  faqTitle: 'Perguntas rápidas',
+  faq: [['Por que a Estácio lidera no bruto e cai no ajustado?','Porque tem mais de 1,2 milhão de ex-alunos no LinkedIn. Ela aparece muito em números absolutos, mas proporcionalmente menos que Mackenzie ou FIAP.'],['Isso mostra quem "contrata" mais?','Não. Mostra onde as pessoas que hoje estão nessas empresas estudaram. Não diz nada sobre processo seletivo.'],['A Unicamp e o ITA não aparecem. Por quê?','Porque não ficaram no top 5 de nenhuma empresa. Como só o top 5 é exibido, isso é "sem dado", não "zero".'],['Posso usar os dados?','Sim. CC BY 4.0 para os dados, MIT para o código. Cite o repositório.']],
+  foot: d => `Dados coletados em ${d.gerado_em} · ${d.linhas_coletadas} combinações empresa e instituição · Código MIT, dados CC BY 4.0 · <a href="https://github.com/tavarestn/universidades-tech">repositório</a> · <a href="data/resultados.json">JSON</a> · <a href="data/ranking_geral.csv">CSV</a>`,
+  loading: 'Carregando…', error: 'Não foi possível carregar os dados.',
+  cur: {
+    fgv: (n, t, u) => [`${n}/${t}`, `empresas têm a <b>${u}</b> no top 5. É a instituição mais presente do estudo.`],
+    usp: (n, t) => [`${n}/${t}`, `empresas têm a <b>USP</b> no top 5. A USP tem muito menos ex-alunos no LinkedIn que a Estácio ou a Unip.`],
+    ausentes: (n, t, ex) => [`${n}`, `das ${t} universidades da lista não entraram no top 5 de nenhuma empresa. Entre as maiores: <b>${ex}</b> (isso é "sem dado", não zero).`],
+    dep: d => [`${d.pct.toFixed(0)}%`, `dos funcionários da <b>${d.empresa}</b> no Brasil estudaram na <b>${d.instituicao}</b>. É a maior dependência de uma única instituição que encontramos.`],
+    celula: c => [`${c.por_mil.toFixed(0)}‰`, `a cada mil ex-alunos da <b>${c.sigla}</b> no LinkedIn, ${c.por_mil.toFixed(0)} estão no <b>${c.empresa}</b>. É a maior taxa por tamanho do estudo.`],
+    sempub: (n, t) => [`${n}/${t}`, `empresas não têm nenhuma universidade pública no top 5.`],
+    tam: (a, b, r) => [`${r}x`, `é a diferença de tamanho no LinkedIn entre a maior (<b>${a}</b>) e a menor (<b>${b}</b>) universidade da lista. Por isso o ranking ajustado importa.`]
+  }
+},
+en: {
+  h1: "Where Brazil's <em>big tech</em>, <em>fintech</em> and bank talent studied",
+  lead: 'Which universities show up most among the workforce of 28 companies in Brazil? Only aggregated totals from public LinkedIn pages, no names. We show raw counts and counts adjusted for each university\'s size.',
+  warn: '<b>Read this before the numbers.</b> LinkedIn only shows totals for the <b>top 5 institutions</b> of each company. So this study shows each company\'s <b>top 5</b>, not the full ranking. A university outside a company\'s top 5 is <b>no data</b>, never zero. Overall rankings tend to favor large universities.',
+  curTitle: 'Fun facts', curSub: 'Every number below is computed from the data, not typed by hand.',
+  rankTitle: 'Ranking', rankSub: 'Pick a company type and a measure. Green bar = public, grey = private.',
+  all: 'All', total: 'Raw total', perK: 'Per 1,000 alumni',
+  pub: 'public', priv: 'private', noData: 'no data',
+  expCoTitle: 'Explorer: by company', expCoSub: "Pick a company to see its 5 most common institutions.",
+  expUniTitle: 'Explorer: by university', expUniSub: 'Pick a university to see which companies have it in their top 5.',
+  pickCo: 'Company', pickUni: 'University', ofCo: 'of the company',
+  appears: n => `Shows up in the top 5 of <b>${n}</b> company(ies):`,
+  notIn: (n, t) => `For the other ${t - n} companies it was not in the top 5 (<b>no data</b>, not zero).`,
+  noneTop5: 'This university did not make the top 5 of any collected company. That does not mean nobody from there works at those companies.',
+  scatTitle: 'Size vs. presence', scatSub: 'Each dot is a university. Horizontal: LinkedIn alumni (log scale). Vertical: professionals summed across companies\' top 5. Hover or tap the dots.',
+  alumni: 'alumni', pros: 'professionals', companies: 'companies',
+  concTitle: 'How much each company relies on a few institutions', concSub: "Share of the company's Brazil headcount (on LinkedIn) coming from its 5 most common institutions.",
+  cCo: 'Company', cTop: 'Top institutions', cPct: '% of company', cPub: '% public*', cNote: '* among the institutions listed for the company.',
+  pvpTitle: 'Public vs. private', pvpSub: 'Share of public universities among listed professionals.',
+  outTitle: 'Institutions outside our list', outSub: 'Made some company\'s top 5 but were not among the 35 universities in the study.',
+  limTitle: 'Study limits',
+  lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only, and includes people abroad or in other fields.','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
+  faqTitle: 'Quick questions',
+  faq: [['Why is Estácio first in raw counts but drops when adjusted?','It has over 1.2 million alumni on LinkedIn. It shows up a lot in absolute terms, but proportionally less than Mackenzie or FIAP.'],['Does this show who hires the most?','No. It shows where people currently at these companies studied. It says nothing about hiring processes.'],['Unicamp and ITA are missing. Why?','They did not make the top 5 of any company. Since only the top 5 is shown, that is "no data", not "zero".'],['Can I reuse the data?','Yes. CC BY 4.0 for data, MIT for code. Please cite the repository.']],
+  foot: d => `Data collected ${d.gerado_em} · ${d.linhas_coletadas} company-institution pairs · MIT code, CC BY 4.0 data · <a href="https://github.com/tavarestn/universidades-tech">repository</a> · <a href="data/resultados.json">JSON</a> · <a href="data/ranking_geral.csv">CSV</a>`,
+  loading: 'Loading…', error: 'Could not load the data.',
+  cur: {
+    fgv: (n, t, u) => [`${n}/${t}`, `companies have <b>${u}</b> in their top 5. It is the most widespread institution in the study.`],
+    usp: (n, t) => [`${n}/${t}`, `companies have <b>USP</b> in their top 5, despite far fewer LinkedIn alumni than Estácio or Unip.`],
+    ausentes: (n, t, ex) => [`${n}`, `of the ${t} universities on the list did not make any company's top 5. Among the largest: <b>${ex}</b> (that is "no data", not zero).`],
+    dep: d => [`${d.pct.toFixed(0)}%`, `of <b>${d.empresa}</b>'s Brazil workforce studied at <b>${d.instituicao}</b>. The strongest reliance on a single institution we found.`],
+    celula: c => [`${c.por_mil.toFixed(0)}‰`, `of every 1,000 <b>${c.sigla}</b> alumni on LinkedIn are at <b>${c.empresa}</b>. The highest size-adjusted rate in the study.`],
+    sempub: (n, t) => [`${n}/${t}`, `companies have no public university in their top 5.`],
+    tam: (a, b, r) => [`${r}x`, `is the size gap on LinkedIn between the largest (<b>${a}</b>) and smallest (<b>${b}</b>) university on the list. That is why the adjusted ranking matters.`]
+  }
+}};
+
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let L = (localStorage.getItem("lang") || (navigator.language || "pt").slice(0, 2)) === "en" ? "en" : "pt";
+let D = null;
+const t = () => T[L];
+const fmt = (n, d = 0) => n == null || isNaN(n) ? t().noData : Number(n).toLocaleString(L === "en" ? "en-US" : "pt-BR", { maximumFractionDigits: d, minimumFractionDigits: d });
+const clean = s => String(s).replace("OUTRA: ", "");
+const state = { visao: "geral", campo: "profissionais", co: null, uni: null };
 
 function bars(rows, campo, dec) {
   const r = rows.filter(x => x[campo] != null).sort((a, b) => b[campo] - a[campo]).slice(0, 15);
-  if (!r.length) return "<p>Sem dados para esta visão.</p>";
+  if (!r.length) return "<p>–</p>";
   const max = r[0][campo];
-  return r.map(x => `<div class="row"><b>${esc(x.sigla)}</b><div class="bar ${x.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(2, 100 * x[campo] / max)}%"></div><div class="num">${fmt(x[campo], dec)}</div></div>`).join("") +
-    `<div class="legend"><span style="background:var(--lime)"></span>pública<span style="background:var(--mut)"></span>privada</div>`;
+  return r.map(x => `<div class="row"><b>${esc(x.sigla)}</b><div class="bar ${x.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(1.5, 100 * x[campo] / max)}%"></div><div class="num">${fmt(x[campo], dec)}</div></div>`).join("") + legend();
+}
+const legend = () => `<div class="legend"><i style="background:var(--lime)"></i>${t().pub}<i style="background:var(--mut)"></i>${t().priv}<i style="border:1px dashed var(--mut)"></i>${L === "en" ? "other" : "outra"}</div>`;
+
+function ausentesMaiores() {
+  const tam = Object.fromEntries(D.universidades.map(u => [u.sigla, u.ex_alunos_linkedin || 0]));
+  return D.curiosidades.sem_top5.slice().sort((a, b) => tam[b] - tam[a]).slice(0, 5).join(", ");
 }
 
-function render(d) {
+function curiosidades() {
+  const c = D.curiosidades, f = t().cur, e = c.empresas_por_universidade;
+  const top = Object.keys(e)[0];
+  const razao = Math.round(c.maior_universidade.ex_alunos / c.menor_universidade.ex_alunos);
+  const items = [
+    f.fgv(e[top], c.n_empresas, top), f.usp(e.USP || 0, c.n_empresas),
+    f.ausentes(c.sem_top5.length, c.n_universidades_estudo, ausentesMaiores()), f.dep(c.dependencia_maxima),
+    f.celula(c.celula_maior_taxa), f.sempub(c.empresas_sem_publica_no_top5.length, c.n_empresas),
+    f.tam(c.maior_universidade.sigla, c.menor_universidade.sigla, razao)
+  ];
+  return items.map(([b, s]) => `<div class="fact"><b class="big">${b}</b><span>${s}</span></div>`).join("");
+}
+
+function expCo() {
+  const rows = D.base.filter(r => r.empresa === state.co).sort((a, b) => b.funcionarios_formados - a.funcionarios_formados);
+  const max = rows[0] ? rows[0].funcionarios_formados : 1;
+  return rows.map(r => `<div class="row"><b>${esc(clean(r.sigla))}</b><div class="bar ${r.tipo === "publica" ? "" : r.tipo === "privada" ? "priv" : "out"}" style="width:${Math.max(1.5, 100 * r.funcionarios_formados / max)}%"></div><div class="num">${fmt(r.pct_da_empresa, 1)}%</div></div>`).join("") +
+    legend() + `<div class="legend">% ${t().ofCo}</div>`;
+}
+
+function expUni() {
+  const rows = D.base.filter(r => r.sigla === state.uni).sort((a, b) => b.pct_da_empresa - a.pct_da_empresa);
+  if (!rows.length) return `<p class="sub">${t().noneTop5}</p>`;
+  const max = rows[0].pct_da_empresa;
+  return `<p>${t().appears(rows.length)}</p>` + rows.map(r => `<div class="row"><b>${esc(r.empresa)}</b><div class="bar ${r.tipo === "publica" ? "" : r.tipo === "privada" ? "priv" : "out"}" style="width:${Math.max(1.5, 100 * r.pct_da_empresa / max)}%"></div><div class="num">${fmt(r.pct_da_empresa, 1)}%</div></div>`).join("") +
+    `<p class="legend">${t().notIn(rows.length, D.curiosidades.n_empresas)}</p>`;
+}
+
+function scatter() {
+  const rows = D.ranking_geral.filter(r => r.ex_alunos_linkedin && r.profissionais);
+  const W = 640, H = 340, m = { l: 56, r: 16, t: 14, b: 40 };
+  const xs = rows.map(r => Math.log10(r.ex_alunos_linkedin)), ys = rows.map(r => Math.log10(r.profissionais));
+  const x0 = Math.floor(Math.min(...xs) * 2) / 2 - 0.1, x1 = Math.ceil(Math.max(...xs) * 2) / 2 + 0.1;
+  const y0 = Math.floor(Math.min(...ys)) - 0.1, y1 = Math.ceil(Math.max(...ys)) + 0.1;
+  const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b);
+  let g = "";
+  for (let v = Math.ceil(x0); v <= x1; v++) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="#1f4a33"/><text x="${X(v)}" y="${H - m.b + 16}" text-anchor="middle">${fmt(10 ** v)}</text>`;
+  for (let v = Math.ceil(y0); v <= y1; v++) g += `<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W - m.r}" stroke="#1f4a33"/><text y="${Y(v) + 4}" x="${m.l - 6}" text-anchor="end">${fmt(10 ** v)}</text>`;
+  g += `<text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle">${t().alumni} (log)</text><text transform="translate(12 ${H / 2}) rotate(-90)" text-anchor="middle">${t().pros} (log)</text>`;
+  const dots = rows.map(r => {
+    const tip = `<b>${esc(r.sigla)}</b> · ${fmt(r.ex_alunos_linkedin)} ${t().alumni}<br>${fmt(r.profissionais)} ${t().pros} · ${r.empresas_com_dado} ${t().companies}`;
+    return `<circle cx="${X(Math.log10(r.ex_alunos_linkedin))}" cy="${Y(Math.log10(r.profissionais))}" r="${5 + r.empresas_com_dado * 0.45}" fill="${r.tipo === "publica" ? "#C5F03A" : "#9DB3A4"}" fill-opacity=".8" stroke="#0D2619" data-tip='${tip.replace(/'/g, "&#39;")}'/><text x="${X(Math.log10(r.ex_alunos_linkedin)) + 8}" y="${Y(Math.log10(r.profissionais)) - 7}" style="font-size:10px">${esc(r.sigla)}</text>`;
+  }).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t().scatTitle}">${g}${dots}</svg>` + legend();
+}
+
+function conc() {
+  return `<div class="tw"><table><thead><tr><th>${t().cCo}</th><th>${t().cTop}</th><th class="num">${t().cPct}</th><th class="num">${t().cPub}</th></tr></thead><tbody>` +
+    D.concentracao.map(c => `<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades)}</td><td class="num">${fmt(c.pct_top5, 1)}</td><td class="num">${fmt(c.pct_publicas_listadas, 0)}</td></tr>`).join("") +
+    `</tbody></table></div><div class="legend">${t().cNote}</div>`;
+}
+
+function render() {
+  document.documentElement.lang = L === "en" ? "en" : "pt-BR";
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
+  document.getElementById("h1").innerHTML = t().h1;
+  document.getElementById("lead").textContent = t().lead;
+  document.getElementById("warn").innerHTML = t().warn;
   const app = document.getElementById("app");
-  if (d.status !== "ok") {
-    app.innerHTML = `<div class="card status"><b>Coleta em andamento.</b><br>Os números ainda estão sendo levantados. Esta página atualiza sozinha quando os dados entrarem no repositório.</div>`;
-    return;
-  }
-  const visoes = { geral: d.ranking_geral, ...d.ranking_por_categoria };
-  const nomes = { geral: "Todas", ...d.categorias };
-  let visao = "geral", campo = "profissionais";
+  if (!D) { app.innerHTML = `<div class="card">${t().loading}</div>`; return; }
+  if (D.status !== "ok") { app.innerHTML = `<div class="card">…</div>`; return; }
+  const nomes = { geral: t().all, ...D.categorias };
+  const catNames = L === "en" ? { big_tech: "Big techs", tech_br: "Brazilian techs", fintech: "Fintechs", banco_tradicional: "Traditional banks" } : D.categorias;
+  const label = k => k === "geral" ? t().all : catNames[k];
+  const empresas = [...new Set(D.base.map(r => r.empresa))].sort();
+  const unis = [...D.universidades.map(u => u.sigla), ...[...new Set(D.base.map(r => r.sigla))].filter(s => s.startsWith("OUTRA"))].filter((v, i, a) => a.indexOf(v) === i);
+  state.co = state.co || empresas[0]; state.uni = state.uni || "UNICAMP";
+  const cats = ["geral", ...Object.keys(D.categorias)];
+  const pvp = D.publica_vs_privada.map(p => `<div class="row"><b>${esc(catNames[p.categoria] || p.categoria)}</b><div class="bar" style="width:${Math.max(1, p.pct_publica)}%"></div><div class="num">${fmt(p.pct_publica, 0)}%</div></div>`).join("");
+  const out = D.curiosidades.outras_top.map(o => `<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join("");
   app.innerHTML = `
-    <div class="card">
-      <div class="tabs" id="cats">${Object.keys(nomes).map(k => `<button data-k="${k}">${esc(nomes[k])}</button>`).join("")}</div>
-      <div class="tabs" id="campos"><button data-c="profissionais">Número total</button><button data-c="por_mil_ex_alunos">A cada mil ex-alunos</button></div>
-      <div id="chart"></div>
-    </div>
-    <h2>Quanto cada empresa depende de poucas universidades</h2>
-    <div class="card"><table><thead><tr><th>Empresa</th><th>5 universidades com mais gente</th><th class="num">% da empresa</th><th class="num">% públicas*</th></tr></thead><tbody>
-    ${d.concentracao.map(c => `<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades)}</td><td class="num">${fmt(c.pct_top5, 1)}</td><td class="num">${fmt(c.pct_publicas_listadas, 0)}</td></tr>`).join("")}
-    </tbody></table><div class="legend">* entre as universidades que apareceram na lista da empresa.</div></div>
-    <h2>Públicas x privadas por tipo de empresa</h2>
-    <div class="card">${d.publica_vs_privada.map(p => `<div class="row"><b>${esc(d.categorias[p.categoria] || p.categoria)}</b><div class="bar" style="width:${p.pct_publica}%"></div><div class="num">${fmt(p.pct_publica, 0)}%</div></div>`).join("")}
-    <div class="legend">Fatia dos profissionais listados que veio de universidade pública.</div></div>
-    <p class="legend">Dados coletados até ${esc(d.gerado_em)} · ${fmt(d.linhas_coletadas)} combinações empresa e universidade.</p>`;
-  const draw = () => {
-    document.querySelectorAll("#cats button").forEach(b => b.classList.toggle("on", b.dataset.k === visao));
-    document.querySelectorAll("#campos button").forEach(b => b.classList.toggle("on", b.dataset.c === campo));
-    document.getElementById("chart").innerHTML = bars(visoes[visao], campo, campo === "profissionais" ? 0 : 1);
-  };
-  document.getElementById("cats").onclick = e => { if (e.target.dataset.k) { visao = e.target.dataset.k; draw(); } };
-  document.getElementById("campos").onclick = e => { if (e.target.dataset.c) { campo = e.target.dataset.c; draw(); } };
-  draw();
+    <h2>${t().curTitle}</h2><p class="sub">${t().curSub}</p><div class="grid">${curiosidades()}</div>
+    <h2>${t().rankTitle}</h2><p class="sub">${t().rankSub}</p>
+    <div class="card"><div class="tabs" id="cats">${cats.map(k => `<button data-k="${k}" class="${k === state.visao ? "on" : ""}">${esc(label(k))}</button>`).join("")}</div>
+      <div class="tabs" id="campos"><button data-c="profissionais" class="${state.campo === "profissionais" ? "on" : ""}">${t().total}</button><button data-c="por_mil_ex_alunos" class="${state.campo === "por_mil_ex_alunos" ? "on" : ""}">${t().perK}</button></div>
+      <div id="chart">${bars(state.visao === "geral" ? D.ranking_geral : D.ranking_por_categoria[state.visao], state.campo, state.campo === "profissionais" ? 0 : 1)}</div></div>
+    <h2>${t().expCoTitle}</h2><p class="sub">${t().expCoSub}</p>
+    <div class="card"><select id="selco" aria-label="${t().pickCo}">${empresas.map(e => `<option ${e === state.co ? "selected" : ""}>${esc(e)}</option>`).join("")}</select><div id="outco" style="margin-top:12px">${expCo()}</div></div>
+    <h2>${t().expUniTitle}</h2><p class="sub">${t().expUniSub}</p>
+    <div class="card"><select id="seluni" aria-label="${t().pickUni}">${unis.map(u => `<option value="${esc(u)}" ${u === state.uni ? "selected" : ""}>${esc(clean(u))}</option>`).join("")}</select><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
+    <h2>${t().scatTitle}</h2><p class="sub">${t().scatSub}</p><div class="card">${scatter()}</div>
+    <h2>${t().concTitle}</h2><p class="sub">${t().concSub}</p><div class="card">${conc()}</div>
+    <h2>${t().pvpTitle}</h2><p class="sub">${t().pvpSub}</p><div class="card">${pvp}</div>
+    <h2>${t().outTitle}</h2><p class="sub">${t().outSub}</p><div class="card">${out}</div>
+    <h2>${t().faqTitle}</h2>${t().faq.map(([q, a]) => `<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join("")}
+    <h2>${t().limTitle}</h2><ul class="lim">${t().lim.map(x => `<li>${x}</li>`).join("")}</ul>`;
+  document.getElementById("foot").innerHTML = t().foot(D);
+  document.getElementById("cats").onclick = e => { if (e.target.dataset.k) { state.visao = e.target.dataset.k; render(); } };
+  document.getElementById("campos").onclick = e => { if (e.target.dataset.c) { state.campo = e.target.dataset.c; render(); } };
+  document.getElementById("selco").onchange = e => { state.co = e.target.value; document.getElementById("outco").innerHTML = expCo(); };
+  document.getElementById("seluni").onchange = e => { state.uni = e.target.value; document.getElementById("outuni").innerHTML = expUni(); };
 }
 
-fetch("data/resultados.json", { cache: "no-store" }).then(r => r.json()).then(render)
-  .catch(() => { document.getElementById("app").innerHTML = `<div class="card">Não foi possível carregar os dados.</div>`; });
+document.querySelector(".lang").onclick = e => { if (e.target.dataset.l) { L = e.target.dataset.l; localStorage.setItem("lang", L); render(); } };
+const tip = document.getElementById("tip");
+document.addEventListener("pointerover", e => { const c = e.target.closest && e.target.closest("circle[data-tip]"); if (c) { tip.innerHTML = c.dataset.tip; tip.style.display = "block"; } else tip.style.display = "none"; });
+document.addEventListener("pointermove", e => { tip.style.left = Math.min(e.clientX + 12, innerWidth - 220) + "px"; tip.style.top = (e.clientY + 12) + "px"; });
+render();
+fetch("data/resultados.json", { cache: "no-store" }).then(r => r.json()).then(d => { D = d; render(); })
+  .catch(() => { document.getElementById("app").innerHTML = `<div class="card">${t().error}</div>`; });
 </script>
 </body>
 </html>

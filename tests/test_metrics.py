@@ -68,3 +68,19 @@ def test_validacao_pega_empresa_desconhecida(dados):
 
 def test_dados_reais_sao_validos():
     load(Path(__file__).parents[1] / "data")
+
+
+def test_dados_reais_sem_universidade_do_estudo_escondida_em_outra():
+    """Se uma universidade da lista aparece como 'OUTRA: ...', falta um alias em data/aliases.csv."""
+    real = load(Path(__file__).parent.parent / "data")
+    siglas = {_norm(s) for s in real["universidades"]["sigla"]}
+    nomes = {_norm(n) for n in real["universidades"]["nome"]}
+    for s in real["coleta"]["sigla"]:
+        if s.startswith("OUTRA: "):
+            assert _norm(s[7:]) not in siglas | nomes, f"falta alias para {s}"
+
+
+def test_curiosidades_consistentes(dados):
+    c = metrics.curiosidades(metrics.base(dados), dados)
+    assert c["n_empresas"] == dados["empresas"]["empresa"].nunique()
+    assert c["n_universidades_no_top5"] + len(c["sem_top5"]) == c["n_universidades_estudo"]

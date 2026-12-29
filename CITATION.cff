@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it."
+title: "Where Brazil's big tech, fintech and bank talent studied (De onde vêm os profissionais das big techs, fintechs e bancos no Brasil)"
+authors:
+  - family-names: Tavares
+    given-names: Antonio
+repository-code: "https://github.com/tavarestn/universidades-tech"
+url: "https://tavarestn.github.io/universidades-tech/"
+license: MIT
+keywords: [universities, big tech, fintech, banks, Brazil, LinkedIn, open data, labor market]
+date-released: 2026-12-29

@@ -37,6 +37,8 @@
   .fact span { font-size:13.5px; color:var(--txt); }
   .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
   .tabs button { background:transparent; color:var(--txt); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
+  .tabs button.bad { background:#6b2b2b; border-color:#b04a4a; }
+  .chipbtn { background:var(--lime); color:var(--bg); border:0; border-radius:999px; padding:8px 18px; font:inherit; font-weight:600; cursor:pointer; }
   .tabs button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
   select { background:var(--bg); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; font-size:14px; width:100%; max-width:420px; }
   .row { display:grid; grid-template-columns:120px 1fr 78px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
@@ -95,6 +97,8 @@ pt: {
   cCo: 'Empresa', cTop: 'Top instituições', cPct: '% da empresa', cPub: '% públicas*', cNote: '* entre as instituições listadas da empresa.',
   pvpTitle: 'Públicas x privadas', pvpSub: 'Fatia de universidade pública entre os profissionais listados.',
   outTitle: 'Instituições fora da nossa lista', outSub: 'Apareceram no top 5 de alguma empresa mas não estavam entre as 35 universidades do estudo.',
+  quizTitle: 'Adivinhe', quizSub: '5 rodadas. Em qual destas universidades mais gente da empresa estudou? (Toda universidade fora do top 5 tem menos gente que a 5ª colocada.)',
+  quizQ: c => `Em <b>${c}</b>, qual destas universidades tem <b>mais</b> profissionais?`, quizRight: 'Acertou!', quizWrong: 'Não foi dessa vez.', quizTop: 'Top 5 da empresa:', quizNext: 'Próxima', quizEnd: (a, n) => `Você fez ${a} de ${n}.`, quizAgain: 'Jogar de novo', quizStart: 'Começar',
   limTitle: 'Limites do estudo',
   lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn, e inclui gente fora do Brasil ou de outras áreas.','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
   faqTitle: 'Perguntas rápidas',
@@ -131,6 +135,8 @@ en: {
   cCo: 'Company', cTop: 'Top institutions', cPct: '% of company', cPub: '% public*', cNote: '* among the institutions listed for the company.',
   pvpTitle: 'Public vs. private', pvpSub: 'Share of public universities among listed professionals.',
   outTitle: 'Institutions outside our list', outSub: 'Made some company\'s top 5 but were not among the 35 universities in the study.',
+  quizTitle: 'Guess', quizSub: '5 rounds. At which of these universities did the most people from the company study? (Any university outside the top 5 has fewer people than the 5th place.)',
+  quizQ: c => `At <b>${c}</b>, which of these universities has the <b>most</b> professionals?`, quizRight: 'Correct!', quizWrong: 'Not this time.', quizTop: "Company's top 5:", quizNext: 'Next', quizEnd: (a, n) => `You got ${a} of ${n}.`, quizAgain: 'Play again', quizStart: 'Start',
   limTitle: 'Study limits',
   lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only, and includes people abroad or in other fields.','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
   faqTitle: 'Quick questions',
@@ -221,6 +227,28 @@ function conc() {
     `</tbody></table></div><div class="legend">${t().cNote}</div>`;
 }
 
+const Q = { n: 0, score: 0, round: null, done: false, started: false };
+const shuf = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+function newRound() {
+  const base = D.base, emp = [...new Set(base.map(r => r.empresa))];
+  for (let k = 0; k < 50; k++) {
+    const e = shuf(emp)[0], rows = base.filter(r => r.empresa === e).sort((a, b) => b.funcionarios_formados - a.funcionarios_formados);
+    const top = rows[0], inTop = new Set(rows.map(r => r.sigla));
+    const outs = shuf(D.universidades.map(u => u.sigla).filter(x => !inTop.has(x))).slice(0, 3);
+    if (outs.length === 3) return { e, rows, correct: top.sigla, opts: shuf([top.sigla, ...outs]), picked: null };
+  }
+}
+function quizStart() { const el = document.getElementById("quiz"); if (!el) return; if (!Q.started) { el.innerHTML = `<button class="chipbtn" id="qgo">${t().quizStart}</button>`; document.getElementById("qgo").onclick = () => { Object.assign(Q, { n: 0, score: 0, started: true, done: false, round: newRound() }); quizDraw(); }; } else quizDraw(); }
+function quizDraw() {
+  const el = document.getElementById("quiz"), r = Q.round;
+  if (Q.done) { el.innerHTML = `<p><b>${t().quizEnd(Q.score, 5)}</b></p><button class="chipbtn" id="qagain">${t().quizAgain}</button>`; document.getElementById("qagain").onclick = () => { Object.assign(Q, { n: 0, score: 0, done: false, round: newRound() }); quizDraw(); }; return; }
+  const ans = r.picked != null;
+  el.innerHTML = `<p class="legend">${Q.n + 1}/5</p><p>${t().quizQ(esc(r.e))}</p><div class="tabs">${r.opts.map(o => `<button data-o="${esc(o)}" class="${ans ? (o === r.correct ? "on" : o === r.picked ? "bad" : "") : ""}">${esc(o)}</button>`).join("")}</div>` +
+    (ans ? `<p><b>${r.picked === r.correct ? t().quizRight : t().quizWrong}</b> ${t().quizTop} ${r.rows.map(x => esc(clean(x.sigla)) + " (" + fmt(x.funcionarios_formados) + ")").join(", ")}</p><button class="chipbtn" id="qnext">${t().quizNext}</button>` : "");
+  el.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { if (ans) return; r.picked = b.dataset.o; if (r.picked === r.correct) Q.score++; quizDraw(); });
+  const nx = document.getElementById("qnext"); if (nx) nx.onclick = () => { Q.n++; if (Q.n >= 5) Q.done = true; else Q.round = newRound(); quizDraw(); };
+}
+
 function render() {
   document.documentElement.lang = L === "en" ? "en" : "pt-BR";
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
@@ -249,6 +277,7 @@ function render() {
     <div class="card"><select id="selco" aria-label="${t().pickCo}">${empresas.map(e => `<option ${e === state.co ? "selected" : ""}>${esc(e)}</option>`).join("")}</select><div id="outco" style="margin-top:12px">${expCo()}</div></div>
     <h2>${t().expUniTitle}</h2><p class="sub">${t().expUniSub}</p>
     <div class="card"><select id="seluni" aria-label="${t().pickUni}">${unis.map(u => `<option value="${esc(u)}" ${u === state.uni ? "selected" : ""}>${esc(clean(u))}</option>`).join("")}</select><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
+    <h2>${t().quizTitle}</h2><p class="sub">${t().quizSub}</p><div class="card" id="quiz"></div>
     <h2>${t().scatTitle}</h2><p class="sub">${t().scatSub}</p><div class="card">${scatter()}</div>
     <h2>${t().concTitle}</h2><p class="sub">${t().concSub}</p><div class="card">${conc()}</div>
     <h2>${t().pvpTitle}</h2><p class="sub">${t().pvpSub}</p><div class="card">${pvp}</div>
@@ -259,6 +288,7 @@ function render() {
   document.getElementById("cats").onclick = e => { if (e.target.dataset.k) { state.visao = e.target.dataset.k; render(); } };
   document.getElementById("campos").onclick = e => { if (e.target.dataset.c) { state.campo = e.target.dataset.c; render(); } };
   document.getElementById("selco").onchange = e => { state.co = e.target.value; document.getElementById("outco").innerHTML = expCo(); };
+  quizStart();
   document.getElementById("seluni").onchange = e => { state.uni = e.target.value; document.getElementById("outuni").innerHTML = expUni(); };
 }
 

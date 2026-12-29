@@ -57,3 +57,8 @@ Para cada universidade da lista:
 - O LinkedIn mostra só as escolas mais frequentes em cada empresa, então universidades menores tendem a ficar sem dado.
 - Uma pessoa com duas formações conta para as duas.
 - Os números do LinkedIn são aproximados e mudam com o tempo. Toda linha tem data de coleta.
+
+
+## Nota sobre a primeira coleta (2026-12-29)
+
+Na aba Pessoas das empresas, o LinkedIn exibe totais só para as 5 primeiras instituições de "Onde estudaram". Cada empresa tem, portanto, 5 linhas em `coleta.csv`. Duas particularidades das páginas: a UFSCar tem página duplicada (usada a oficial) e a FATEC não tem página única da rede (usada a FATEC-SP). Coleta feita manualmente por terceiros na conta deles, só com totais agregados.

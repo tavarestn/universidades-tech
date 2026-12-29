@@ -1,36 +1,36 @@
 sigla,nome,tipo,uf,linkedin_url,ex_alunos_linkedin,data_coleta
-USP,Universidade de São Paulo,publica,SP,,,
-UNICAMP,Universidade Estadual de Campinas,publica,SP,,,
-UNESP,Universidade Estadual Paulista,publica,SP,,,
-UFSCAR,Universidade Federal de São Carlos,publica,SP,,,
-UNIFESP,Universidade Federal de São Paulo,publica,SP,,,
-UFABC,Universidade Federal do ABC,publica,SP,,,
-ITA,Instituto Tecnológico de Aeronáutica,publica,SP,,,
-FATEC,Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,,,
-UFRJ,Universidade Federal do Rio de Janeiro,publica,RJ,,,
-UFF,Universidade Federal Fluminense,publica,RJ,,,
-UERJ,Universidade do Estado do Rio de Janeiro,publica,RJ,,,
-IME,Instituto Militar de Engenharia,publica,RJ,,,
-UFMG,Universidade Federal de Minas Gerais,publica,MG,,,
-UFRGS,Universidade Federal do Rio Grande do Sul,publica,RS,,,
-UFSC,Universidade Federal de Santa Catarina,publica,SC,,,
-UFPR,Universidade Federal do Paraná,publica,PR,,,
-UTFPR,Universidade Tecnológica Federal do Paraná,publica,PR,,,
-UNB,Universidade de Brasília,publica,DF,,,
-UFPE,Universidade Federal de Pernambuco,publica,PE,,,
-UFC,Universidade Federal do Ceará,publica,CE,,,
-UFBA,Universidade Federal da Bahia,publica,BA,,,
-INSPER,Insper,privada,SP,,,
-FGV,Fundação Getulio Vargas,privada,SP,,,
-MACKENZIE,Universidade Presbiteriana Mackenzie,privada,SP,,,
-PUCSP,Pontifícia Universidade Católica de São Paulo,privada,SP,,,
-FIAP,FIAP,privada,SP,,,
-FEI,Centro Universitário FEI,privada,SP,,,
-MAUA,Instituto Mauá de Tecnologia,privada,SP,,,
-PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,,,
-PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,,,
-PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,MG,,,
-UNIP,Universidade Paulista,privada,SP,,,
-UNINOVE,Universidade Nove de Julho,privada,SP,,,
-ESTACIO,Universidade Estácio de Sá,privada,RJ,,,
-ANHANGUERA,Anhanguera Educacional,privada,SP,,,
+USP,Universidade de São Paulo,publica,SP,https://www.linkedin.com/school/uspoficial/,387412,2026-12-29
+UNICAMP,Universidade Estadual de Campinas,publica,SP,https://www.linkedin.com/school/universidade-estadual-de-campinas/,127383,2026-12-29
+UNESP,Universidade Estadual Paulista,publica,SP,https://www.linkedin.com/school/unesp---universidade-estadual-paulista-j-lio-de-mesquita-filho-/,155415,2026-12-29
+UFSCAR,Universidade Federal de São Carlos,publica,SP,https://www.linkedin.com/school/ufscaroficial/,20258,2026-12-29
+UNIFESP,Universidade Federal de São Paulo,publica,SP,https://www.linkedin.com/school/unifesp/,66284,2026-12-29
+UFABC,Universidade Federal do ABC,publica,SP,https://www.linkedin.com/school/ufabc/,32015,2026-12-29
+ITA,Instituto Tecnológico de Aeronáutica,publica,SP,https://www.linkedin.com/school/ita/,15745,2026-12-29
+FATEC,Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,https://www.linkedin.com/school/faculdade-de-tecnologia-de-são-paulo-fatec-sp/,42418,2026-12-29
+UFRJ,Universidade Federal do Rio de Janeiro,publica,RJ,https://www.linkedin.com/school/ufrjoficial/,114001,2026-12-29
+UFF,Universidade Federal Fluminense,publica,RJ,https://www.linkedin.com/school/universidade-federal-fluminense/,156702,2026-12-29
+UERJ,Universidade do Estado do Rio de Janeiro,publica,RJ,https://www.linkedin.com/school/uerj/,114624,2026-12-29
+IME,Instituto Militar de Engenharia,publica,RJ,https://www.linkedin.com/school/instituto-militar-de-engenharia/,5804,2026-12-29
+UFMG,Universidade Federal de Minas Gerais,publica,MG,https://www.linkedin.com/school/ufmg/,145182,2026-12-29
+UFRGS,Universidade Federal do Rio Grande do Sul,publica,RS,https://www.linkedin.com/school/ufrgsoficial/,126035,2026-12-29
+UFSC,Universidade Federal de Santa Catarina,publica,SC,https://www.linkedin.com/school/ufsc/,107923,2026-12-29
+UFPR,Universidade Federal do Paraná,publica,PR,https://www.linkedin.com/school/ufpr/,124145,2026-12-29
+UTFPR,Universidade Tecnológica Federal do Paraná,publica,PR,https://www.linkedin.com/school/utfpr-oficial/,89313,2026-12-29
+UNB,Universidade de Brasília,publica,DF,https://www.linkedin.com/school/universidade-de-bras-lia/,122609,2026-12-29
+UFPE,Universidade Federal de Pernambuco,publica,PE,https://www.linkedin.com/school/ufpe/,102937,2026-12-29
+UFC,Universidade Federal do Ceará,publica,CE,https://www.linkedin.com/school/ufcinforma/,68528,2026-12-29
+UFBA,Universidade Federal da Bahia,publica,BA,https://www.linkedin.com/school/ufba/,87417,2026-12-29
+INSPER,Insper,privada,SP,https://www.linkedin.com/school/insper-edu/,49606,2026-12-29
+FGV,Fundação Getulio Vargas,privada,SP,https://www.linkedin.com/school/fgv/,646895,2026-12-29
+MACKENZIE,Universidade Presbiteriana Mackenzie,privada,SP,https://www.linkedin.com/school/mackenzie1870/,218337,2026-12-29
+PUCSP,Pontifícia Universidade Católica de São Paulo,privada,SP,https://www.linkedin.com/school/puc-sp/,131595,2026-12-29
+FIAP,FIAP,privada,SP,https://www.linkedin.com/school/fiap/,75913,2026-12-29
+FEI,Centro Universitário FEI,privada,SP,https://www.linkedin.com/school/fei-online/,45583,2026-12-29
+MAUA,Instituto Mauá de Tecnologia,privada,SP,https://www.linkedin.com/school/instituto-maua-de-tecnologia/,21704,2026-12-29
+PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,https://www.linkedin.com/school/puc-rio/,102777,2026-12-29
+PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,https://www.linkedin.com/school/pucrs/,222851,2026-12-29
+PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,MG,https://www.linkedin.com/school/pucminas/,261847,2026-12-29
+UNIP,Universidade Paulista,privada,SP,https://www.linkedin.com/school/unip/,963196,2026-12-29
+UNINOVE,Universidade Nove de Julho,privada,SP,https://www.linkedin.com/school/uninove/,454208,2026-12-29
+ESTACIO,Universidade Estácio de Sá,privada,RJ,https://www.linkedin.com/school/estacio/,1279236,2026-12-29
+ANHANGUERA,Anhanguera Educacional,privada,SP,https://www.linkedin.com/school/anhanguera-educacional-sa/,835100,2026-12-29

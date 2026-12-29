@@ -1,5 +1,2289 @@
 {
   "gerado_em": "2026-12-29",
-  "linhas_coletadas": 0,
-  "status": "aguardando_coleta"
+  "linhas_coletadas": 140,
+  "status": "ok",
+  "ranking_geral": [
+    {
+      "sigla": "FGV",
+      "nome": "Fundação Getulio Vargas",
+      "tipo": "privada",
+      "profissionais": 21167.0,
+      "empresas_com_dado": 26,
+      "ex_alunos_linkedin": 646895.0,
+      "por_mil_ex_alunos": 32.7209207058,
+      "rank_bruto": 1,
+      "rank_ajustado": 1
+    },
+    {
+      "sigla": "ESTACIO",
+      "nome": "Universidade Estácio de Sá",
+      "tipo": "privada",
+      "profissionais": 16390.0,
+      "empresas_com_dado": 15,
+      "ex_alunos_linkedin": 1279236.0,
+      "por_mil_ex_alunos": 12.8123348624,
+      "rank_bruto": 2,
+      "rank_ajustado": 6
+    },
+    {
+      "sigla": "UNIP",
+      "nome": "Universidade Paulista",
+      "tipo": "privada",
+      "profissionais": 15538.0,
+      "empresas_com_dado": 17,
+      "ex_alunos_linkedin": 963196.0,
+      "por_mil_ex_alunos": 16.1317115104,
+      "rank_bruto": 3,
+      "rank_ajustado": 4
+    },
+    {
+      "sigla": "UNINOVE",
+      "nome": "Universidade Nove de Julho",
+      "tipo": "privada",
+      "profissionais": 6690.0,
+      "empresas_com_dado": 9,
+      "ex_alunos_linkedin": 454208.0,
+      "por_mil_ex_alunos": 14.7289347612,
+      "rank_bruto": 4,
+      "rank_ajustado": 5
+    },
+    {
+      "sigla": "MACKENZIE",
+      "nome": "Universidade Presbiteriana Mackenzie",
+      "tipo": "privada",
+      "profissionais": 6396.0,
+      "empresas_com_dado": 10,
+      "ex_alunos_linkedin": 218337.0,
+      "por_mil_ex_alunos": 29.2941645255,
+      "rank_bruto": 5,
+      "rank_ajustado": 2
+    },
+    {
+      "sigla": "ANHANGUERA",
+      "nome": "Anhanguera Educacional",
+      "tipo": "privada",
+      "profissionais": 5435.0,
+      "empresas_com_dado": 8,
+      "ex_alunos_linkedin": 835100.0,
+      "por_mil_ex_alunos": 6.5082026105,
+      "rank_bruto": 6,
+      "rank_ajustado": 9
+    },
+    {
+      "sigla": "USP",
+      "nome": "Universidade de São Paulo",
+      "tipo": "publica",
+      "profissionais": 3569.0,
+      "empresas_com_dado": 12,
+      "ex_alunos_linkedin": 387412.0,
+      "por_mil_ex_alunos": 9.2124146903,
+      "rank_bruto": 7,
+      "rank_ajustado": 7
+    },
+    {
+      "sigla": "FIAP",
+      "nome": "FIAP",
+      "tipo": "privada",
+      "profissionais": 1676.0,
+      "empresas_com_dado": 7,
+      "ex_alunos_linkedin": 75913.0,
+      "por_mil_ex_alunos": 22.0779049702,
+      "rank_bruto": 8,
+      "rank_ajustado": 3
+    },
+    {
+      "sigla": "UFMG",
+      "nome": "Universidade Federal de Minas Gerais",
+      "tipo": "publica",
+      "profissionais": 851.0,
+      "empresas_com_dado": 3,
+      "ex_alunos_linkedin": 145182.0,
+      "por_mil_ex_alunos": 5.8616081883,
+      "rank_bruto": 9,
+      "rank_ajustado": 10
+    },
+    {
+      "sigla": "UFRGS",
+      "nome": "Universidade Federal do Rio Grande do Sul",
+      "tipo": "publica",
+      "profissionais": 461.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 126035.0,
+      "por_mil_ex_alunos": 3.657714127,
+      "rank_bruto": 10,
+      "rank_ajustado": 11
+    },
+    {
+      "sigla": "PUCRS",
+      "nome": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "tipo": "privada",
+      "profissionais": 405.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 222851.0,
+      "por_mil_ex_alunos": 1.8173577861,
+      "rank_bruto": 11,
+      "rank_ajustado": 12
+    },
+    {
+      "sigla": "INSPER",
+      "nome": "Insper",
+      "tipo": "privada",
+      "profissionais": 391.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 49606.0,
+      "por_mil_ex_alunos": 7.882111035,
+      "rank_bruto": 12,
+      "rank_ajustado": 8
+    },
+    {
+      "sigla": "UFF",
+      "nome": "Universidade Federal Fluminense",
+      "tipo": "publica",
+      "profissionais": 276.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 156702.0,
+      "por_mil_ex_alunos": 1.7613048972,
+      "rank_bruto": 13,
+      "rank_ajustado": 13
+    },
+    {
+      "sigla": "UFPR",
+      "nome": "Universidade Federal do Paraná",
+      "tipo": "publica",
+      "profissionais": 131.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 124145.0,
+      "por_mil_ex_alunos": 1.055217689,
+      "rank_bruto": 14,
+      "rank_ajustado": 14
+    },
+    {
+      "sigla": "PUCRIO",
+      "nome": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "tipo": "privada",
+      "profissionais": 66.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 102777.0,
+      "por_mil_ex_alunos": 0.6421670218,
+      "rank_bruto": 15,
+      "rank_ajustado": 15
+    },
+    {
+      "sigla": "UTFPR",
+      "nome": "Universidade Tecnológica Federal do Paraná",
+      "tipo": "publica",
+      "profissionais": 55.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 89313.0,
+      "por_mil_ex_alunos": 0.6158118079,
+      "rank_bruto": 16,
+      "rank_ajustado": 16
+    },
+    {
+      "sigla": "PUCSP",
+      "nome": "Pontifícia Universidade Católica de São Paulo",
+      "tipo": "privada",
+      "profissionais": 41.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 131595.0,
+      "por_mil_ex_alunos": 0.3115619894,
+      "rank_bruto": 17,
+      "rank_ajustado": 18
+    },
+    {
+      "sigla": "UFRJ",
+      "nome": "Universidade Federal do Rio de Janeiro",
+      "tipo": "publica",
+      "profissionais": 41.0,
+      "empresas_com_dado": 1,
+      "ex_alunos_linkedin": 114001.0,
+      "por_mil_ex_alunos": 0.359645968,
+      "rank_bruto": 17,
+      "rank_ajustado": 17
+    }
+  ],
+  "ranking_por_categoria": {
+    "big_tech": [
+      {
+        "sigla": "FGV",
+        "nome": "Fundação Getulio Vargas",
+        "tipo": "privada",
+        "profissionais": 2615.0,
+        "empresas_com_dado": 8,
+        "ex_alunos_linkedin": 646895.0,
+        "por_mil_ex_alunos": 4.0423870953,
+        "rank_bruto": 1,
+        "rank_ajustado": 2
+      },
+      {
+        "sigla": "USP",
+        "nome": "Universidade de São Paulo",
+        "tipo": "publica",
+        "profissionais": 1222.0,
+        "empresas_com_dado": 6,
+        "ex_alunos_linkedin": 387412.0,
+        "por_mil_ex_alunos": 3.1542647104,
+        "rank_bruto": 2,
+        "rank_ajustado": 4
+      },
+      {
+        "sigla": "UNIP",
+        "nome": "Universidade Paulista",
+        "tipo": "privada",
+        "profissionais": 1131.0,
+        "empresas_com_dado": 4,
+        "ex_alunos_linkedin": 963196.0,
+        "por_mil_ex_alunos": 1.1742158398,
+        "rank_bruto": 3,
+        "rank_ajustado": 7
+      },
+      {
+        "sigla": "ESTACIO",
+        "nome": "Universidade Estácio de Sá",
+        "tipo": "privada",
+        "profissionais": 860.0,
+        "empresas_com_dado": 2,
+        "ex_alunos_linkedin": 1279236.0,
+        "por_mil_ex_alunos": 0.6722762649,
+        "rank_bruto": 4,
+        "rank_ajustado": 10
+      },
+      {
+        "sigla": "ANHANGUERA",
+        "nome": "Anhanguera Educacional",
+        "tipo": "privada",
+        "profissionais": 675.0,
+        "empresas_com_dado": 2,
+        "ex_alunos_linkedin": 835100.0,
+        "por_mil_ex_alunos": 0.8082864328,
+        "rank_bruto": 5,
+        "rank_ajustado": 9
+      },
+      {
+        "sigla": "MACKENZIE",
+        "nome": "Universidade Presbiteriana Mackenzie",
+        "tipo": "privada",
+        "profissionais": 491.0,
+        "empresas_com_dado": 5,
+        "ex_alunos_linkedin": 218337.0,
+        "por_mil_ex_alunos": 2.2488171954,
+        "rank_bruto": 6,
+        "rank_ajustado": 5
+      },
+      {
+        "sigla": "UFRGS",
+        "nome": "Universidade Federal do Rio Grande do Sul",
+        "tipo": "publica",
+        "profissionais": 461.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 126035.0,
+        "por_mil_ex_alunos": 3.657714127,
+        "rank_bruto": 7,
+        "rank_ajustado": 3
+      },
+      {
+        "sigla": "PUCRS",
+        "nome": "Pontifícia Universidade Católica do Rio Grande do Sul",
+        "tipo": "privada",
+        "profissionais": 405.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 222851.0,
+        "por_mil_ex_alunos": 1.8173577861,
+        "rank_bruto": 8,
+        "rank_ajustado": 6
+      },
+      {
+        "sigla": "FIAP",
+        "nome": "FIAP",
+        "tipo": "privada",
+        "profissionais": 360.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 75913.0,
+        "por_mil_ex_alunos": 4.7422707573,
+        "rank_bruto": 9,
+        "rank_ajustado": 1
+      },
+      {
+        "sigla": "UFMG",
+        "nome": "Universidade Federal de Minas Gerais",
+        "tipo": "publica",
+        "profissionais": 152.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 145182.0,
+        "por_mil_ex_alunos": 1.0469617446,
+        "rank_bruto": 10,
+        "rank_ajustado": 8
+      },
+      {
+        "sigla": "PUCSP",
+        "nome": "Pontifícia Universidade Católica de São Paulo",
+        "tipo": "privada",
+        "profissionais": 41.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 131595.0,
+        "por_mil_ex_alunos": 0.3115619894,
+        "rank_bruto": 11,
+        "rank_ajustado": 11
+      }
+    ],
+    "tech_br": [
+      {
+        "sigla": "ESTACIO",
+        "nome": "Universidade Estácio de Sá",
+        "tipo": "privada",
+        "profissionais": 3758.0,
+        "empresas_com_dado": 6,
+        "ex_alunos_linkedin": 1279236.0,
+        "por_mil_ex_alunos": 2.9376909343,
+        "rank_bruto": 1,
+        "rank_ajustado": 5
+      },
+      {
+        "sigla": "ANHANGUERA",
+        "nome": "Anhanguera Educacional",
+        "tipo": "privada",
+        "profissionais": 2801.0,
+        "empresas_com_dado": 2,
+        "ex_alunos_linkedin": 835100.0,
+        "por_mil_ex_alunos": 3.3540893306,
+        "rank_bruto": 2,
+        "rank_ajustado": 4
+      },
+      {
+        "sigla": "FGV",
+        "nome": "Fundação Getulio Vargas",
+        "tipo": "privada",
+        "profissionais": 2763.0,
+        "empresas_com_dado": 6,
+        "ex_alunos_linkedin": 646895.0,
+        "por_mil_ex_alunos": 4.2711722923,
+        "rank_bruto": 3,
+        "rank_ajustado": 3
+      },
+      {
+        "sigla": "UNIP",
+        "nome": "Universidade Paulista",
+        "tipo": "privada",
+        "profissionais": 2713.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 963196.0,
+        "por_mil_ex_alunos": 2.816664521,
+        "rank_bruto": 4,
+        "rank_ajustado": 6
+      },
+      {
+        "sigla": "UNINOVE",
+        "nome": "Universidade Nove de Julho",
+        "tipo": "privada",
+        "profissionais": 2357.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 454208.0,
+        "por_mil_ex_alunos": 5.1892525011,
+        "rank_bruto": 5,
+        "rank_ajustado": 1
+      },
+      {
+        "sigla": "USP",
+        "nome": "Universidade de São Paulo",
+        "tipo": "publica",
+        "profissionais": 541.0,
+        "empresas_com_dado": 2,
+        "ex_alunos_linkedin": 387412.0,
+        "por_mil_ex_alunos": 1.3964461607,
+        "rank_bruto": 6,
+        "rank_ajustado": 7
+      },
+      {
+        "sigla": "FIAP",
+        "nome": "FIAP",
+        "tipo": "privada",
+        "profissionais": 337.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 75913.0,
+        "por_mil_ex_alunos": 4.4392923478,
+        "rank_bruto": 7,
+        "rank_ajustado": 2
+      },
+      {
+        "sigla": "UFMG",
+        "nome": "Universidade Federal de Minas Gerais",
+        "tipo": "publica",
+        "profissionais": 164.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 145182.0,
+        "por_mil_ex_alunos": 1.1296166191,
+        "rank_bruto": 8,
+        "rank_ajustado": 8
+      },
+      {
+        "sigla": "PUCRIO",
+        "nome": "Pontifícia Universidade Católica do Rio de Janeiro",
+        "tipo": "privada",
+        "profissionais": 66.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 102777.0,
+        "por_mil_ex_alunos": 0.6421670218,
+        "rank_bruto": 9,
+        "rank_ajustado": 9
+      },
+      {
+        "sigla": "UFRJ",
+        "nome": "Universidade Federal do Rio de Janeiro",
+        "tipo": "publica",
+        "profissionais": 41.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 114001.0,
+        "por_mil_ex_alunos": 0.359645968,
+        "rank_bruto": 10,
+        "rank_ajustado": 10
+      }
+    ],
+    "fintech": [
+      {
+        "sigla": "FGV",
+        "nome": "Fundação Getulio Vargas",
+        "tipo": "privada",
+        "profissionais": 3477.0,
+        "empresas_com_dado": 9,
+        "ex_alunos_linkedin": 646895.0,
+        "por_mil_ex_alunos": 5.3749062831,
+        "rank_bruto": 1,
+        "rank_ajustado": 4
+      },
+      {
+        "sigla": "ESTACIO",
+        "nome": "Universidade Estácio de Sá",
+        "tipo": "privada",
+        "profissionais": 2348.0,
+        "empresas_com_dado": 4,
+        "ex_alunos_linkedin": 1279236.0,
+        "por_mil_ex_alunos": 1.8354705465,
+        "rank_bruto": 2,
+        "rank_ajustado": 9
+      },
+      {
+        "sigla": "UNIP",
+        "nome": "Universidade Paulista",
+        "tipo": "privada",
+        "profissionais": 1972.0,
+        "empresas_com_dado": 7,
+        "ex_alunos_linkedin": 963196.0,
+        "por_mil_ex_alunos": 2.047350695,
+        "rank_bruto": 3,
+        "rank_ajustado": 8
+      },
+      {
+        "sigla": "USP",
+        "nome": "Universidade de São Paulo",
+        "tipo": "publica",
+        "profissionais": 1806.0,
+        "empresas_com_dado": 4,
+        "ex_alunos_linkedin": 387412.0,
+        "por_mil_ex_alunos": 4.6617038192,
+        "rank_bruto": 4,
+        "rank_ajustado": 5
+      },
+      {
+        "sigla": "UNINOVE",
+        "nome": "Universidade Nove de Julho",
+        "tipo": "privada",
+        "profissionais": 1473.0,
+        "empresas_com_dado": 5,
+        "ex_alunos_linkedin": 454208.0,
+        "por_mil_ex_alunos": 3.2430076088,
+        "rank_bruto": 5,
+        "rank_ajustado": 7
+      },
+      {
+        "sigla": "MACKENZIE",
+        "nome": "Universidade Presbiteriana Mackenzie",
+        "tipo": "privada",
+        "profissionais": 1463.0,
+        "empresas_com_dado": 4,
+        "ex_alunos_linkedin": 218337.0,
+        "por_mil_ex_alunos": 6.7006508288,
+        "rank_bruto": 6,
+        "rank_ajustado": 3
+      },
+      {
+        "sigla": "FIAP",
+        "nome": "FIAP",
+        "tipo": "privada",
+        "profissionais": 979.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 75913.0,
+        "por_mil_ex_alunos": 12.896341865,
+        "rank_bruto": 7,
+        "rank_ajustado": 1
+      },
+      {
+        "sigla": "ANHANGUERA",
+        "nome": "Anhanguera Educacional",
+        "tipo": "privada",
+        "profissionais": 931.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 835100.0,
+        "por_mil_ex_alunos": 1.1148365465,
+        "rank_bruto": 8,
+        "rank_ajustado": 11
+      },
+      {
+        "sigla": "UFMG",
+        "nome": "Universidade Federal de Minas Gerais",
+        "tipo": "publica",
+        "profissionais": 535.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 145182.0,
+        "por_mil_ex_alunos": 3.6850298246,
+        "rank_bruto": 9,
+        "rank_ajustado": 6
+      },
+      {
+        "sigla": "INSPER",
+        "nome": "Insper",
+        "tipo": "privada",
+        "profissionais": 391.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 49606.0,
+        "por_mil_ex_alunos": 7.882111035,
+        "rank_bruto": 10,
+        "rank_ajustado": 2
+      },
+      {
+        "sigla": "UFF",
+        "nome": "Universidade Federal Fluminense",
+        "tipo": "publica",
+        "profissionais": 276.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 156702.0,
+        "por_mil_ex_alunos": 1.7613048972,
+        "rank_bruto": 11,
+        "rank_ajustado": 10
+      },
+      {
+        "sigla": "UFPR",
+        "nome": "Universidade Federal do Paraná",
+        "tipo": "publica",
+        "profissionais": 131.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 124145.0,
+        "por_mil_ex_alunos": 1.055217689,
+        "rank_bruto": 12,
+        "rank_ajustado": 12
+      },
+      {
+        "sigla": "UTFPR",
+        "nome": "Universidade Tecnológica Federal do Paraná",
+        "tipo": "publica",
+        "profissionais": 55.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 89313.0,
+        "por_mil_ex_alunos": 0.6158118079,
+        "rank_bruto": 13,
+        "rank_ajustado": 13
+      }
+    ],
+    "banco_tradicional": [
+      {
+        "sigla": "FGV",
+        "nome": "Fundação Getulio Vargas",
+        "tipo": "privada",
+        "profissionais": 12312.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 646895.0,
+        "por_mil_ex_alunos": 19.0324550352,
+        "rank_bruto": 1,
+        "rank_ajustado": 2
+      },
+      {
+        "sigla": "UNIP",
+        "nome": "Universidade Paulista",
+        "tipo": "privada",
+        "profissionais": 9722.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 963196.0,
+        "por_mil_ex_alunos": 10.0934804547,
+        "rank_bruto": 2,
+        "rank_ajustado": 3
+      },
+      {
+        "sigla": "ESTACIO",
+        "nome": "Universidade Estácio de Sá",
+        "tipo": "privada",
+        "profissionais": 9424.0,
+        "empresas_com_dado": 3,
+        "ex_alunos_linkedin": 1279236.0,
+        "por_mil_ex_alunos": 7.3668971167,
+        "rank_bruto": 3,
+        "rank_ajustado": 4
+      },
+      {
+        "sigla": "MACKENZIE",
+        "nome": "Universidade Presbiteriana Mackenzie",
+        "tipo": "privada",
+        "profissionais": 4442.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 218337.0,
+        "por_mil_ex_alunos": 20.3446965013,
+        "rank_bruto": 4,
+        "rank_ajustado": 1
+      },
+      {
+        "sigla": "UNINOVE",
+        "nome": "Universidade Nove de Julho",
+        "tipo": "privada",
+        "profissionais": 2860.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 454208.0,
+        "por_mil_ex_alunos": 6.2966746513,
+        "rank_bruto": 5,
+        "rank_ajustado": 5
+      },
+      {
+        "sigla": "ANHANGUERA",
+        "nome": "Anhanguera Educacional",
+        "tipo": "privada",
+        "profissionais": 1028.0,
+        "empresas_com_dado": 1,
+        "ex_alunos_linkedin": 835100.0,
+        "por_mil_ex_alunos": 1.2309903006,
+        "rank_bruto": 6,
+        "rank_ajustado": 6
+      }
+    ]
+  },
+  "concentracao": [
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "top_universidades": "UFPR, PUCPR, Universidade Positivo, FAE, UTFPR",
+      "pct_top5": 54.0184453228,
+      "pct_publicas_listadas": 45.3658536585
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, ESPM, USP, MACKENZIE, PUCSP",
+      "pct_top5": 53.0303030303,
+      "pct_publicas_listadas": 21.7857142857
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, FIAP, ESPM, USP, MACKENZIE",
+      "pct_top5": 48.7119437939,
+      "pct_publicas_listadas": 16.5064102564
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "top_universidades": "Unisinos, UFRGS, PUCRS, FGV, Feevale",
+      "pct_top5": 48.1142857143,
+      "pct_publicas_listadas": 18.2501979414
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "top_universidades": "PUC Minas, UFMG, Una, ESTACIO, FGV",
+      "pct_top5": 47.4213606437,
+      "pct_publicas_listadas": 20.6324720401
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "top_universidades": "USP, FGV, ESPM, MACKENZIE, UFMG",
+      "pct_top5": 40.069247718,
+      "pct_publicas_listadas": 41.3982717989
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, FIAP, UNIP, USP, MACKENZIE",
+      "pct_top5": 31.2185686654,
+      "pct_publicas_listadas": 15.365551425
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "top_universidades": "UNINOVE, UNIP, FGV, MACKENZIE, Anhembi Morumbi",
+      "pct_top5": 31.0607503333,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, USP, FIAP, UNIP, MACKENZIE",
+      "pct_top5": 27.8249218401,
+      "pct_publicas_listadas": 19.9036918138
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "top_universidades": "FGV, USP, MACKENZIE, INSPER, FIAP",
+      "pct_top5": 27.4169346195,
+      "pct_publicas_listadas": 21.3057075841
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "top_universidades": "FGV, MACKENZIE, USP, Ibmec, UNIP",
+      "pct_top5": 26.1247345047,
+      "pct_publicas_listadas": 16.4818920916
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "top_universidades": "ESTACIO, UNIP, UNINOVE, ANHANGUERA, FGV",
+      "pct_top5": 26.0087241003,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "top_universidades": "FGV, ANBIMA, ESTACIO, UNIP, ANHANGUERA",
+      "pct_top5": 25.8633306617,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "top_universidades": "UNINOVE, UNIP, Anhembi Morumbi, FMU, ANHANGUERA",
+      "pct_top5": 25.5800118977,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "top_universidades": "FGV, ESTACIO, UNIP, MACKENZIE, ANBIMA",
+      "pct_top5": 24.7825304457,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "top_universidades": "USP, FGV, UNINOVE, Anhembi Morumbi, FIAP",
+      "pct_top5": 23.7832310838,
+      "pct_publicas_listadas": 32.4591573517
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "top_universidades": "ESTACIO, FGV, UNIP, ANHANGUERA, UNINOVE",
+      "pct_top5": 23.2927675137,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, UNIP, ESTACIO, ANHANGUERA, PUC-Campinas",
+      "pct_top5": 22.8438449848,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "top_universidades": "ESTACIO, UNIP, UNINOVE, FGV, Anhembi Morumbi",
+      "pct_top5": 22.0328010358,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "top_universidades": "ESTACIO, ANHANGUERA, FGV, UNIP, UFF",
+      "pct_top5": 21.9145093317,
+      "pct_publicas_listadas": 10.8320251177
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "top_universidades": "J&F Investimentos, ESTACIO, FGV, FIAP, UNIP",
+      "pct_top5": 20.3301742586,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "top_universidades": "UNIP, ANBIMA, FGV, ESTACIO, UNINOVE",
+      "pct_top5": 18.787271868,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "top_universidades": "FGV, USP, UNINOVE, UNIP, MACKENZIE",
+      "pct_top5": 17.9865771812,
+      "pct_publicas_listadas": 22.3880597015
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "top_universidades": "FGV, ESTACIO, USP, UNIP, ANHANGUERA",
+      "pct_top5": 16.0089115213,
+      "pct_publicas_listadas": 21.62027833
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "top_universidades": "ANHANGUERA, ESTACIO, UNIP, UNINOVE, FGV",
+      "pct_top5": 15.2566909117,
+      "pct_publicas_listadas": 0.0
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "top_universidades": "PUCRIO, FGV, ESTACIO, UFRJ, USP",
+      "pct_top5": 15.2564102564,
+      "pct_publicas_listadas": 33.1932773109
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "top_universidades": "USP, ESTACIO, FGV, MBA USP/Esalq, FIAP",
+      "pct_top5": 14.7476451568,
+      "pct_publicas_listadas": 23.97521449
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "top_universidades": "PUC Minas, UFMG, Una, ESTACIO, FGV",
+      "pct_top5": 10.4987212276,
+      "pct_publicas_listadas": 19.9756394641
+    }
+  ],
+  "publica_vs_privada": [
+    {
+      "categoria": "banco_tradicional",
+      "privada": 39788.0,
+      "publica": 0.0,
+      "pct_publica": 0.0
+    },
+    {
+      "categoria": "big_tech",
+      "privada": 6578.0,
+      "publica": 1835.0,
+      "pct_publica": 21.8114822299
+    },
+    {
+      "categoria": "fintech",
+      "privada": 13034.0,
+      "publica": 2803.0,
+      "pct_publica": 17.6990591652
+    },
+    {
+      "categoria": "tech_br",
+      "privada": 14795.0,
+      "publica": 746.0,
+      "pct_publica": 4.800205907
+    }
+  ],
+  "categorias": {
+    "big_tech": "Big techs",
+    "tech_br": "Techs brasileiras",
+    "fintech": "Fintechs",
+    "banco_tradicional": "Bancos tradicionais"
+  },
+  "empresas": [
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 3177.0
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 2239.0
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 12568.0
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 528.0
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 10528.0
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 2585.0
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 1281.0
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "funcionarios_brasil_linkedin": 5250.0
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 56644.0
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 14226.0
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 1560.0
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 15859.0
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 4634.0
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "funcionarios_brasil_linkedin": 7820.0
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 9780.0
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 6542.0
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 5468.0
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 5251.0
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 9170.0
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 11627.0
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 10358.0
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 9330.0
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 1681.0
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 759.0
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "funcionarios_brasil_linkedin": 1490.0
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "funcionarios_brasil_linkedin": 100014.0
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "funcionarios_brasil_linkedin": 88874.0
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "funcionarios_brasil_linkedin": 28697.0
+    }
+  ],
+  "base": [
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 288.0,
+      "pct_da_empresa": 2.2915340547,
+      "por_mil_ex_alunos": 0.344868878
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 444.0,
+      "pct_da_empresa": 3.5327816677,
+      "por_mil_ex_alunos": 0.3470821647
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 524.0,
+      "pct_da_empresa": 4.1693189052,
+      "por_mil_ex_alunos": 0.810023265
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 321.0,
+      "pct_da_empresa": 2.5541056652,
+      "por_mil_ex_alunos": 0.3332655036
+    },
+    {
+      "empresa": "Amazon",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 435.0,
+      "pct_da_empresa": 3.4611712285,
+      "por_mil_ex_alunos": 1.1228356375
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 757.0,
+      "pct_da_empresa": 8.1136120043,
+      "por_mil_ex_alunos": 1.1702053656
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 381.0,
+      "pct_da_empresa": 4.0836012862,
+      "por_mil_ex_alunos": 5.0189032182
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "sigla": "INSPER",
+      "tipo": "privada",
+      "funcionarios_formados": 391.0,
+      "pct_da_empresa": 4.1907824223,
+      "por_mil_ex_alunos": 7.882111035
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 484.0,
+      "pct_da_empresa": 5.1875669882,
+      "por_mil_ex_alunos": 2.2167566652
+    },
+    {
+      "empresa": "BTG Pactual",
+      "categoria": "fintech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 545.0,
+      "pct_da_empresa": 5.8413719185,
+      "por_mil_ex_alunos": 1.4067710861
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 221.0,
+      "pct_da_empresa": 4.041697147,
+      "por_mil_ex_alunos": 0.1727593657
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 211.0,
+      "pct_da_empresa": 3.8588149232,
+      "por_mil_ex_alunos": 0.3261734903
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "OUTRA: PUC Minas",
+      "tipo": "outra",
+      "funcionarios_formados": 1153.0,
+      "pct_da_empresa": 21.0863204097,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Una",
+      "tipo": "outra",
+      "funcionarios_formados": 473.0,
+      "pct_da_empresa": 8.650329188,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Banco Inter",
+      "categoria": "fintech",
+      "sigla": "UFMG",
+      "tipo": "publica",
+      "funcionarios_formados": 535.0,
+      "pct_da_empresa": 9.7841989759,
+      "por_mil_ex_alunos": 3.6850298246
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 3169.0,
+      "pct_da_empresa": 3.5657222585,
+      "por_mil_ex_alunos": 2.4772598645
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 3388.0,
+      "pct_da_empresa": 3.8121385332,
+      "por_mil_ex_alunos": 5.2373259957
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "sigla": "OUTRA: ANBIMA",
+      "tipo": "outra",
+      "funcionarios_formados": 3556.0,
+      "pct_da_empresa": 4.001170196,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 2860.0,
+      "pct_da_empresa": 3.2180390215,
+      "por_mil_ex_alunos": 6.2966746513
+    },
+    {
+      "empresa": "Bradesco",
+      "categoria": "banco_tradicional",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 3724.0,
+      "pct_da_empresa": 4.1902018588,
+      "por_mil_ex_alunos": 3.8662951258
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 327.0,
+      "pct_da_empresa": 6.22738526,
+      "por_mil_ex_alunos": 0.5054916177
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 316.0,
+      "pct_da_empresa": 6.0179013521,
+      "por_mil_ex_alunos": 1.4473039384
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Anhembi Morumbi",
+      "tipo": "outra",
+      "funcionarios_formados": 239.0,
+      "pct_da_empresa": 4.5515139973,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 414.0,
+      "pct_da_empresa": 7.8842125309,
+      "por_mil_ex_alunos": 0.9114766803
+    },
+    {
+      "empresa": "C6 Bank",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 335.0,
+      "pct_da_empresa": 6.3797371929,
+      "por_mil_ex_alunos": 0.3478004477
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 68.0,
+      "pct_da_empresa": 4.0452111838,
+      "por_mil_ex_alunos": 0.081427374
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Anhembi Morumbi",
+      "tipo": "outra",
+      "funcionarios_formados": 72.0,
+      "pct_da_empresa": 4.2831647829,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "sigla": "OUTRA: FMU",
+      "tipo": "outra",
+      "funcionarios_formados": 69.0,
+      "pct_da_empresa": 4.1046995836,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 128.0,
+      "pct_da_empresa": 7.6145151695,
+      "por_mil_ex_alunos": 0.2818092152
+    },
+    {
+      "empresa": "Creditas",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 93.0,
+      "pct_da_empresa": 5.5324211779,
+      "por_mil_ex_alunos": 0.0965535571
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "sigla": "OUTRA: FAE",
+      "tipo": "outra",
+      "funcionarios_formados": 61.0,
+      "pct_da_empresa": 8.0368906456,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "sigla": "OUTRA: PUCPR",
+      "tipo": "outra",
+      "funcionarios_formados": 101.0,
+      "pct_da_empresa": 13.3069828722,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Universidade Positivo",
+      "tipo": "outra",
+      "funcionarios_formados": 62.0,
+      "pct_da_empresa": 8.1686429513,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "sigla": "UFPR",
+      "tipo": "publica",
+      "funcionarios_formados": 131.0,
+      "pct_da_empresa": 17.2595520422,
+      "por_mil_ex_alunos": 1.055217689
+    },
+    {
+      "empresa": "EBANX",
+      "categoria": "fintech",
+      "sigla": "UTFPR",
+      "tipo": "publica",
+      "funcionarios_formados": 55.0,
+      "pct_da_empresa": 7.2463768116,
+      "por_mil_ex_alunos": 0.6158118079
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 334.0,
+      "pct_da_empresa": 10.5130626377,
+      "por_mil_ex_alunos": 0.5163125391
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 153.0,
+      "pct_da_empresa": 4.8158640227,
+      "por_mil_ex_alunos": 0.7007515904
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: ESPM",
+      "tipo": "outra",
+      "funcionarios_formados": 259.0,
+      "pct_da_empresa": 8.1523449795,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "sigla": "UFMG",
+      "tipo": "publica",
+      "funcionarios_formados": 152.0,
+      "pct_da_empresa": 4.7843877872,
+      "por_mil_ex_alunos": 1.0469617446
+    },
+    {
+      "empresa": "Google",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 375.0,
+      "pct_da_empresa": 11.8035882908,
+      "por_mil_ex_alunos": 0.9679617565
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 113.0,
+      "pct_da_empresa": 1.4450127877,
+      "por_mil_ex_alunos": 0.0883339743
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 73.0,
+      "pct_da_empresa": 0.9335038363,
+      "por_mil_ex_alunos": 0.1128467526
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "OUTRA: PUC Minas",
+      "tipo": "outra",
+      "funcionarios_formados": 349.0,
+      "pct_da_empresa": 4.462915601,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "OUTRA: Una",
+      "tipo": "outra",
+      "funcionarios_formados": 122.0,
+      "pct_da_empresa": 1.5601023018,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Hotmart",
+      "categoria": "tech_br",
+      "sigla": "UFMG",
+      "tipo": "publica",
+      "funcionarios_formados": 164.0,
+      "pct_da_empresa": 2.0971867008,
+      "por_mil_ex_alunos": 1.1296166191
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 387.0,
+      "pct_da_empresa": 3.6759118541,
+      "por_mil_ex_alunos": 0.4634175548
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 416.0,
+      "pct_da_empresa": 3.9513677812,
+      "por_mil_ex_alunos": 0.3251941002
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 627.0,
+      "pct_da_empresa": 5.9555471125,
+      "por_mil_ex_alunos": 0.9692453953
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: PUC-Campinas",
+      "tipo": "outra",
+      "funcionarios_formados": 377.0,
+      "pct_da_empresa": 3.5809270517,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "IBM",
+      "categoria": "big_tech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 598.0,
+      "pct_da_empresa": 5.6800911854,
+      "por_mil_ex_alunos": 0.6208497544
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 4728.0,
+      "pct_da_empresa": 4.7273381727,
+      "por_mil_ex_alunos": 3.6959560238
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 7096.0,
+      "pct_da_empresa": 7.0950066991,
+      "por_mil_ex_alunos": 10.9693226876
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 4442.0,
+      "pct_da_empresa": 4.4413782071,
+      "por_mil_ex_alunos": 20.3446965013
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "sigla": "OUTRA: ANBIMA",
+      "tipo": "outra",
+      "funcionarios_formados": 3954.0,
+      "pct_da_empresa": 3.9534465175,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Itaú Unibanco",
+      "categoria": "banco_tradicional",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 4566.0,
+      "pct_da_empresa": 4.5653608495,
+      "por_mil_ex_alunos": 4.7404681913
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 2138.0,
+      "pct_da_empresa": 3.7744509569,
+      "por_mil_ex_alunos": 2.5601724344
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 1962.0,
+      "pct_da_empresa": 3.4637384366,
+      "por_mil_ex_alunos": 1.5337279439
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 1248.0,
+      "pct_da_empresa": 2.2032342349,
+      "por_mil_ex_alunos": 1.9292157151
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 1580.0,
+      "pct_da_empresa": 2.7893510345,
+      "por_mil_ex_alunos": 3.4785824996
+    },
+    {
+      "empresa": "Mercado Livre",
+      "categoria": "tech_br",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 1714.0,
+      "pct_da_empresa": 3.0259162489,
+      "por_mil_ex_alunos": 1.7794924398
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 76.0,
+      "pct_da_empresa": 14.3939393939,
+      "por_mil_ex_alunos": 0.1174842903
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 41.0,
+      "pct_da_empresa": 7.7651515152,
+      "por_mil_ex_alunos": 0.1877831059
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: ESPM",
+      "tipo": "outra",
+      "funcionarios_formados": 61.0,
+      "pct_da_empresa": 11.553030303,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "sigla": "PUCSP",
+      "tipo": "privada",
+      "funcionarios_formados": 41.0,
+      "pct_da_empresa": 7.7651515152,
+      "por_mil_ex_alunos": 0.3115619894
+    },
+    {
+      "empresa": "Meta",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 61.0,
+      "pct_da_empresa": 11.553030303,
+      "por_mil_ex_alunos": 0.1574551124
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 226.0,
+      "pct_da_empresa": 10.0937918714,
+      "por_mil_ex_alunos": 0.3493611792
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 105.0,
+      "pct_da_empresa": 4.6895935686,
+      "por_mil_ex_alunos": 1.3831623042
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 83.0,
+      "pct_da_empresa": 3.707012059,
+      "por_mil_ex_alunos": 0.3801462876
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 85.0,
+      "pct_da_empresa": 3.7963376507,
+      "por_mil_ex_alunos": 0.0882478748
+    },
+    {
+      "empresa": "Microsoft",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 124.0,
+      "pct_da_empresa": 5.5381866905,
+      "por_mil_ex_alunos": 0.3200726875
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 61.0,
+      "pct_da_empresa": 4.0939597315,
+      "por_mil_ex_alunos": 0.0942966015
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 43.0,
+      "pct_da_empresa": 2.8859060403,
+      "por_mil_ex_alunos": 0.1969432574
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 57.0,
+      "pct_da_empresa": 3.8255033557,
+      "por_mil_ex_alunos": 0.1254931661
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 47.0,
+      "pct_da_empresa": 3.1543624161,
+      "por_mil_ex_alunos": 0.0487958837
+    },
+    {
+      "empresa": "Neon",
+      "categoria": "fintech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 60.0,
+      "pct_da_empresa": 4.0268456376,
+      "por_mil_ex_alunos": 0.154873881
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 464.0,
+      "pct_da_empresa": 4.7443762781,
+      "por_mil_ex_alunos": 0.7172725094
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 351.0,
+      "pct_da_empresa": 3.5889570552,
+      "por_mil_ex_alunos": 4.6237139884
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Anhembi Morumbi",
+      "tipo": "outra",
+      "funcionarios_formados": 362.0,
+      "pct_da_empresa": 3.7014314928,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 394.0,
+      "pct_da_empresa": 4.0286298569,
+      "por_mil_ex_alunos": 0.8674439904
+    },
+    {
+      "empresa": "Nubank",
+      "categoria": "fintech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 755.0,
+      "pct_da_empresa": 7.7198364008,
+      "por_mil_ex_alunos": 1.9488296697
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 299.0,
+      "pct_da_empresa": 11.5667311412,
+      "por_mil_ex_alunos": 0.4622079317
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 139.0,
+      "pct_da_empresa": 5.3771760155,
+      "por_mil_ex_alunos": 1.8310434313
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 118.0,
+      "pct_da_empresa": 4.5647969052,
+      "por_mil_ex_alunos": 0.540448939
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 127.0,
+      "pct_da_empresa": 4.912959381,
+      "por_mil_ex_alunos": 0.131852707
+    },
+    {
+      "empresa": "Oracle",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 124.0,
+      "pct_da_empresa": 4.7969052224,
+      "por_mil_ex_alunos": 0.3200726875
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 447.0,
+      "pct_da_empresa": 4.8745910578,
+      "por_mil_ex_alunos": 0.5352652377
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 678.0,
+      "pct_da_empresa": 7.3936750273,
+      "por_mil_ex_alunos": 0.530003846
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 270.0,
+      "pct_da_empresa": 2.9443838604,
+      "por_mil_ex_alunos": 0.4173783999
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 480.0,
+      "pct_da_empresa": 5.2344601963,
+      "por_mil_ex_alunos": 1.0567845569
+    },
+    {
+      "empresa": "PagBank",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 510.0,
+      "pct_da_empresa": 5.5616139586,
+      "por_mil_ex_alunos": 0.5294872487
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 275.0,
+      "pct_da_empresa": 4.2036074595,
+      "por_mil_ex_alunos": 0.2149720614
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 247.0,
+      "pct_da_empresa": 3.7756037909,
+      "por_mil_ex_alunos": 0.3818239436
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 247.0,
+      "pct_da_empresa": 3.7756037909,
+      "por_mil_ex_alunos": 3.2537246585
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "sigla": "OUTRA: J&F Investimentos",
+      "tipo": "outra",
+      "funcionarios_formados": 314.0,
+      "pct_da_empresa": 4.7997554265,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "PicPay",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 247.0,
+      "pct_da_empresa": 3.7756037909,
+      "por_mil_ex_alunos": 0.256437942
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 264.0,
+      "pct_da_empresa": 5.6970220112,
+      "por_mil_ex_alunos": 0.206373179
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 177.0,
+      "pct_da_empresa": 3.819594303,
+      "por_mil_ex_alunos": 0.2736147288
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "sigla": "OUTRA: Anhembi Morumbi",
+      "tipo": "outra",
+      "funcionarios_formados": 150.0,
+      "pct_da_empresa": 3.2369443246,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 189.0,
+      "pct_da_empresa": 4.0785498489,
+      "por_mil_ex_alunos": 0.4161089193
+    },
+    {
+      "empresa": "QuintoAndar",
+      "categoria": "tech_br",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 241.0,
+      "pct_da_empresa": 5.2006905481,
+      "por_mil_ex_alunos": 0.2502086803
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 325.0,
+      "pct_da_empresa": 6.1904761905,
+      "por_mil_ex_alunos": 0.5023999258
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: Feevale",
+      "tipo": "outra",
+      "funcionarios_formados": 221.0,
+      "pct_da_empresa": 4.2095238095,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: Unisinos",
+      "tipo": "outra",
+      "funcionarios_formados": 1114.0,
+      "pct_da_empresa": 21.219047619,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "sigla": "PUCRS",
+      "tipo": "privada",
+      "funcionarios_formados": 405.0,
+      "pct_da_empresa": 7.7142857143,
+      "por_mil_ex_alunos": 1.8173577861
+    },
+    {
+      "empresa": "SAP",
+      "categoria": "big_tech",
+      "sigla": "UFRGS",
+      "tipo": "publica",
+      "funcionarios_formados": 461.0,
+      "pct_da_empresa": 8.780952381,
+      "por_mil_ex_alunos": 3.657714127
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 204.0,
+      "pct_da_empresa": 15.925058548,
+      "por_mil_ex_alunos": 0.3153525688
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 116.0,
+      "pct_da_empresa": 9.0554254489,
+      "por_mil_ex_alunos": 1.5280650218
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 96.0,
+      "pct_da_empresa": 7.4941451991,
+      "por_mil_ex_alunos": 0.4396872724
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "sigla": "OUTRA: ESPM",
+      "tipo": "outra",
+      "funcionarios_formados": 105.0,
+      "pct_da_empresa": 8.1967213115,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Salesforce",
+      "categoria": "big_tech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 103.0,
+      "pct_da_empresa": 8.0405932865,
+      "por_mil_ex_alunos": 0.2658668291
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 1028.0,
+      "pct_da_empresa": 3.5822559849,
+      "por_mil_ex_alunos": 1.2309903006
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 1527.0,
+      "pct_da_empresa": 5.3211137053,
+      "por_mil_ex_alunos": 1.1936812285
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 1828.0,
+      "pct_da_empresa": 6.3700038332,
+      "por_mil_ex_alunos": 2.8258063519
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "sigla": "OUTRA: ANBIMA",
+      "tipo": "outra",
+      "funcionarios_formados": 1607.0,
+      "pct_da_empresa": 5.5998884901,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "Santander Brasil",
+      "categoria": "banco_tradicional",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 1432.0,
+      "pct_da_empresa": 4.9900686483,
+      "por_mil_ex_alunos": 1.4867171375
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 416.0,
+      "pct_da_empresa": 3.5778790746,
+      "por_mil_ex_alunos": 0.4981439349
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 1174.0,
+      "pct_da_empresa": 10.0971875806,
+      "por_mil_ex_alunos": 0.9177352732
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 367.0,
+      "pct_da_empresa": 3.1564462028,
+      "por_mil_ex_alunos": 0.5673254547
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "sigla": "UFF",
+      "tipo": "publica",
+      "funcionarios_formados": 276.0,
+      "pct_da_empresa": 2.3737851552,
+      "por_mil_ex_alunos": 1.7613048972
+    },
+    {
+      "empresa": "Stone",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 315.0,
+      "pct_da_empresa": 2.7092113185,
+      "por_mil_ex_alunos": 0.3270362418
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "sigla": "ANHANGUERA",
+      "tipo": "privada",
+      "funcionarios_formados": 663.0,
+      "pct_da_empresa": 4.1805914623,
+      "por_mil_ex_alunos": 0.7939168962
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 922.0,
+      "pct_da_empresa": 5.8137335267,
+      "por_mil_ex_alunos": 0.7207426933
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 763.0,
+      "pct_da_empresa": 4.8111482439,
+      "por_mil_ex_alunos": 1.1794804412
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "sigla": "UNINOVE",
+      "tipo": "privada",
+      "funcionarios_formados": 588.0,
+      "pct_da_empresa": 3.707673876,
+      "por_mil_ex_alunos": 1.2945610821
+    },
+    {
+      "empresa": "TOTVS",
+      "categoria": "tech_br",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 758.0,
+      "pct_da_empresa": 4.7796204048,
+      "por_mil_ex_alunos": 0.786963401
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 43.0,
+      "pct_da_empresa": 2.7564102564,
+      "por_mil_ex_alunos": 0.0336138132
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 50.0,
+      "pct_da_empresa": 3.2051282051,
+      "por_mil_ex_alunos": 0.0772922963
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "sigla": "PUCRIO",
+      "tipo": "privada",
+      "funcionarios_formados": 66.0,
+      "pct_da_empresa": 4.2307692308,
+      "por_mil_ex_alunos": 0.6421670218
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "sigla": "UFRJ",
+      "tipo": "publica",
+      "funcionarios_formados": 41.0,
+      "pct_da_empresa": 2.6282051282,
+      "por_mil_ex_alunos": 0.359645968
+    },
+    {
+      "empresa": "VTEX",
+      "categoria": "tech_br",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 38.0,
+      "pct_da_empresa": 2.4358974359,
+      "por_mil_ex_alunos": 0.0980867913
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 773.0,
+      "pct_da_empresa": 7.4628306623,
+      "por_mil_ex_alunos": 1.1949389004
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "sigla": "MACKENZIE",
+      "tipo": "privada",
+      "funcionarios_formados": 620.0,
+      "pct_da_empresa": 5.9857115273,
+      "por_mil_ex_alunos": 2.8396469678
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "sigla": "OUTRA: Ibmec",
+      "tipo": "outra",
+      "funcionarios_formados": 442.0,
+      "pct_da_empresa": 4.2672330566,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "sigla": "UNIP",
+      "tipo": "privada",
+      "funcionarios_formados": 425.0,
+      "pct_da_empresa": 4.1031087082,
+      "por_mil_ex_alunos": 0.4412393739
+    },
+    {
+      "empresa": "XP Inc.",
+      "categoria": "fintech",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 446.0,
+      "pct_da_empresa": 4.3058505503,
+      "por_mil_ex_alunos": 1.1512291824
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "sigla": "ESTACIO",
+      "tipo": "privada",
+      "funcionarios_formados": 454.0,
+      "pct_da_empresa": 3.1913398004,
+      "por_mil_ex_alunos": 0.3548993305
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "sigla": "FGV",
+      "tipo": "privada",
+      "funcionarios_formados": 452.0,
+      "pct_da_empresa": 3.1772810347,
+      "por_mil_ex_alunos": 0.6987223583
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "sigla": "FIAP",
+      "tipo": "privada",
+      "funcionarios_formados": 337.0,
+      "pct_da_empresa": 2.3689020104,
+      "por_mil_ex_alunos": 4.4392923478
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "sigla": "OUTRA: MBA USP/Esalq",
+      "tipo": "outra",
+      "funcionarios_formados": 352.0,
+      "pct_da_empresa": 2.4743427527,
+      "por_mil_ex_alunos": null
+    },
+    {
+      "empresa": "iFood",
+      "categoria": "tech_br",
+      "sigla": "USP",
+      "tipo": "publica",
+      "funcionarios_formados": 503.0,
+      "pct_da_empresa": 3.5357795586,
+      "por_mil_ex_alunos": 1.2983593694
+    }
+  ]
 }

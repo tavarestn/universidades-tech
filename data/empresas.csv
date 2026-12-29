@@ -1,29 +1,29 @@
 empresa,categoria,linkedin_url,funcionarios_brasil_linkedin,data_coleta
-Google,big_tech,,,
-Microsoft,big_tech,,,
-Amazon,big_tech,,,
-Meta,big_tech,,,
-IBM,big_tech,,,
-Oracle,big_tech,,,
-Salesforce,big_tech,,,
-SAP,big_tech,,,
-Mercado Livre,tech_br,,,
-iFood,tech_br,,,
-VTEX,tech_br,,,
-TOTVS,tech_br,,,
-QuintoAndar,tech_br,,,
-Hotmart,tech_br,,,
-Nubank,fintech,,,
-PicPay,fintech,,,
-Banco Inter,fintech,,,
-C6 Bank,fintech,,,
-PagBank,fintech,,,
-Stone,fintech,,,
-XP Inc.,fintech,,,
-BTG Pactual,fintech,,,
-Creditas,fintech,,,
-EBANX,fintech,,,
-Neon,fintech,,,
-Itaú Unibanco,banco_tradicional,,,
-Bradesco,banco_tradicional,,,
-Santander Brasil,banco_tradicional,,,
+Google,big_tech,https://www.linkedin.com/company/google/,3177,2026-12-29
+Microsoft,big_tech,https://www.linkedin.com/company/microsoft/,2239,2026-12-29
+Amazon,big_tech,https://www.linkedin.com/company/amazon/,12568,2026-12-29
+Meta,big_tech,https://www.linkedin.com/company/meta/,528,2026-12-29
+IBM,big_tech,https://www.linkedin.com/company/ibm/,10528,2026-12-29
+Oracle,big_tech,https://www.linkedin.com/company/oracle/,2585,2026-12-29
+Salesforce,big_tech,https://www.linkedin.com/company/salesforce/,1281,2026-12-29
+SAP,big_tech,https://www.linkedin.com/company/sap/,5250,2026-12-29
+Mercado Livre,tech_br,https://www.linkedin.com/company/mercadolivre-com/,56644,2026-12-29
+iFood,tech_br,https://www.linkedin.com/company/ifood-/,14226,2026-12-29
+VTEX,tech_br,https://www.linkedin.com/company/vtex/,1560,2026-12-29
+TOTVS,tech_br,https://www.linkedin.com/company/totvs/,15859,2026-12-29
+QuintoAndar,tech_br,https://www.linkedin.com/company/quintoandar-com-br/,4634,2026-12-29
+Hotmart,tech_br,https://www.linkedin.com/company/hotmart/,7820,2026-12-29
+Nubank,fintech,https://www.linkedin.com/company/nubank/,9780,2026-12-29
+PicPay,fintech,https://www.linkedin.com/company/picpay/,6542,2026-12-29
+Banco Inter,fintech,https://www.linkedin.com/company/inter/,5468,2026-12-29
+C6 Bank,fintech,https://www.linkedin.com/company/c6bankoficial/,5251,2026-12-29
+PagBank,fintech,https://www.linkedin.com/company/pagbank/,9170,2026-12-29
+Stone,fintech,https://www.linkedin.com/company/stone-co/,11627,2026-12-29
+XP Inc.,fintech,https://www.linkedin.com/company/xpinc/,10358,2026-12-29
+BTG Pactual,fintech,https://www.linkedin.com/company/btgpactual/,9330,2026-12-29
+Creditas,fintech,https://www.linkedin.com/company/creditasbr/,1681,2026-12-29
+EBANX,fintech,https://www.linkedin.com/company/ebanx/,759,2026-12-29
+Neon,fintech,https://www.linkedin.com/company/timeneon/,1490,2026-12-29
+Itaú Unibanco,banco_tradicional,https://www.linkedin.com/company/itau/,100014,2026-12-29
+Bradesco,banco_tradicional,https://www.linkedin.com/company/bradesco/,88874,2026-12-29
+Santander Brasil,banco_tradicional,https://www.linkedin.com/company/grupo-santander-brasil/,28697,2026-12-29

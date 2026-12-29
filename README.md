@@ -2,7 +2,7 @@
 
 Estudo aberto sobre **quais universidades mais aparecem entre os profissionais de big techs, fintechs, techs brasileiras e bancos tradicionais no Brasil**, com o ranking bruto e o ranking ajustado pelo tamanho de cada universidade.
 
-> **Status:** coleta de dados em andamento. A estrutura, a análise e os testes estão prontos. Os resultados aparecem sozinhos na página assim que `data/coleta.csv` for preenchido.
+> **Status:** primeira coleta feita em 2026-12-29 (28 empresas, 35 universidades, 140 linhas). **Limitação importante:** o LinkedIn só mostra o número das 5 primeiras instituições de cada empresa. Por isso o estudo retrata o **top 5 de cada empresa**, não o ranking completo. Universidade fora do top 5 de uma empresa é **sem dado**, não zero, e o ranking geral tende a favorecer universidades grandes. Leia os números com isso em mente.
 
 📊 **Página interativa:** https://tavarestn.github.io/universidades-tech/
 

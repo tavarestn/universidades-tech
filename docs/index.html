@@ -243,7 +243,7 @@ function quizDraw() {
   const el = document.getElementById("quiz"), r = Q.round;
   if (Q.done) { el.innerHTML = `<p><b>${t().quizEnd(Q.score, 5)}</b></p><button class="chipbtn" id="qagain">${t().quizAgain}</button>`; document.getElementById("qagain").onclick = () => { Object.assign(Q, { n: 0, score: 0, done: false, round: newRound() }); quizDraw(); }; return; }
   const ans = r.picked != null;
-  el.innerHTML = `<p class="legend">${Q.n + 1}/5</p><p>${t().quizQ(esc(r.e))}</p><div class="tabs">${r.opts.map(o => `<button data-o="${esc(o)}" class="${ans ? (o === r.correct ? "on" : o === r.picked ? "bad" : "") : ""}">${esc(o)}</button>`).join("")}</div>` +
+  el.innerHTML = `<p class="legend">${Q.n + 1}/5</p><p>${t().quizQ(esc(r.e))}</p><div class="tabs">${r.opts.map(o => `<button data-o="${esc(o)}" class="${ans ? (o === r.correct ? "on" : o === r.picked ? "bad" : "") : ""}">${esc(clean(o))}</button>`).join("")}</div>` +
     (ans ? `<p><b>${r.picked === r.correct ? t().quizRight : t().quizWrong}</b> ${t().quizTop} ${r.rows.map(x => esc(clean(x.sigla)) + " (" + fmt(x.funcionarios_formados) + ")").join(", ")}</p><button class="chipbtn" id="qnext">${t().quizNext}</button>` : "");
   el.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { if (ans) return; r.picked = b.dataset.o; if (r.picked === r.correct) Q.score++; quizDraw(); });
   const nx = document.getElementById("qnext"); if (nx) nx.onclick = () => { Q.n++; if (Q.n >= 5) Q.done = true; else Q.round = newRound(); quizDraw(); };

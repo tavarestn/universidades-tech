@@ -62,6 +62,8 @@ tests/                testes com dados fictícios
 - Mostra onde os ex-alunos **trabalham hoje**, não quem foi contratado nem quando.
 - Só conta quem tem LinkedIn e preencheu a formação.
 - Universidade que não aparece na lista de uma empresa é tratada como **sem dado**, nunca como zero.
+- A taxa "a cada mil ex-alunos" soma só as empresas em que a universidade entrou no top 5, então é um piso, não uma taxa exata. O tamanho da universidade vem do LinkedIn e pode incluir alunos atuais.
+- Público ou privado das instituições fora da lista de 35 é classificação nossa (`data/outras_instituicoes.csv`).
 
 ## Como contribuir
 

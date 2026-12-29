@@ -9,3 +9,6 @@ Full details in Portuguese: [METODOLOGIA.md](METODOLOGIA.md).
 5. **Metrics:** raw count per university; per-1,000-alumni rate; top-5 concentration per company; public vs. private share.
 6. **Rule:** missing is never zero.
 7. **Ethics:** totals only, manual collection, no names or profiles.
+
+8. **Per-1,000 rate is a floor:** it sums only companies where the university made the top 5.
+9. **Other institutions:** public/private for names outside the 35-university list comes from `data/outras_instituicoes.csv` (our classification).

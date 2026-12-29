@@ -67,7 +67,9 @@ tests/                   tests
 - Shows where alumni **work today**, not hiring or timing.
 - Only people with a LinkedIn profile and education filled in.
 - "No data" is never zero. A person with two degrees counts for both.
-- University size is measured only via LinkedIn alumni totals.
+- University size is measured only via LinkedIn alumni totals (which may include current students).
+- The per-1,000 rate sums only the companies where a university made the top 5, so it is a floor, not an exact rate.
+- Public/private for institutions outside the 35-university list is our own classification (`data/outras_instituicoes.csv`).
 
 ## Cite and contribute
 

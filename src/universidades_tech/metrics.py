@@ -18,6 +18,11 @@ def base(dados: dict[str, pd.DataFrame]) -> pd.DataFrame:
     c = c.merge(
         dados["universidades"][["sigla", "nome", "tipo", "uf", "ex_alunos_linkedin"]], on="sigla", how="left"
     )
+    # Instituições fora da lista do estudo: tipo vem de data/outras_instituicoes.csv (se existir).
+    outras = dados.get("outras")
+    if outras is not None and len(outras):
+        mapa = {f"OUTRA: {n}": t for n, t in zip(outras["nome_no_linkedin"], outras["tipo"])}
+        c["tipo"] = c["tipo"].fillna(c["sigla"].map(mapa))
     c["tipo"] = c["tipo"].fillna("outra")
     c["pct_da_empresa"] = 100 * c["funcionarios_formados"] / c["funcionarios_brasil_linkedin"]
     c["por_mil_ex_alunos"] = 1000 * c["funcionarios_formados"] / c["ex_alunos_linkedin"]

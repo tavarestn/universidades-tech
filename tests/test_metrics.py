@@ -84,3 +84,11 @@ def test_curiosidades_consistentes(dados):
     c = metrics.curiosidades(metrics.base(dados), dados)
     assert c["n_empresas"] == dados["empresas"]["empresa"].nunique()
     assert c["n_universidades_no_top5"] + len(c["sem_top5"]) == c["n_universidades_estudo"]
+
+
+def test_dados_reais_toda_instituicao_de_fora_tem_tipo():
+    """Public x private precisa cobrir o top 5 inteiro; cada 'OUTRA' deve estar em outras_instituicoes.csv."""
+    real = load(Path(__file__).parent.parent / "data")
+    b = metrics.base(real)
+    sem_tipo = b[b["tipo"] == "outra"]["sigla"].unique()
+    assert len(sem_tipo) == 0, f"classifique em data/outras_instituicoes.csv: {list(sem_tipo)}"

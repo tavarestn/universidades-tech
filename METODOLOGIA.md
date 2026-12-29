@@ -62,3 +62,9 @@ Para cada universidade da lista:
 ## Nota sobre a primeira coleta (2026-12-29)
 
 Na aba Pessoas das empresas, o LinkedIn exibe totais só para as 5 primeiras instituições de "Onde estudaram". Cada empresa tem, portanto, 5 linhas em `coleta.csv`. Duas particularidades das páginas: a UFSCar tem página duplicada (usada a oficial) e a FATEC não tem página única da rede (usada a FATEC-SP). Coleta feita manualmente por terceiros na conta deles, só com totais agregados.
+
+
+## Limites adicionais
+
+- A taxa por mil ex-alunos soma só as empresas em que a universidade entrou no top 5, então é um piso.
+- Público ou privado das instituições fora das 35 universidades vem de `data/outras_instituicoes.csv` (classificação nossa).

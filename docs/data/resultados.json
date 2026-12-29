@@ -873,7 +873,7 @@
       "categoria": "tech_br",
       "top_universidades": "USP, ESTACIO, FGV, MBA USP/Esalq, FIAP",
       "pct_top5": 14.7476451568,
-      "pct_publicas_listadas": 23.97521449
+      "pct_publicas_listadas": 40.7530981888
     },
     {
       "empresa": "Hotmart",
@@ -892,21 +892,21 @@
     },
     {
       "categoria": "big_tech",
-      "privada": 6578.0,
+      "privada": 8715.0,
       "publica": 1835.0,
-      "pct_publica": 21.8114822299
+      "pct_publica": 17.3933649289
     },
     {
       "categoria": "fintech",
-      "privada": 14187.0,
+      "privada": 16068.0,
       "publica": 2803.0,
-      "pct_publica": 16.4979399647
+      "pct_publica": 14.8534788829
     },
     {
       "categoria": "tech_br",
-      "privada": 15144.0,
-      "publica": 746.0,
-      "pct_publica": 4.694776589
+      "privada": 15416.0,
+      "publica": 1098.0,
+      "pct_publica": 6.6489039603
     }
   ],
   "categorias": {
@@ -1544,7 +1544,7 @@
       "empresa": "Banco Inter",
       "categoria": "fintech",
       "sigla": "OUTRA: Una",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 473.0,
       "pct_da_empresa": 8.650329188,
       "por_mil_ex_alunos": null
@@ -1625,7 +1625,7 @@
       "empresa": "C6 Bank",
       "categoria": "fintech",
       "sigla": "OUTRA: Anhembi Morumbi",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 239.0,
       "pct_da_empresa": 4.5515139973,
       "por_mil_ex_alunos": null
@@ -1661,7 +1661,7 @@
       "empresa": "Creditas",
       "categoria": "fintech",
       "sigla": "OUTRA: Anhembi Morumbi",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 72.0,
       "pct_da_empresa": 4.2831647829,
       "por_mil_ex_alunos": null
@@ -1670,7 +1670,7 @@
       "empresa": "Creditas",
       "categoria": "fintech",
       "sigla": "OUTRA: FMU",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 69.0,
       "pct_da_empresa": 4.1046995836,
       "por_mil_ex_alunos": null
@@ -1697,7 +1697,7 @@
       "empresa": "EBANX",
       "categoria": "fintech",
       "sigla": "OUTRA: FAE",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 61.0,
       "pct_da_empresa": 8.0368906456,
       "por_mil_ex_alunos": null
@@ -1706,7 +1706,7 @@
       "empresa": "EBANX",
       "categoria": "fintech",
       "sigla": "OUTRA: PUCPR",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 101.0,
       "pct_da_empresa": 13.3069828722,
       "por_mil_ex_alunos": null
@@ -1715,7 +1715,7 @@
       "empresa": "EBANX",
       "categoria": "fintech",
       "sigla": "OUTRA: Universidade Positivo",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 62.0,
       "pct_da_empresa": 8.1686429513,
       "por_mil_ex_alunos": null
@@ -1760,7 +1760,7 @@
       "empresa": "Google",
       "categoria": "big_tech",
       "sigla": "OUTRA: ESPM",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 259.0,
       "pct_da_empresa": 8.1523449795,
       "por_mil_ex_alunos": null
@@ -1805,7 +1805,7 @@
       "empresa": "Hotmart",
       "categoria": "tech_br",
       "sigla": "OUTRA: Una",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 122.0,
       "pct_da_empresa": 1.5601023018,
       "por_mil_ex_alunos": null
@@ -1859,7 +1859,7 @@
       "empresa": "IBM",
       "categoria": "big_tech",
       "sigla": "OUTRA: PUC-Campinas",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 377.0,
       "pct_da_empresa": 3.5809270517,
       "por_mil_ex_alunos": null
@@ -1976,7 +1976,7 @@
       "empresa": "Meta",
       "categoria": "big_tech",
       "sigla": "OUTRA: ESPM",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 61.0,
       "pct_da_empresa": 11.553030303,
       "por_mil_ex_alunos": null
@@ -2111,7 +2111,7 @@
       "empresa": "Nubank",
       "categoria": "fintech",
       "sigla": "OUTRA: Anhembi Morumbi",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 362.0,
       "pct_da_empresa": 3.7014314928,
       "por_mil_ex_alunos": null
@@ -2282,7 +2282,7 @@
       "empresa": "QuintoAndar",
       "categoria": "tech_br",
       "sigla": "OUTRA: Anhembi Morumbi",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 150.0,
       "pct_da_empresa": 3.2369443246,
       "por_mil_ex_alunos": null
@@ -2318,7 +2318,7 @@
       "empresa": "SAP",
       "categoria": "big_tech",
       "sigla": "OUTRA: Feevale",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 221.0,
       "pct_da_empresa": 4.2095238095,
       "por_mil_ex_alunos": null
@@ -2327,7 +2327,7 @@
       "empresa": "SAP",
       "categoria": "big_tech",
       "sigla": "OUTRA: Unisinos",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 1114.0,
       "pct_da_empresa": 21.219047619,
       "por_mil_ex_alunos": null
@@ -2381,7 +2381,7 @@
       "empresa": "Salesforce",
       "categoria": "big_tech",
       "sigla": "OUTRA: ESPM",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 105.0,
       "pct_da_empresa": 8.1967213115,
       "por_mil_ex_alunos": null
@@ -2588,7 +2588,7 @@
       "empresa": "XP Inc.",
       "categoria": "fintech",
       "sigla": "OUTRA: Ibmec",
-      "tipo": "outra",
+      "tipo": "privada",
       "funcionarios_formados": 442.0,
       "pct_da_empresa": 4.2672330566,
       "por_mil_ex_alunos": null
@@ -2642,7 +2642,7 @@
       "empresa": "iFood",
       "categoria": "tech_br",
       "sigla": "OUTRA: MBA USP/Esalq",
-      "tipo": "outra",
+      "tipo": "publica",
       "funcionarios_formados": 352.0,
       "pct_da_empresa": 2.4743427527,
       "por_mil_ex_alunos": null

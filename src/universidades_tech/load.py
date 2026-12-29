@@ -24,7 +24,9 @@ def load(data_dir: str | Path) -> dict[str, pd.DataFrame]:
     validate(unis, emps, coleta)
     coleta = remove_nao_universidades(coleta, d / "nao_universidades.csv")
     coleta = resolve_universidades(coleta, aliases, unis)
-    return {"universidades": unis, "empresas": emps, "coleta": coleta}
+    arq = d / "outras_instituicoes.csv"
+    outras = pd.read_csv(arq) if arq.exists() else pd.DataFrame(columns=["nome_no_linkedin", "tipo", "observacao"])
+    return {"universidades": unis, "empresas": emps, "coleta": coleta, "outras": outras}
 
 
 def remove_nao_universidades(coleta: pd.DataFrame, arquivo: Path) -> pd.DataFrame:

@@ -3834,6 +3834,20 @@
         "por_100_formados_alvo": 274.5485812554
       },
       {
+        "sigla": "PUCRS",
+        "profissionais": 6735.0,
+        "em_banco_tradicional": 3563.0,
+        "em_big_tech": 824.0,
+        "em_fintech": 1244.0,
+        "em_tech_br": 1104.0,
+        "nome": "Pontifícia Universidade Católica do Rio Grande do Sul",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 222851.0,
+        "por_mil_ex_alunos": 30.2219868881,
+        "formados_areas_alvo_2025": 1162,
+        "por_100_formados_alvo": 579.604130809
+      },
+      {
         "sigla": "PUCSP",
         "profissionais": 4063.0,
         "em_banco_tradicional": 2013.0,
@@ -3944,6 +3958,20 @@
         "por_mil_ex_alunos": 12.284463504,
         "formados_areas_alvo_2025": 1844,
         "por_100_formados_alvo": 104.3926247289
+      },
+      {
+        "sigla": "PUCRIO",
+        "profissionais": 1881.0,
+        "em_banco_tradicional": 311.0,
+        "em_big_tech": 460.0,
+        "em_fintech": 784.0,
+        "em_tech_br": 326.0,
+        "nome": "Pontifícia Universidade Católica do Rio de Janeiro",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 102777.0,
+        "por_mil_ex_alunos": 18.3017601214,
+        "formados_areas_alvo_2025": 685,
+        "por_100_formados_alvo": 274.598540146
       },
       {
         "sigla": "FATEC",

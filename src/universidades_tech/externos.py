@@ -69,7 +69,8 @@ def contra_ruf(ranking: pd.DataFrame, ruf: pd.DataFrame, campo: str = "por_mil_e
     x["rank_estudo"] = x[campo].rank(ascending=False, method="min")
     x["rank_ruf_mercado"] = x["ruf_mercado_posicao"].rank(ascending=True, method="min")
     x["diferenca"] = x["rank_ruf_mercado"] - x["rank_estudo"]  # positivo = estudo vê mais do que o RUF
-    rho = x["rank_estudo"].corr(x["rank_ruf_mercado"], method="spearman")
+    # Spearman = Pearson sobre as posições (com média nos empates); assim não depende do scipy.
+    rho = x[campo].rank(ascending=False).corr(x["ruf_mercado_posicao"].rank(ascending=True))
     return {"tabela": x.sort_values("rank_estudo").reset_index(drop=True), "spearman": round(float(rho), 2), "n": len(x)}
 
 

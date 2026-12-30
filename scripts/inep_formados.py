@@ -23,7 +23,7 @@ REGRAS = {
     "UNIFESP": {"ies": r"^Universidade Federal De São Paulo$"},
     "UFABC": {"ies": r"^Fundação Universidade Federal Do Abc$|^Universidade Federal Do Abc$"},
     "ITA": {"co": [602]},
-    "FATEC": {"mant": r"Paula Souza"},
+    "FATEC": {"co": [34]},  # a página do LinkedIn coletada é a da Fatec São Paulo
     "UFRJ": {"ies": r"^Universidade Federal Do Rio De Janeiro$"},
     "UFF": {"ies": r"^Universidade Federal Fluminense$"},
     "UERJ": {"ies": r"^Universidade Do Estado Do Rio De Janeiro$"},

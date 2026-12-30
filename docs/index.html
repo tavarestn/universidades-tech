@@ -111,7 +111,7 @@ pt: {
     rU: 'Universidade', rE: 'Neste estudo', rR: 'RUF Mercado', rD: 'Diferença',
     covT: 'Quanto o LinkedIn cobre de cada empresa', covS: 'Funcionários no LinkedIn com filtro Brasil divididos pelo número oficial publicado pela empresa.',
     cE: 'Empresa', cL: 'LinkedIn', cO: 'Oficial', cP: 'Cobertura', cA: 'Abrangência do número oficial',
-    matT: 'Contagem completa (2ª coleta)', matWait: 'Em andamento: a 2ª coleta conta cada universidade em cada empresa, sem o corte do top 5. Quando chegar, esta parte se atualiza sozinha.',
+    matT: 'Contagem completa (2ª coleta)', matN: n => `${n} universidades já contadas em todas as 28 empresas, sem o corte do top 5. As outras ainda estão sendo coletadas.`, matTot: 'Número de profissionais', matPf: 'A cada 100 formados por ano (INEP)', matWait: 'Em andamento: a 2ª coleta conta cada universidade em cada empresa, sem o corte do top 5. Quando chegar, esta parte se atualiza sozinha.',
   },
   limTitle: 'Limites do estudo',
   lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn e pode incluir alunos atuais. Por isso a taxa "a cada mil" é uma estimativa.','A taxa "a cada mil ex-alunos" soma só as empresas em que a universidade entrou no top 5. Quanto mais empresas fora do top 5, mais ela subestima. Trate como um piso.','Públicas x privadas: instituições fora da lista foram classificadas por nós em data/outras_instituicoes.csv (o "MBA USP/Esalq" conta como pública).','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
@@ -162,7 +162,7 @@ en: {
     rU: 'University', rE: 'This study', rR: 'RUF Market', rD: 'Difference',
     covT: 'How much of each company LinkedIn covers', covS: 'Employees on LinkedIn filtered to Brazil divided by the official number the company publishes.',
     cE: 'Company', cL: 'LinkedIn', cO: 'Official', cP: 'Coverage', cA: 'Scope of the official number',
-    matT: 'Full count (2nd collection)', matWait: 'In progress: the 2nd collection counts every university at every company, with no top-5 cut. This section updates by itself when it lands.',
+    matT: 'Full count (2nd collection)', matN: n => `${n} universities already counted at all 28 companies, with no top-5 cut. The rest are still being collected.`, matTot: 'Number of professionals', matPf: 'Per 100 graduates per year (INEP)', matWait: 'In progress: the 2nd collection counts every university at every company, with no top-5 cut. This section updates by itself when it lands.',
   },
   limTitle: 'Study limits',
   lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only and may include current students, so the per-1,000 rate is an estimate.','The per-1,000 rate sums only the companies where the university made the top 5. The more companies it missed, the more it underestimates. Treat it as a floor.','Public vs. private: institutions outside our list were classified by us in data/outras_instituicoes.csv ("MBA USP/Esalq" counts as public).','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
@@ -287,7 +287,13 @@ function externosHtml() {
   const fora = pfAll.filter(r => r.por_100_formados_alvo > lim), pf = pfAll.filter(r => r.por_100_formados_alvo <= lim).slice(0, 12);
   const ruf = E.ruf.tabela.map(r => `<tr><td>${esc(r.sigla)}</td><td class="num">${r.rank_estudo}º</td><td class="num">${r.rank_ruf_mercado}º</td><td class="num">${r.diferenca > 0 ? "+" : ""}${r.diferenca}</td></tr>`).join("");
   const cov = E.cobertura.map(r => `<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.funcionarios_brasil_linkedin)}</td><td class="num">${fmt(r.funcionarios_oficial)}</td><td class="num"><b>${fmt(r.cobertura_pct, 0)}%</b></td><td>${esc(r.abrangencia)}</td></tr>`).join("");
-  const mat = E.matriz_status === "ok" ? barsGen(E.matriz.slice(0, 15), "profissionais", 0) : `<p class="sub">${x.matWait}</p>`;
+  let mat = `<p class="sub">${x.matWait}</p>`;
+  if (E.matriz_status === "ok") {
+    const mp = E.matriz.filter(r => r.por_100_formados_alvo != null).sort((a, b) => b.por_100_formados_alvo - a.por_100_formados_alvo);
+    const mlim = mp.length > 1 ? mp[1].por_100_formados_alvo * 1.6 : Infinity;
+    const mfora = mp.filter(r => r.por_100_formados_alvo > mlim);
+    mat = `<p class="sub">${x.matN(E.matriz.length)}</p><h3>${x.matTot}</h3>${barsGen(E.matriz.slice(0, 19), "profissionais", 0)}<h3>${x.matPf}</h3>${barsGen(mp.filter(r => r.por_100_formados_alvo <= mlim), "por_100_formados_alvo", 0)}${mfora.map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.por_100_formados_alvo, 0))}</p>`).join("")}`;
+  }
   return `<h2>${x.title}</h2><p class="sub">${x.sub}</p>
     <h3>${x.infT}</h3><p class="sub">${x.infS}</p><div class="card">${barsGen(inf, "ex_alunos_por_formado_ano", 0)}</div>
     <h3>${x.pfT}</h3><p class="sub">${x.pfS}</p><div class="card">${barsGen(pf, "por_100_formados_alvo", 1)}${fora.map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.por_100_formados_alvo, 0))}</p>`).join("")}</div>

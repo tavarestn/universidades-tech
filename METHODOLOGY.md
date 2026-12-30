@@ -15,7 +15,7 @@ Full details in Portuguese: [METODOLOGIA.md](METODOLOGIA.md).
 
 ## External sources (added 2026-12-30)
 
-- **INEP, Higher Education Census 2025** microdata (`curso` and `ies` tables): undergraduate graduates (`QT_CONCLUINTE_TOTAL`, `TP_NIVEL_ACADEMICO = 1`); target fields are CINE broad fields 4, 5, 6 and 7. Networks with several institutions (Estácio, Anhanguera, Fatec, FGV, Uninove) sum all of them; codes are in `codigos_inep`. Graduates are a yearly flow and alumni are a stock, so graduates are a relative size yardstick only.
+- **INEP, Higher Education Census 2025** microdata (`curso` and `ies` tables): undergraduate graduates (`QT_CONCLUINTE_TOTAL`, `TP_NIVEL_ACADEMICO = 1`); target fields are CINE broad fields 4, 5, 6 and 7. Networks with several institutions (Estácio, Anhanguera, FGV, Uninove) sum all of them; Fatec uses Fatec São Paulo only (code 34), the LinkedIn page collected; codes are in `codigos_inep`. Graduates are a yearly flow and alumni are a stock, so graduates are a relative size yardstick only.
 - **RUF 2026** public data: overall rank, score and Market rank only. RUF ranks universities, so ITA, IME, Fatec, Insper, FGV, FIAP, FEI, Mauá and Anhanguera have no score.
 - **Official headcount**: Bradesco and Santander Brasil at 2025-12-31 from Q4 2025 results; Nubank at 2025-12-31 from its 20-F, which is global.
 - **QS** blocks automated access (HTTP 403); we did not work around it.

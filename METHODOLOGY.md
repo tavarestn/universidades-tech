@@ -12,3 +12,12 @@ Full details in Portuguese: [METODOLOGIA.md](METODOLOGIA.md).
 
 8. **Per-1,000 rate is a floor:** it sums only companies where the university made the top 5.
 9. **Other institutions:** public/private for names outside the 35-university list comes from `data/outras_instituicoes.csv` (our classification).
+
+## External sources (added 2026-12-30)
+
+- **INEP, Higher Education Census 2025** microdata (`curso` and `ies` tables): undergraduate graduates (`QT_CONCLUINTE_TOTAL`, `TP_NIVEL_ACADEMICO = 1`); target fields are CINE broad fields 4, 5, 6 and 7. Networks with several institutions (Estácio, Anhanguera, Fatec, FGV, Uninove) sum all of them; codes are in `codigos_inep`. Graduates are a yearly flow and alumni are a stock, so graduates are a relative size yardstick only.
+- **RUF 2026** public data: overall rank, score and Market rank only. RUF ranks universities, so ITA, IME, Fatec, Insper, FGV, FIAP, FEI, Mauá and Anhanguera have no score.
+- **Official headcount**: Bradesco and Santander Brasil at 2025-12-31 from Q4 2025 results; Nubank at 2025-12-31 from its 20-F, which is global.
+- **QS** blocks automated access (HTTP 403); we did not work around it.
+- **2nd collection** (`data/matriz_universidade_empresa.csv`, 980 rows): each university x each company from the university Alumni tab, Brazil filter, company added under "Where they work". A university enters the matrix ranking only when all 28 companies are filled.
+

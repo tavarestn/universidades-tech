@@ -19,6 +19,24 @@ Todo mundo "sabe" que USP, Unicamp e ITA dominam as big techs. Mas a USP também
 
 O estudo também compara **públicas e privadas** e mede **quanto cada empresa depende de poucas universidades**.
 
+## Comparação com fontes oficiais
+
+| Fonte | O que usamos | Arquivo |
+|---|---|---|
+| INEP, Censo da Educação Superior 2025 (microdados) | Formados de graduação em 2025 por universidade, no total e em negócios, computação, engenharia e ciências exatas; parte que veio do ensino a distância | `data/inep_formados_2025.csv` (refeito por `scripts/inep_formados.py`) |
+| RUF 2026, Folha de S.Paulo | Posição geral e o indicador **Mercado**, que vem de pesquisas Datafolha com empregadores | `data/ruf_2026.csv` |
+| Relatórios das empresas | Número oficial de funcionários, para medir quanto o LinkedIn cobre de cada empresa | `data/funcionarios_oficiais.csv` |
+
+O que isso mostra (primeira coleta):
+
+- **A página da FGV no LinkedIn é inflada.** Ela mostra 447 ex-alunos para cada formado de graduação da FGV em 2025; a maioria das universidades fica entre 20 e 50. A página mistura MBA, cursos curtos e várias escolas, então a liderança da FGV nos rankings do LinkedIn não deve ser lida como efeito da graduação.
+- **Com uma régua oficial** (profissionais a cada 100 formados por ano nas áreas-alvo), lideram Mackenzie, Unip, Insper e USP.
+- **O que o RH diz preferir e onde o pessoal estudou concordam só em parte:** Spearman de 0,34 entre a posição no RUF Mercado e a posição neste estudo (15 universidades).
+- **A cobertura do LinkedIn muda muito por empresa:** cerca de 98% do número oficial do Nubank, 108% do Bradesco e 58% do Santander Brasil. Compare fatias dentro de uma empresa, não entre empresas.
+- **Uma 2ª coleta está em andamento**: cada universidade contada em cada empresa, sem o corte do top 5. O código já está pronto (`data/matriz_universidade_empresa.csv`).
+
+A reputação entre empregadores do QS também foi considerada, mas o QS bloqueia acesso automatizado, então ficou de fora.
+
 ## Escopo
 
 - **35 universidades**: federais, estaduais, institutos como ITA e IME, Fatec, privadas de elite como Insper e FGV, e privadas de grande porte como Unip e Uninove, para comparação.

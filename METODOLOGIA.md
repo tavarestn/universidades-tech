@@ -50,6 +50,18 @@ Para cada universidade da lista:
 - Nomes diferentes da mesma universidade (por exemplo, "Escola Politécnica da USP" e "Universidade de São Paulo") são unidos pela tabela `data/aliases.csv`. Quando os dois aparecem, usamos o **maior** valor, não a soma, porque a mesma pessoa costuma listar as duas páginas.
 - Instituições fora da lista do estudo ficam guardadas como `OUTRA` e não entram no ranking.
 
+## Fontes externas (adicionado em 2026-12-30)
+
+- **INEP, Censo da Educação Superior 2025.** Microdados em https://download.inep.gov.br/microdados/microdados_censo_educacao_superior_2025.zip, tabelas `curso` e `ies`. Somamos `QT_CONCLUINTE_TOTAL` dos cursos de graduação (`TP_NIVEL_ACADEMICO = 1`). Áreas-alvo são as áreas gerais CINE 4 (negócios, administração e direito), 5 (ciências naturais, matemática e estatística), 6 (computação e TIC) e 7 (engenharia). Redes com várias instituições (Estácio, Anhanguera, Fatec, FGV, Uninove) somam todas as instituições da rede; os códigos usados ficam em `codigos_inep`. Para o Mackenzie usamos só a Universidade Presbiteriana Mackenzie (código 22), que é a página do LinkedIn coletada.
+- **Formados é um fluxo, ex-alunos é um estoque.** Formados de um ano servem como régua de tamanho relativo, não como total de ex-alunos.
+- **RUF 2026.** Dados públicos do ranking em https://ruf.folha.uol.com.br/2026/ranking-de-universidades/mercado/. Guardamos só a posição geral, a nota e a posição no indicador Mercado. O RUF só avalia universidades, então ITA, IME, Fatec, Insper, FGV, FIAP, FEI, Mauá e Anhanguera ficam sem nota. Para a Estácio, o RUF avalia só a Universidade Estácio de Sá.
+- **Funcionários oficiais.** Bradesco e Santander Brasil em 31/12/2025, pelos balanços do 4T25; Nubank em 31/12/2025, pelo 20-F, que é global (Brasil, México e Colômbia). Há um ano de diferença para a coleta do LinkedIn.
+- **QS.** O site do QS bloqueia acesso automatizado (HTTP 403). Não contornamos o bloqueio.
+
+## Segunda coleta (em andamento)
+
+`data/matriz_universidade_empresa.csv` tem uma linha para cada universidade e cada empresa (980). Na aba Ex-alunos de cada universidade, com o filtro Brasil, a empresa é adicionada em "Onde trabalham" e o total é anotado (`metodo = faceta`). Quando isso não é possível, usamos a busca por nome (`metodo = busca`), que também conta ex-funcionários. Uma universidade só entra no ranking da matriz quando todas as 28 empresas estão preenchidas. `data/facetas_empresas.csv` guarda os quadros "O que estudaram" e "O que fazem" de cada empresa.
+
 ## Limites
 
 - Mostra onde os ex-alunos trabalham hoje, não quem foi contratado nem quando.

@@ -57,6 +57,7 @@
   details { margin:8px 0; } summary { cursor:pointer; font-weight:600; }
   ul.lim li { margin:6px 0; color:var(--mut); }
   a { color:var(--lime); }
+  h3 { font-size:15px; margin:22px 0 4px; }
   footer { margin-top:48px; font-size:12px; color:var(--mut); }
   .chip { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:11.5px; margin:2px 4px 2px 0; color:var(--mut); }
 </style>
@@ -99,6 +100,19 @@ pt: {
   outTitle: 'Instituições fora da nossa lista', outSub: 'Apareceram no top 5 de alguma empresa mas não estavam entre as 35 universidades do estudo.',
   quizTitle: 'Adivinhe', quizSub: '5 rodadas. Em qual destas universidades mais gente da empresa estudou? (Toda universidade fora do top 5 tem menos gente que a 5ª colocada.)',
   quizQ: c => `Em <b>${c}</b>, qual destas universidades tem <b>mais</b> profissionais?`, quizRight: 'Acertou!', quizWrong: 'Não foi dessa vez.', quizTop: 'Top 5 da empresa:', quizNext: 'Próxima', quizEnd: (a, n) => `Você fez ${a} de ${n}.`, quizAgain: 'Jogar de novo', quizStart: 'Começar',
+  ext: {
+    title: 'Comparando com fontes oficiais',
+    sub: 'Cruzamos os números do LinkedIn com o Censo da Educação Superior 2025 (INEP), o indicador Mercado do RUF 2026 (Folha) e os relatórios das próprias empresas.',
+    infT: 'Ex-alunos no LinkedIn para cada formado por ano', infS: 'Página do LinkedIn dividida pelos formados de graduação de 2025 no INEP. Quanto mais alto, mais a página junta MBA, pós, cursos curtos ou outras unidades.',
+    pfT: 'Profissionais a cada 100 formados por ano', pfS: 'Soma do top 5 das empresas dividida pelos formados de 2025 em negócios, computação, engenharia e ciências exatas (INEP). Uma régua oficial, que não depende do LinkedIn.',
+    pfOut: (s, v) => `${s} fica fora da escala (${v}), porque a página dela no LinkedIn soma muito mais que a graduação.`,
+    rufT: 'O que o RH diz x onde o pessoal estudou', rufS: 'Posição no indicador Mercado do RUF 2026, que vem de pesquisas Datafolha com empregadores, contra a posição neste estudo (a cada mil ex-alunos).',
+    rufRho: (r, n) => `Correlação de Spearman entre as duas ordens: <b>${r}</b> (${n} universidades). Perto de 1 seria concordância total; perto de 0, nenhuma.`,
+    rU: 'Universidade', rE: 'Neste estudo', rR: 'RUF Mercado', rD: 'Diferença',
+    covT: 'Quanto o LinkedIn cobre de cada empresa', covS: 'Funcionários no LinkedIn com filtro Brasil divididos pelo número oficial publicado pela empresa.',
+    cE: 'Empresa', cL: 'LinkedIn', cO: 'Oficial', cP: 'Cobertura', cA: 'Abrangência do número oficial',
+    matT: 'Contagem completa (2ª coleta)', matWait: 'Em andamento: a 2ª coleta conta cada universidade em cada empresa, sem o corte do top 5. Quando chegar, esta parte se atualiza sozinha.',
+  },
   limTitle: 'Limites do estudo',
   lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn e pode incluir alunos atuais. Por isso a taxa "a cada mil" é uma estimativa.','A taxa "a cada mil ex-alunos" soma só as empresas em que a universidade entrou no top 5. Quanto mais empresas fora do top 5, mais ela subestima. Trate como um piso.','Públicas x privadas: instituições fora da lista foram classificadas por nós em data/outras_instituicoes.csv (o "MBA USP/Esalq" conta como pública).','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
   faqTitle: 'Perguntas rápidas',
@@ -137,6 +151,19 @@ en: {
   outTitle: 'Institutions outside our list', outSub: 'Made some company\'s top 5 but were not among the 35 universities in the study.',
   quizTitle: 'Guess', quizSub: '5 rounds. At which of these universities did the most people from the company study? (Any university outside the top 5 has fewer people than the 5th place.)',
   quizQ: c => `At <b>${c}</b>, which of these universities has the <b>most</b> professionals?`, quizRight: 'Correct!', quizWrong: 'Not this time.', quizTop: "Company's top 5:", quizNext: 'Next', quizEnd: (a, n) => `You got ${a} of ${n}.`, quizAgain: 'Play again', quizStart: 'Start',
+  ext: {
+    title: 'Checking against official sources',
+    sub: 'We cross the LinkedIn numbers with Brazil\'s 2025 Higher Education Census (INEP), the Market indicator of RUF 2026 (Folha) and the companies\' own reports.',
+    infT: 'LinkedIn alumni per graduate per year', infS: 'LinkedIn page size divided by 2025 undergraduate graduates in INEP. The higher it is, the more the page also counts MBAs, graduate programs, short courses or other units.',
+    pfT: 'Professionals per 100 graduates per year', pfS: 'Sum of the companies\' top 5 divided by 2025 graduates in business, computing, engineering and natural sciences (INEP). An official yardstick that does not depend on LinkedIn.',
+    pfOut: (s, v) => `${s} is off the scale (${v}) because its LinkedIn page counts far more than its undergraduates.`,
+    rufT: 'What employers say vs. where people studied', rufS: 'Rank in the RUF 2026 Market indicator, built from Datafolha surveys of employers, against the rank in this study (per 1,000 alumni).',
+    rufRho: (r, n) => `Spearman correlation between the two orders: <b>${r}</b> (${n} universities). Near 1 means full agreement; near 0, none.`,
+    rU: 'University', rE: 'This study', rR: 'RUF Market', rD: 'Difference',
+    covT: 'How much of each company LinkedIn covers', covS: 'Employees on LinkedIn filtered to Brazil divided by the official number the company publishes.',
+    cE: 'Company', cL: 'LinkedIn', cO: 'Official', cP: 'Coverage', cA: 'Scope of the official number',
+    matT: 'Full count (2nd collection)', matWait: 'In progress: the 2nd collection counts every university at every company, with no top-5 cut. This section updates by itself when it lands.',
+  },
   limTitle: 'Study limits',
   lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only and may include current students, so the per-1,000 rate is an estimate.','The per-1,000 rate sums only the companies where the university made the top 5. The more companies it missed, the more it underestimates. Treat it as a floor.','Public vs. private: institutions outside our list were classified by us in data/outras_instituicoes.csv ("MBA USP/Esalq" counts as public).','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
   faqTitle: 'Quick questions',
@@ -249,6 +276,26 @@ function quizDraw() {
   const nx = document.getElementById("qnext"); if (nx) nx.onclick = () => { Q.n++; if (Q.n >= 5) Q.done = true; else Q.round = newRound(); quizDraw(); };
 }
 
+
+function externosHtml() {
+  const E = D.externos, x = t().ext;
+  if (!E) return "";
+  const barsGen = (rows, campo, dec, lab = r => r.sigla) => { const m = Math.max(...rows.map(r => r[campo])); return rows.map(r => `<div class="row"><b>${esc(lab(r))}</b><div class="bar ${r.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(1.5, 100 * r[campo] / m)}%"></div><div class="num">${fmt(r[campo], dec)}</div></div>`).join(""); };
+  const inf = E.inflacao_linkedin.slice(0, 12);
+  const pfAll = E.por_formado.filter(r => r.por_100_formados_alvo != null);
+  const lim = pfAll.length > 1 ? pfAll[1].por_100_formados_alvo * 1.6 : Infinity;
+  const fora = pfAll.filter(r => r.por_100_formados_alvo > lim), pf = pfAll.filter(r => r.por_100_formados_alvo <= lim).slice(0, 12);
+  const ruf = E.ruf.tabela.map(r => `<tr><td>${esc(r.sigla)}</td><td class="num">${r.rank_estudo}º</td><td class="num">${r.rank_ruf_mercado}º</td><td class="num">${r.diferenca > 0 ? "+" : ""}${r.diferenca}</td></tr>`).join("");
+  const cov = E.cobertura.map(r => `<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.funcionarios_brasil_linkedin)}</td><td class="num">${fmt(r.funcionarios_oficial)}</td><td class="num"><b>${fmt(r.cobertura_pct, 0)}%</b></td><td>${esc(r.abrangencia)}</td></tr>`).join("");
+  const mat = E.matriz_status === "ok" ? barsGen(E.matriz.slice(0, 15), "profissionais", 0) : `<p class="sub">${x.matWait}</p>`;
+  return `<h2>${x.title}</h2><p class="sub">${x.sub}</p>
+    <h3>${x.infT}</h3><p class="sub">${x.infS}</p><div class="card">${barsGen(inf, "ex_alunos_por_formado_ano", 0)}</div>
+    <h3>${x.pfT}</h3><p class="sub">${x.pfS}</p><div class="card">${barsGen(pf, "por_100_formados_alvo", 1)}${fora.map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.por_100_formados_alvo, 0))}</p>`).join("")}</div>
+    <h3>${x.rufT}</h3><p class="sub">${x.rufS}</p><div class="card"><table><thead><tr><th>${x.rU}</th><th class="num">${x.rE}</th><th class="num">${x.rR}</th><th class="num">${x.rD}</th></tr></thead><tbody>${ruf}</tbody></table><p class="legend">${x.rufRho(E.ruf.spearman, E.ruf.n)}</p></div>
+    <h3>${x.covT}</h3><p class="sub">${x.covS}</p><div class="card tw"><table><thead><tr><th>${x.cE}</th><th class="num">${x.cL}</th><th class="num">${x.cO}</th><th class="num">${x.cP}</th><th>${x.cA}</th></tr></thead><tbody>${cov}</tbody></table></div>
+    <h3>${x.matT}</h3><div class="card">${mat}</div>`;
+}
+
 function render() {
   document.documentElement.lang = L === "en" ? "en" : "pt-BR";
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
@@ -281,6 +328,7 @@ function render() {
     <h2>${t().scatTitle}</h2><p class="sub">${t().scatSub}</p><div class="card">${scatter()}</div>
     <h2>${t().concTitle}</h2><p class="sub">${t().concSub}</p><div class="card">${conc()}</div>
     <h2>${t().pvpTitle}</h2><p class="sub">${t().pvpSub}</p><div class="card">${pvp}</div>
+    ${externosHtml()}
     <h2>${t().outTitle}</h2><p class="sub">${t().outSub}</p><div class="card">${out}</div>
     <h2>${t().faqTitle}</h2>${t().faq.map(([q, a]) => `<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join("")}
     <h2>${t().limTitle}</h2><ul class="lim">${t().lim.map(x => `<li>${x}</li>`).join("")}</ul>`;

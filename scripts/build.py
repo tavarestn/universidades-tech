@@ -14,7 +14,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-from universidades_tech import metrics  # noqa: E402
+from universidades_tech import externos, metrics  # noqa: E402
 from universidades_tech.load import load  # noqa: E402
 
 VERDE, LIMA, CINZA = "#0D2619", "#C5F03A", "#8A9A90"
@@ -68,7 +68,25 @@ def main():
     resultado["curiosidades"] = metrics.curiosidades(b, dados)
     resultado["universidades"] = _records(dados["universidades"][["sigla", "nome", "tipo", "uf", "ex_alunos_linkedin"]])
     resultado["base"] = _records(b[["empresa", "categoria", "sigla", "tipo", "funcionarios_formados", "pct_da_empresa", "por_mil_ex_alunos"]])
+    # Comparações com fontes externas (INEP, RUF, relatórios das empresas, 2ª coleta)
+    ext = externos.carregar(a.data)
+    inf = externos.inflacao_linkedin(dados["universidades"], ext["inep"])
+    pf = externos.por_formado(geral, ext["inep"])
+    ruf = externos.contra_ruf(geral, ext["ruf"])
+    cob = externos.cobertura(dados["empresas"], ext["oficiais"])
+    mat = externos.matriz_completa(ext["matriz"], dados["universidades"], dados["empresas"], ext["inep"])
+    resultado["externos"] = {
+        "inflacao_linkedin": _records(inf),
+        "por_formado": _records(pf),
+        "ruf": {"tabela": _records(ruf["tabela"]), "spearman": ruf["spearman"], "n": ruf["n"]},
+        "cobertura": _records(cob),
+        "matriz": _records(mat),
+        "matriz_status": "ok" if not mat.empty else "aguardando_coleta",
+    }
     (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
+    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]), ("cobertura_linkedin", cob), ("ranking_matriz", mat)]:
+        if not df.empty:
+            df.to_csv(out / f"{nome}.csv", index=False)
 
     geral.to_csv(out / "ranking_geral.csv", index=False)
     metrics.concentracao(b).to_csv(out / "concentracao.csv", index=False)

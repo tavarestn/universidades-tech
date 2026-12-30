@@ -28,6 +28,24 @@ It also compares **public vs. private** universities and measures **how much eac
 
 All numbers are recomputed from `data/` on every push; see the page for the live version.
 
+## Checked against official sources
+
+| Source | What we use | File |
+|---|---|---|
+| INEP, Higher Education Census 2025 (microdata) | Undergraduate graduates per university in 2025, overall and in business, computing, engineering and natural sciences; share from distance learning | `data/inep_formados_2025.csv` (rebuilt by `scripts/inep_formados.py`) |
+| RUF 2026, Folha de S.Paulo | Overall rank and the **Market** indicator, built from Datafolha surveys of employers | `data/ruf_2026.csv` |
+| Company reports | Official headcount, to measure how much of each company LinkedIn covers | `data/funcionarios_oficiais.csv` |
+
+What this shows (first collection):
+
+- **FGV's LinkedIn page is inflated.** It lists 447 alumni for every undergraduate FGV graduated in 2025; most universities sit between 20 and 50. The page mixes MBAs, short courses and several schools, so FGV's lead in the LinkedIn rankings should not be read as an undergraduate effect.
+- **With an official yardstick** (professionals per 100 graduates per year in the target fields), Mackenzie, Unip, Insper and USP lead.
+- **Employers' stated preferences and observed presence only partly agree:** Spearman 0.34 between the RUF Market rank and this study's rank (15 universities).
+- **LinkedIn coverage varies a lot by company:** about 98% of Nubank's official headcount, 108% of Bradesco's and 58% of Santander Brasil's. Compare shares within a company, not across companies.
+- **A 2nd collection is in progress**: every university counted at every company, without the top-5 cut. The code is ready (`data/matriz_universidade_empresa.csv`).
+
+QS employer reputation was also considered, but QS blocks automated access, so it is not included.
+
 ## Scope
 
 - **35 universities**: federal, state, institutes (ITA, IME), Fatec, elite private (Insper, FGV) and large private ones (Unip, Uninove) for comparison.

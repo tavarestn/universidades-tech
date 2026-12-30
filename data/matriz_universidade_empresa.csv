@@ -363,34 +363,34 @@ UFMG,Neon,10,faceta,2026-12-30,
 UFMG,Itaú Unibanco,185,faceta,2026-12-30,
 UFMG,Bradesco,80,faceta,2026-12-30,
 UFMG,Santander Brasil,61,faceta,2026-12-30,
-UFRGS,Google,,,,
-UFRGS,Microsoft,,,,
-UFRGS,Amazon,,,,
-UFRGS,Meta,,,,
-UFRGS,IBM,,,,
-UFRGS,Oracle,,,,
-UFRGS,Salesforce,,,,
-UFRGS,SAP,,,,
-UFRGS,Mercado Livre,,,,
-UFRGS,iFood,,,,
-UFRGS,VTEX,,,,
-UFRGS,TOTVS,,,,
-UFRGS,QuintoAndar,,,,
-UFRGS,Hotmart,,,,
-UFRGS,Nubank,,,,
-UFRGS,PicPay,,,,
-UFRGS,Banco Inter,,,,
-UFRGS,C6 Bank,,,,
-UFRGS,PagBank,,,,
-UFRGS,Stone,,,,
-UFRGS,XP Inc.,,,,
-UFRGS,BTG Pactual,,,,
-UFRGS,Creditas,,,,
-UFRGS,EBANX,,,,
-UFRGS,Neon,,,,
-UFRGS,Itaú Unibanco,,,,
-UFRGS,Bradesco,,,,
-UFRGS,Santander Brasil,,,,
+UFRGS,Google,31,faceta,2026-12-30,
+UFRGS,Microsoft,18,faceta,2026-12-30,
+UFRGS,Amazon,32,faceta,2026-12-30,
+UFRGS,Meta,6,faceta,2026-12-30,
+UFRGS,IBM,22,faceta,2026-12-30,
+UFRGS,Oracle,11,faceta,2026-12-30,
+UFRGS,Salesforce,6,faceta,2026-12-30,
+UFRGS,SAP,462,faceta,2026-12-30,
+UFRGS,Mercado Livre,47,faceta,2026-12-30,
+UFRGS,iFood,45,faceta,2026-12-30,
+UFRGS,VTEX,8,faceta,2026-12-30,
+UFRGS,TOTVS,54,faceta,2026-12-30,
+UFRGS,QuintoAndar,28,faceta,2026-12-30,
+UFRGS,Hotmart,13,faceta,2026-12-30,
+UFRGS,Nubank,63,faceta,2026-12-30,
+UFRGS,PicPay,16,faceta,2026-12-30,
+UFRGS,Banco Inter,5,faceta,2026-12-30,página oficial exibida como Inter
+UFRGS,C6 Bank,5,faceta,2026-12-30,
+UFRGS,PagBank,7,faceta,2026-12-30,
+UFRGS,Stone,22,faceta,2026-12-30,
+UFRGS,XP Inc.,51,faceta,2026-12-30,
+UFRGS,BTG Pactual,34,faceta,2026-12-30,
+UFRGS,Creditas,4,faceta,2026-12-30,
+UFRGS,EBANX,2,faceta,2026-12-30,
+UFRGS,Neon,3,faceta,2026-12-30,página oficial de serviços financeiros
+UFRGS,Itaú Unibanco,128,faceta,2026-12-30,
+UFRGS,Bradesco,104,faceta,2026-12-30,
+UFRGS,Santander Brasil,33,faceta,2026-12-30,
 UFSC,Google,10,faceta,2026-12-30,
 UFSC,Microsoft,9,faceta,2026-12-30,
 UFSC,Amazon,35,faceta,2026-12-30,
@@ -419,118 +419,118 @@ UFSC,Neon,11,faceta,2026-12-30,
 UFSC,Itaú Unibanco,114,faceta,2026-12-30,
 UFSC,Bradesco,77,faceta,2026-12-30,
 UFSC,Santander Brasil,22,faceta,2026-12-30,
-UFPR,Google,,,,
-UFPR,Microsoft,,,,
-UFPR,Amazon,,,,
-UFPR,Meta,,,,
-UFPR,IBM,,,,
-UFPR,Oracle,,,,
-UFPR,Salesforce,,,,
-UFPR,SAP,,,,
-UFPR,Mercado Livre,,,,
-UFPR,iFood,,,,
-UFPR,VTEX,,,,
-UFPR,TOTVS,,,,
-UFPR,QuintoAndar,,,,
-UFPR,Hotmart,,,,
-UFPR,Nubank,,,,
-UFPR,PicPay,,,,
-UFPR,Banco Inter,,,,
-UFPR,C6 Bank,,,,
-UFPR,PagBank,,,,
-UFPR,Stone,,,,
-UFPR,XP Inc.,,,,
-UFPR,BTG Pactual,,,,
-UFPR,Creditas,,,,
-UFPR,EBANX,,,,
-UFPR,Neon,,,,
-UFPR,Itaú Unibanco,,,,
-UFPR,Bradesco,,,,
-UFPR,Santander Brasil,,,,
-UTFPR,Google,,,,
-UTFPR,Microsoft,,,,
-UTFPR,Amazon,,,,
-UTFPR,Meta,,,,
-UTFPR,IBM,,,,
-UTFPR,Oracle,,,,
-UTFPR,Salesforce,,,,
-UTFPR,SAP,,,,
-UTFPR,Mercado Livre,,,,
-UTFPR,iFood,,,,
-UTFPR,VTEX,,,,
-UTFPR,TOTVS,,,,
-UTFPR,QuintoAndar,,,,
-UTFPR,Hotmart,,,,
-UTFPR,Nubank,,,,
-UTFPR,PicPay,,,,
-UTFPR,Banco Inter,,,,
-UTFPR,C6 Bank,,,,
-UTFPR,PagBank,,,,
-UTFPR,Stone,,,,
-UTFPR,XP Inc.,,,,
-UTFPR,BTG Pactual,,,,
-UTFPR,Creditas,,,,
-UTFPR,EBANX,,,,
-UTFPR,Neon,,,,
-UTFPR,Itaú Unibanco,,,,
-UTFPR,Bradesco,,,,
-UTFPR,Santander Brasil,,,,
-UNB,Google,,,,
-UNB,Microsoft,,,,
-UNB,Amazon,,,,
-UNB,Meta,,,,
-UNB,IBM,,,,
-UNB,Oracle,,,,
-UNB,Salesforce,,,,
-UNB,SAP,,,,
-UNB,Mercado Livre,,,,
-UNB,iFood,,,,
-UNB,VTEX,,,,
-UNB,TOTVS,,,,
-UNB,QuintoAndar,,,,
-UNB,Hotmart,,,,
-UNB,Nubank,,,,
-UNB,PicPay,,,,
-UNB,Banco Inter,,,,
-UNB,C6 Bank,,,,
-UNB,PagBank,,,,
-UNB,Stone,,,,
-UNB,XP Inc.,,,,
-UNB,BTG Pactual,,,,
-UNB,Creditas,,,,
-UNB,EBANX,,,,
-UNB,Neon,,,,
-UNB,Itaú Unibanco,,,,
-UNB,Bradesco,,,,
-UNB,Santander Brasil,,,,
-UFPE,Google,,,,
-UFPE,Microsoft,,,,
-UFPE,Amazon,,,,
-UFPE,Meta,,,,
-UFPE,IBM,,,,
-UFPE,Oracle,,,,
-UFPE,Salesforce,,,,
-UFPE,SAP,,,,
-UFPE,Mercado Livre,,,,
-UFPE,iFood,,,,
-UFPE,VTEX,,,,
-UFPE,TOTVS,,,,
-UFPE,QuintoAndar,,,,
-UFPE,Hotmart,,,,
-UFPE,Nubank,,,,
-UFPE,PicPay,,,,
-UFPE,Banco Inter,,,,
-UFPE,C6 Bank,,,,
-UFPE,PagBank,,,,
-UFPE,Stone,,,,
-UFPE,XP Inc.,,,,
-UFPE,BTG Pactual,,,,
-UFPE,Creditas,,,,
-UFPE,EBANX,,,,
-UFPE,Neon,,,,
-UFPE,Itaú Unibanco,,,,
-UFPE,Bradesco,,,,
-UFPE,Santander Brasil,,,,
+UFPR,Google,11,faceta,2026-12-30,
+UFPR,Microsoft,12,faceta,2026-12-30,
+UFPR,Amazon,26,faceta,2026-12-30,
+UFPR,Meta,6,faceta,2026-12-30,
+UFPR,IBM,12,faceta,2026-12-30,
+UFPR,Oracle,10,faceta,2026-12-30,
+UFPR,Salesforce,4,faceta,2026-12-30,
+UFPR,SAP,8,faceta,2026-12-30,
+UFPR,Mercado Livre,62,faceta,2026-12-30,
+UFPR,iFood,54,faceta,2026-12-30,
+UFPR,VTEX,15,faceta,2026-12-30,
+UFPR,TOTVS,43,faceta,2026-12-30,
+UFPR,QuintoAndar,19,faceta,2026-12-30,
+UFPR,Hotmart,3,faceta,2026-12-30,
+UFPR,Nubank,58,faceta,2026-12-30,
+UFPR,PicPay,20,faceta,2026-12-30,
+UFPR,Banco Inter,19,faceta,2026-12-30,página oficial exibida como Inter
+UFPR,C6 Bank,4,faceta,2026-12-30,
+UFPR,PagBank,7,faceta,2026-12-30,
+UFPR,Stone,27,faceta,2026-12-30,
+UFPR,XP Inc.,32,faceta,2026-12-30,
+UFPR,BTG Pactual,31,faceta,2026-12-30,
+UFPR,Creditas,7,faceta,2026-12-30,
+UFPR,EBANX,131,faceta,2026-12-30,
+UFPR,Neon,2,faceta,2026-12-30,página oficial de serviços financeiros
+UFPR,Itaú Unibanco,164,faceta,2026-12-30,
+UFPR,Bradesco,493,faceta,2026-12-30,
+UFPR,Santander Brasil,47,faceta,2026-12-30,
+UTFPR,Google,17,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Microsoft,11,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Amazon,27,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Meta,2,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,IBM,20,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Oracle,22,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Salesforce,5,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,SAP,11,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Mercado Livre,123,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,iFood,97,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,VTEX,9,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,TOTVS,82,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,QuintoAndar,13,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Hotmart,3,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Nubank,73,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,PicPay,35,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Banco Inter,10,faceta,2026-12-30,página de instituição utfpr-oficial; página oficial exibida como Inter
+UTFPR,C6 Bank,16,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,PagBank,35,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Stone,58,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,XP Inc.,39,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,BTG Pactual,57,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Creditas,4,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,EBANX,55,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Neon,11,faceta,2026-12-30,página de instituição utfpr-oficial; página oficial de serviços financeiros
+UTFPR,Itaú Unibanco,186,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Bradesco,266,faceta,2026-12-30,página de instituição utfpr-oficial
+UTFPR,Santander Brasil,43,faceta,2026-12-30,página de instituição utfpr-oficial
+UNB,Google,50,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Microsoft,18,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Amazon,36,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Meta,8,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,IBM,43,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Oracle,17,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Salesforce,16,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,SAP,9,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Mercado Livre,41,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,iFood,58,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,VTEX,13,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,TOTVS,21,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,QuintoAndar,34,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Hotmart,12,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Nubank,75,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,PicPay,19,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Banco Inter,1,faceta,2026-12-30,página de instituição universidade-de-bras-lia; página oficial exibida como Inter
+UNB,C6 Bank,2,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,PagBank,10,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Stone,38,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,XP Inc.,61,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,BTG Pactual,56,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Creditas,2,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,EBANX,2,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Neon,3,faceta,2026-12-30,página de instituição universidade-de-bras-lia; página oficial de serviços financeiros
+UNB,Itaú Unibanco,78,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Bradesco,71,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UNB,Santander Brasil,47,faceta,2026-12-30,página de instituição universidade-de-bras-lia
+UFPE,Google,35,faceta,2026-12-30,
+UFPE,Microsoft,15,faceta,2026-12-30,
+UFPE,Amazon,52,faceta,2026-12-30,
+UFPE,Meta,4,faceta,2026-12-30,
+UFPE,IBM,21,faceta,2026-12-30,
+UFPE,Oracle,1,faceta,2026-12-30,
+UFPE,Salesforce,2,faceta,2026-12-30,
+UFPE,SAP,2,faceta,2026-12-30,
+UFPE,Mercado Livre,41,faceta,2026-12-30,
+UFPE,iFood,65,faceta,2026-12-30,
+UFPE,VTEX,21,faceta,2026-12-30,
+UFPE,TOTVS,25,faceta,2026-12-30,
+UFPE,QuintoAndar,11,faceta,2026-12-30,
+UFPE,Hotmart,4,faceta,2026-12-30,
+UFPE,Nubank,61,faceta,2026-12-30,
+UFPE,PicPay,24,faceta,2026-12-30,
+UFPE,Banco Inter,20,faceta,2026-12-30,página oficial exibida como Inter
+UFPE,C6 Bank,6,faceta,2026-12-30,
+UFPE,PagBank,18,faceta,2026-12-30,
+UFPE,Stone,37,faceta,2026-12-30,
+UFPE,XP Inc.,25,faceta,2026-12-30,
+UFPE,BTG Pactual,28,faceta,2026-12-30,
+UFPE,Creditas,1,faceta,2026-12-30,
+UFPE,EBANX,4,faceta,2026-12-30,
+UFPE,Neon,3,faceta,2026-12-30,página oficial de serviços financeiros
+UFPE,Itaú Unibanco,138,faceta,2026-12-30,
+UFPE,Bradesco,183,faceta,2026-12-30,
+UFPE,Santander Brasil,62,faceta,2026-12-30,
 UFC,Google,,,,
 UFC,Microsoft,,,,
 UFC,Amazon,,,,

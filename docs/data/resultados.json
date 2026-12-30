@@ -3932,6 +3932,34 @@
         "por_100_formados_alvo": 111.6925064599
       },
       {
+        "sigla": "UTFPR",
+        "profissionais": 1330.0,
+        "em_banco_tradicional": 495.0,
+        "em_big_tech": 115.0,
+        "em_fintech": 393.0,
+        "em_tech_br": 327.0,
+        "nome": "Universidade Tecnológica Federal do Paraná",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 89313.0,
+        "por_mil_ex_alunos": 14.8914491731,
+        "formados_areas_alvo_2025": 2530,
+        "por_100_formados_alvo": 52.5691699605
+      },
+      {
+        "sigla": "UFPR",
+        "profissionais": 1327.0,
+        "em_banco_tradicional": 704.0,
+        "em_big_tech": 89.0,
+        "em_fintech": 338.0,
+        "em_tech_br": 196.0,
+        "nome": "Universidade Federal do Paraná",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 124145.0,
+        "por_mil_ex_alunos": 10.6891135366,
+        "formados_areas_alvo_2025": 1429,
+        "por_100_formados_alvo": 92.8621413576
+      },
+      {
         "sigla": "UNIFESP",
         "profissionais": 1268.0,
         "em_banco_tradicional": 710.0,
@@ -3944,6 +3972,20 @@
         "por_mil_ex_alunos": 19.1298050812,
         "formados_areas_alvo_2025": 853,
         "por_100_formados_alvo": 148.6518171161
+      },
+      {
+        "sigla": "UFRGS",
+        "profissionais": 1260.0,
+        "em_banco_tradicional": 265.0,
+        "em_big_tech": 588.0,
+        "em_fintech": 212.0,
+        "em_tech_br": 195.0,
+        "nome": "Universidade Federal do Rio Grande do Sul",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 126035.0,
+        "por_mil_ex_alunos": 9.9972229936,
+        "formados_areas_alvo_2025": 1496,
+        "por_100_formados_alvo": 84.2245989305
       },
       {
         "sigla": "UFRJ",
@@ -3986,6 +4028,34 @@
         "por_mil_ex_alunos": 8.6020379676,
         "formados_areas_alvo_2025": 1167,
         "por_100_formados_alvo": 84.4901456727
+      },
+      {
+        "sigla": "UFPE",
+        "profissionais": 909.0,
+        "em_banco_tradicional": 383.0,
+        "em_big_tech": 132.0,
+        "em_fintech": 227.0,
+        "em_tech_br": 167.0,
+        "nome": "Universidade Federal de Pernambuco",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 102937.0,
+        "por_mil_ex_alunos": 8.8306439861,
+        "formados_areas_alvo_2025": 1357,
+        "por_100_formados_alvo": 66.9859985262
+      },
+      {
+        "sigla": "UNB",
+        "profissionais": 841.0,
+        "em_banco_tradicional": 196.0,
+        "em_big_tech": 197.0,
+        "em_fintech": 269.0,
+        "em_tech_br": 179.0,
+        "nome": "Universidade de Brasília",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 122609.0,
+        "por_mil_ex_alunos": 6.8592028318,
+        "formados_areas_alvo_2025": 1765,
+        "por_100_formados_alvo": 47.6487252125
       },
       {
         "sigla": "UFSCAR",

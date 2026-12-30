@@ -727,62 +727,62 @@ FIAP,Neon,42,faceta,2026-12-30,página oficial de serviços financeiros
 FIAP,Itaú Unibanco,3142,faceta,2026-12-30,"total filtrado no topo 3142; barra geral só Brasil mostrava 3158 - divergência do LinkedIn, registrado o total filtrado"
 FIAP,Bradesco,1633,faceta,2026-12-30,"total filtrado no topo 1633; barra geral só Brasil mostrava 1640 - divergência do LinkedIn, registrado o total filtrado"
 FIAP,Santander Brasil,336,faceta,2026-12-30,
-FEI,Google,,,,
-FEI,Microsoft,,,,
-FEI,Amazon,,,,
-FEI,Meta,,,,
-FEI,IBM,,,,
-FEI,Oracle,,,,
-FEI,Salesforce,,,,
-FEI,SAP,,,,
-FEI,Mercado Livre,,,,
-FEI,iFood,,,,
-FEI,VTEX,,,,
-FEI,TOTVS,,,,
-FEI,QuintoAndar,,,,
-FEI,Hotmart,,,,
-FEI,Nubank,,,,
-FEI,PicPay,,,,
-FEI,Banco Inter,,,,
-FEI,C6 Bank,,,,
-FEI,PagBank,,,,
-FEI,Stone,,,,
-FEI,XP Inc.,,,,
-FEI,BTG Pactual,,,,
-FEI,Creditas,,,,
-FEI,EBANX,,,,
-FEI,Neon,,,,
-FEI,Itaú Unibanco,,,,
-FEI,Bradesco,,,,
-FEI,Santander Brasil,,,,
-MAUA,Google,,,,
-MAUA,Microsoft,,,,
-MAUA,Amazon,,,,
-MAUA,Meta,,,,
-MAUA,IBM,,,,
-MAUA,Oracle,,,,
-MAUA,Salesforce,,,,
-MAUA,SAP,,,,
-MAUA,Mercado Livre,,,,
-MAUA,iFood,,,,
-MAUA,VTEX,,,,
-MAUA,TOTVS,,,,
-MAUA,QuintoAndar,,,,
-MAUA,Hotmart,,,,
-MAUA,Nubank,,,,
-MAUA,PicPay,,,,
-MAUA,Banco Inter,,,,
-MAUA,C6 Bank,,,,
-MAUA,PagBank,,,,
-MAUA,Stone,,,,
-MAUA,XP Inc.,,,,
-MAUA,BTG Pactual,,,,
-MAUA,Creditas,,,,
-MAUA,EBANX,,,,
-MAUA,Neon,,,,
-MAUA,Itaú Unibanco,,,,
-MAUA,Bradesco,,,,
-MAUA,Santander Brasil,,,,
+FEI,Google,13,faceta,2026-12-30,página de instituição fei-online
+FEI,Microsoft,20,faceta,2026-12-30,página de instituição fei-online
+FEI,Amazon,69,faceta,2026-12-30,página de instituição fei-online
+FEI,Meta,3,faceta,2026-12-30,página de instituição fei-online
+FEI,IBM,48,faceta,2026-12-30,página de instituição fei-online
+FEI,Oracle,29,faceta,2026-12-30,página de instituição fei-online
+FEI,Salesforce,24,faceta,2026-12-30,página de instituição fei-online
+FEI,SAP,34,faceta,2026-12-30,página de instituição fei-online
+FEI,Mercado Livre,135,faceta,2026-12-30,página de instituição fei-online
+FEI,iFood,47,faceta,2026-12-30,página de instituição fei-online
+FEI,VTEX,3,faceta,2026-12-30,página de instituição fei-online
+FEI,TOTVS,34,faceta,2026-12-30,página de instituição fei-online
+FEI,QuintoAndar,13,faceta,2026-12-30,página de instituição fei-online
+FEI,Hotmart,1,faceta,2026-12-30,página de instituição fei-online
+FEI,Nubank,43,faceta,2026-12-30,página de instituição fei-online
+FEI,PicPay,39,faceta,2026-12-30,página de instituição fei-online
+FEI,Banco Inter,1,faceta,2026-12-30,página de instituição fei-online; página oficial exibida como Inter
+FEI,C6 Bank,37,faceta,2026-12-30,página de instituição fei-online
+FEI,PagBank,31,faceta,2026-12-30,página de instituição fei-online
+FEI,Stone,21,faceta,2026-12-30,página de instituição fei-online
+FEI,XP Inc.,82,faceta,2026-12-30,página de instituição fei-online
+FEI,BTG Pactual,74,faceta,2026-12-30,página de instituição fei-online
+FEI,Creditas,8,faceta,2026-12-30,página de instituição fei-online
+FEI,EBANX,1,faceta,2026-12-30,página de instituição fei-online
+FEI,Neon,3,faceta,2026-12-30,página de instituição fei-online; página oficial de serviços financeiros
+FEI,Itaú Unibanco,919,faceta,2026-12-30,página de instituição fei-online
+FEI,Bradesco,185,faceta,2026-12-30,página de instituição fei-online
+FEI,Santander Brasil,95,faceta,2026-12-30,página de instituição fei-online
+MAUA,Google,17,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Microsoft,11,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Amazon,68,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Meta,0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn
+MAUA,IBM,24,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Oracle,9,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Salesforce,15,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,SAP,17,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Mercado Livre,72,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,iFood,25,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,VTEX,0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn
+MAUA,TOTVS,12,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,QuintoAndar,4,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Hotmart,0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn
+MAUA,Nubank,28,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,PicPay,28,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Banco Inter,3,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; página oficial exibida como Inter
+MAUA,C6 Bank,38,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,PagBank,6,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Stone,7,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,XP Inc.,72,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,BTG Pactual,79,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Creditas,6,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,EBANX,2,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Neon,1,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; página oficial de serviços financeiros
+MAUA,Itaú Unibanco,370,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Bradesco,66,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
+MAUA,Santander Brasil,52,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia
 PUCRIO,Google,,,,
 PUCRIO,Microsoft,,,,
 PUCRIO,Amazon,,,,

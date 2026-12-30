@@ -3918,6 +3918,20 @@
         "por_100_formados_alvo": 110.6908724155
       },
       {
+        "sigla": "FEI",
+        "profissionais": 2012.0,
+        "em_banco_tradicional": 1199.0,
+        "em_big_tech": 240.0,
+        "em_fintech": 340.0,
+        "em_tech_br": 233.0,
+        "nome": "Centro Universitário FEI",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 45583.0,
+        "por_mil_ex_alunos": 44.1392624443,
+        "formados_areas_alvo_2025": 513,
+        "por_100_formados_alvo": 392.2027290448
+      },
+      {
         "sigla": "UFF",
         "profissionais": 1925.0,
         "em_banco_tradicional": 638.0,
@@ -4014,6 +4028,20 @@
         "por_mil_ex_alunos": 9.7279848422,
         "formados_areas_alvo_2025": 2052,
         "por_100_formados_alvo": 54.044834308
+      },
+      {
+        "sigla": "MAUA",
+        "profissionais": 1032.0,
+        "em_banco_tradicional": 488.0,
+        "em_big_tech": 161.0,
+        "em_fintech": 270.0,
+        "em_tech_br": 113.0,
+        "nome": "Instituto Mauá de Tecnologia",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 21704.0,
+        "por_mil_ex_alunos": 47.5488389237,
+        "formados_areas_alvo_2025": 351,
+        "por_100_formados_alvo": 294.0170940171
       },
       {
         "sigla": "UFSC",

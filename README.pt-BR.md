@@ -33,7 +33,7 @@ O que isso mostra (primeira coleta):
 - **Com uma régua oficial** (profissionais a cada 100 formados por ano nas áreas-alvo), lideram Mackenzie, Unip, Insper e USP.
 - **O que o RH diz preferir e onde o pessoal estudou concordam só em parte:** Spearman de 0,34 entre a posição no RUF Mercado e a posição neste estudo (15 universidades).
 - **A cobertura do LinkedIn muda muito por empresa:** cerca de 98% do número oficial do Nubank, 108% do Bradesco e 58% do Santander Brasil. Compare fatias dentro de uma empresa, não entre empresas.
-- **2ª coleta, contagem completa (27 de 35 universidades até agora)**: cada universidade contada em cada empresa, sem o corte do top 5. ITA, IME e Unicamp agora têm dado (389, 100 e 3.709 profissionais). O total da USP triplica (10.440, contra 3.569 na visão do top 5). A cada 100 formados por ano nas áreas-alvo (INEP), lidera o Insper (699), depois PUC-SP (425), Mackenzie (338), FIAP (275), ITA (259), Unicamp (237) e USP (224).
+- **2ª coleta, contagem completa (29 de 35 universidades até agora)**: cada universidade contada em cada empresa, sem o corte do top 5. ITA, IME e Unicamp agora têm dado (389, 100 e 3.709 profissionais). O total da USP triplica (10.440, contra 3.569 na visão do top 5). A cada 100 formados por ano nas áreas-alvo (INEP), lidera o Insper (699), depois PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), FIAP (275), ITA (259), Unicamp (237) e USP (224).
 
 A reputação entre empregadores do QS também foi considerada, mas o QS bloqueia acesso automatizado, então ficou de fora.
 

@@ -531,62 +531,62 @@ UFPE,Neon,3,faceta,2026-12-30,página oficial de serviços financeiros
 UFPE,Itaú Unibanco,138,faceta,2026-12-30,
 UFPE,Bradesco,183,faceta,2026-12-30,
 UFPE,Santander Brasil,62,faceta,2026-12-30,
-UFC,Google,,,,
-UFC,Microsoft,,,,
-UFC,Amazon,,,,
-UFC,Meta,,,,
-UFC,IBM,,,,
-UFC,Oracle,,,,
-UFC,Salesforce,,,,
-UFC,SAP,,,,
-UFC,Mercado Livre,,,,
-UFC,iFood,,,,
-UFC,VTEX,,,,
-UFC,TOTVS,,,,
-UFC,QuintoAndar,,,,
-UFC,Hotmart,,,,
-UFC,Nubank,,,,
-UFC,PicPay,,,,
-UFC,Banco Inter,,,,
-UFC,C6 Bank,,,,
-UFC,PagBank,,,,
-UFC,Stone,,,,
-UFC,XP Inc.,,,,
-UFC,BTG Pactual,,,,
-UFC,Creditas,,,,
-UFC,EBANX,,,,
-UFC,Neon,,,,
-UFC,Itaú Unibanco,,,,
-UFC,Bradesco,,,,
-UFC,Santander Brasil,,,,
-UFBA,Google,,,,
-UFBA,Microsoft,,,,
-UFBA,Amazon,,,,
-UFBA,Meta,,,,
-UFBA,IBM,,,,
-UFBA,Oracle,,,,
-UFBA,Salesforce,,,,
-UFBA,SAP,,,,
-UFBA,Mercado Livre,,,,
-UFBA,iFood,,,,
-UFBA,VTEX,,,,
-UFBA,TOTVS,,,,
-UFBA,QuintoAndar,,,,
-UFBA,Hotmart,,,,
-UFBA,Nubank,,,,
-UFBA,PicPay,,,,
-UFBA,Banco Inter,,,,
-UFBA,C6 Bank,,,,
-UFBA,PagBank,,,,
-UFBA,Stone,,,,
-UFBA,XP Inc.,,,,
-UFBA,BTG Pactual,,,,
-UFBA,Creditas,,,,
-UFBA,EBANX,,,,
-UFBA,Neon,,,,
-UFBA,Itaú Unibanco,,,,
-UFBA,Bradesco,,,,
-UFBA,Santander Brasil,,,,
+UFC,Google,8,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Microsoft,2,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Amazon,31,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Meta,0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn
+UFC,IBM,9,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Oracle,0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn
+UFC,Salesforce,3,faceta,2026-12-30,página de instituição ufcinforma
+UFC,SAP,1,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Mercado Livre,33,faceta,2026-12-30,página de instituição ufcinforma
+UFC,iFood,33,faceta,2026-12-30,página de instituição ufcinforma
+UFC,VTEX,8,faceta,2026-12-30,página de instituição ufcinforma
+UFC,TOTVS,44,faceta,2026-12-30,página de instituição ufcinforma
+UFC,QuintoAndar,11,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Hotmart,5,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Nubank,27,faceta,2026-12-30,página de instituição ufcinforma
+UFC,PicPay,15,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Banco Inter,2,faceta,2026-12-30,página de instituição ufcinforma; página oficial exibida como Inter
+UFC,C6 Bank,2,faceta,2026-12-30,página de instituição ufcinforma
+UFC,PagBank,18,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Stone,19,faceta,2026-12-30,página de instituição ufcinforma
+UFC,XP Inc.,17,faceta,2026-12-30,página de instituição ufcinforma
+UFC,BTG Pactual,29,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Creditas,0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn
+UFC,EBANX,1,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Neon,3,faceta,2026-12-30,página de instituição ufcinforma; página oficial de serviços financeiros
+UFC,Itaú Unibanco,68,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Bradesco,130,faceta,2026-12-30,página de instituição ufcinforma
+UFC,Santander Brasil,47,faceta,2026-12-30,página de instituição ufcinforma
+UFBA,Google,10,faceta,2026-12-30,
+UFBA,Microsoft,7,faceta,2026-12-30,
+UFBA,Amazon,28,faceta,2026-12-30,
+UFBA,Meta,5,faceta,2026-12-30,
+UFBA,IBM,16,faceta,2026-12-30,
+UFBA,Oracle,2,faceta,2026-12-30,
+UFBA,Salesforce,0,faceta,2026-12-30,zero mostrado explicitamente pelo LinkedIn
+UFBA,SAP,4,faceta,2026-12-30,
+UFBA,Mercado Livre,39,faceta,2026-12-30,
+UFBA,iFood,65,faceta,2026-12-30,
+UFBA,VTEX,1,faceta,2026-12-30,
+UFBA,TOTVS,16,faceta,2026-12-30,
+UFBA,QuintoAndar,10,faceta,2026-12-30,
+UFBA,Hotmart,6,faceta,2026-12-30,
+UFBA,Nubank,59,faceta,2026-12-30,
+UFBA,PicPay,10,faceta,2026-12-30,
+UFBA,Banco Inter,1,faceta,2026-12-30,página oficial exibida como Inter
+UFBA,C6 Bank,4,faceta,2026-12-30,
+UFBA,PagBank,9,faceta,2026-12-30,
+UFBA,Stone,27,faceta,2026-12-30,
+UFBA,XP Inc.,27,faceta,2026-12-30,
+UFBA,BTG Pactual,19,faceta,2026-12-30,
+UFBA,Creditas,5,faceta,2026-12-30,
+UFBA,EBANX,3,faceta,2026-12-30,
+UFBA,Neon,11,faceta,2026-12-30,página oficial de serviços financeiros
+UFBA,Itaú Unibanco,85,faceta,2026-12-30,
+UFBA,Bradesco,115,faceta,2026-12-30,
+UFBA,Santander Brasil,34,faceta,2026-12-30,
 INSPER,Google,103,faceta,2026-12-30,
 INSPER,Microsoft,20,faceta,2026-12-30,
 INSPER,Amazon,130,faceta,2026-12-30,
@@ -671,34 +671,34 @@ MACKENZIE,Neon,43,faceta,2026-12-30,página oficial de serviços financeiros
 MACKENZIE,Itaú Unibanco,4378,faceta,2026-12-30,"total filtrado no topo 4378; barra geral só Brasil mostrava 4444 - divergência do LinkedIn, registrado o total filtrado"
 MACKENZIE,Bradesco,2048,faceta,2026-12-30,"total filtrado no topo 2048; barra geral só Brasil mostrava 2068 - divergência do LinkedIn, registrado o total filtrado"
 MACKENZIE,Santander Brasil,872,faceta,2026-12-30,
-PUCSP,Google,,,,
-PUCSP,Microsoft,,,,
-PUCSP,Amazon,,,,
-PUCSP,Meta,,,,
-PUCSP,IBM,,,,
-PUCSP,Oracle,,,,
-PUCSP,Salesforce,,,,
-PUCSP,SAP,,,,
-PUCSP,Mercado Livre,,,,
-PUCSP,iFood,,,,
-PUCSP,VTEX,,,,
-PUCSP,TOTVS,,,,
-PUCSP,QuintoAndar,,,,
-PUCSP,Hotmart,,,,
-PUCSP,Nubank,,,,
-PUCSP,PicPay,,,,
-PUCSP,Banco Inter,,,,
-PUCSP,C6 Bank,,,,
-PUCSP,PagBank,,,,
-PUCSP,Stone,,,,
-PUCSP,XP Inc.,,,,
-PUCSP,BTG Pactual,,,,
-PUCSP,Creditas,,,,
-PUCSP,EBANX,,,,
-PUCSP,Neon,,,,
-PUCSP,Itaú Unibanco,,,,
-PUCSP,Bradesco,,,,
-PUCSP,Santander Brasil,,,,
+PUCSP,Google,90,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Microsoft,36,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Amazon,107,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Meta,41,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,IBM,136,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Oracle,66,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Salesforce,41,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,SAP,50,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Mercado Livre,197,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,iFood,101,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,VTEX,5,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,TOTVS,87,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,QuintoAndar,42,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Hotmart,18,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Nubank,141,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,PicPay,56,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Banco Inter,19,faceta,2026-12-30,página de instituição puc-sp; página oficial exibida como Inter
+PUCSP,C6 Bank,120,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,PagBank,54,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Stone,54,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,XP Inc.,268,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,BTG Pactual,266,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Creditas,23,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,EBANX,13,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Neon,19,faceta,2026-12-30,página de instituição puc-sp; página oficial de serviços financeiros
+PUCSP,Itaú Unibanco,1128,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Bradesco,608,faceta,2026-12-30,página de instituição puc-sp
+PUCSP,Santander Brasil,277,faceta,2026-12-30,página de instituição puc-sp
 FIAP,Google,96,faceta,2026-12-30,
 FIAP,Microsoft,105,faceta,2026-12-30,
 FIAP,Amazon,92,faceta,2026-12-30,

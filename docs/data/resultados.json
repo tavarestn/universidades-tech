@@ -3834,6 +3834,20 @@
         "por_100_formados_alvo": 274.5485812554
       },
       {
+        "sigla": "PUCSP",
+        "profissionais": 4063.0,
+        "em_banco_tradicional": 2013.0,
+        "em_big_tech": 567.0,
+        "em_fintech": 1033.0,
+        "em_tech_br": 450.0,
+        "nome": "Pontifícia Universidade Católica de São Paulo",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 131595.0,
+        "por_mil_ex_alunos": 30.8750332459,
+        "formados_areas_alvo_2025": 957,
+        "por_100_formados_alvo": 424.5559038662
+      },
+      {
         "sigla": "UNICAMP",
         "profissionais": 3709.0,
         "em_banco_tradicional": 1415.0,
@@ -4056,6 +4070,34 @@
         "por_mil_ex_alunos": 6.8592028318,
         "formados_areas_alvo_2025": 1765,
         "por_100_formados_alvo": 47.6487252125
+      },
+      {
+        "sigla": "UFBA",
+        "profissionais": 618.0,
+        "em_banco_tradicional": 234.0,
+        "em_big_tech": 72.0,
+        "em_fintech": 175.0,
+        "em_tech_br": 137.0,
+        "nome": "Universidade Federal da Bahia",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 87417.0,
+        "por_mil_ex_alunos": 7.0695631285,
+        "formados_areas_alvo_2025": 1117,
+        "por_100_formados_alvo": 55.3267681289
+      },
+      {
+        "sigla": "UFC",
+        "profissionais": 566.0,
+        "em_banco_tradicional": 245.0,
+        "em_big_tech": 54.0,
+        "em_fintech": 133.0,
+        "em_tech_br": 134.0,
+        "nome": "Universidade Federal do Ceará",
+        "tipo": "publica",
+        "ex_alunos_linkedin": 68528.0,
+        "por_mil_ex_alunos": 8.2593976185,
+        "formados_areas_alvo_2025": 1935,
+        "por_100_formados_alvo": 29.2506459948
       },
       {
         "sigla": "UFSCAR",

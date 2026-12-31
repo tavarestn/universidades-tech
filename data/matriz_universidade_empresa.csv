@@ -839,34 +839,34 @@ PUCRS,Neon,27,faceta,2026-12-30,página oficial de serviços financeiros
 PUCRS,Itaú Unibanco,1868,faceta,2026-12-30,total filtrado divergiu da barra geral apenas com Brasil (1877); registrado o total filtrado
 PUCRS,Bradesco,1191,faceta,2026-12-30,
 PUCRS,Santander Brasil,504,faceta,2026-12-30,
-PUCMINAS,Google,,,,
-PUCMINAS,Microsoft,,,,
-PUCMINAS,Amazon,,,,
-PUCMINAS,Meta,,,,
-PUCMINAS,IBM,,,,
-PUCMINAS,Oracle,,,,
-PUCMINAS,Salesforce,,,,
-PUCMINAS,SAP,,,,
-PUCMINAS,Mercado Livre,,,,
-PUCMINAS,iFood,,,,
-PUCMINAS,VTEX,,,,
-PUCMINAS,TOTVS,,,,
-PUCMINAS,QuintoAndar,,,,
-PUCMINAS,Hotmart,,,,
-PUCMINAS,Nubank,,,,
-PUCMINAS,PicPay,,,,
-PUCMINAS,Banco Inter,,,,
-PUCMINAS,C6 Bank,,,,
-PUCMINAS,PagBank,,,,
-PUCMINAS,Stone,,,,
-PUCMINAS,XP Inc.,,,,
-PUCMINAS,BTG Pactual,,,,
-PUCMINAS,Creditas,,,,
-PUCMINAS,EBANX,,,,
-PUCMINAS,Neon,,,,
-PUCMINAS,Itaú Unibanco,,,,
-PUCMINAS,Bradesco,,,,
-PUCMINAS,Santander Brasil,,,,
+PUCMINAS,Google,61,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Microsoft,20,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Amazon,109,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Meta,6,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,IBM,133,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Oracle,36,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Salesforce,19,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,SAP,24,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Mercado Livre,407,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,iFood,216,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,VTEX,18,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,TOTVS,458,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,QuintoAndar,91,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Hotmart,348,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Nubank,224,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,PicPay,113,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Banco Inter,1153,faceta,2026-12-30,página de instituição pucminas; página oficial exibida como Inter
+PUCMINAS,C6 Bank,57,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,PagBank,92,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Stone,158,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,XP Inc.,159,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,BTG Pactual,150,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Creditas,28,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,EBANX,13,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Neon,35,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Itaú Unibanco,1104,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Bradesco,733,faceta,2026-12-30,página de instituição pucminas
+PUCMINAS,Santander Brasil,325,faceta,2026-12-30,página de instituição pucminas
 UNIP,Google,78,faceta,2026-12-30,
 UNIP,Microsoft,85,faceta,2026-12-30,
 UNIP,Amazon,322,faceta,2026-12-30,
@@ -895,87 +895,87 @@ UNIP,Neon,47,faceta,2026-12-30,página oficial de serviços financeiros
 UNIP,Itaú Unibanco,4533,faceta,2026-12-30,"total filtrado no topo 4533; barra geral só Brasil mostrava 4562 - divergência do LinkedIn, registrado o total filtrado"
 UNIP,Bradesco,3677,faceta,2026-12-30,"total filtrado no topo 3677; barra geral só Brasil mostrava 3722 - divergência do LinkedIn, registrado o total filtrado"
 UNIP,Santander Brasil,1431,faceta,2026-12-30,
-UNINOVE,Google,,,,
-UNINOVE,Microsoft,,,,
-UNINOVE,Amazon,,,,
-UNINOVE,Meta,,,,
-UNINOVE,IBM,,,,
-UNINOVE,Oracle,,,,
-UNINOVE,Salesforce,,,,
-UNINOVE,SAP,,,,
-UNINOVE,Mercado Livre,,,,
-UNINOVE,iFood,,,,
-UNINOVE,VTEX,,,,
-UNINOVE,TOTVS,,,,
-UNINOVE,QuintoAndar,,,,
-UNINOVE,Hotmart,,,,
-UNINOVE,Nubank,,,,
-UNINOVE,PicPay,,,,
-UNINOVE,Banco Inter,,,,
-UNINOVE,C6 Bank,,,,
-UNINOVE,PagBank,,,,
-UNINOVE,Stone,,,,
-UNINOVE,XP Inc.,,,,
-UNINOVE,BTG Pactual,,,,
-UNINOVE,Creditas,,,,
-UNINOVE,EBANX,,,,
-UNINOVE,Neon,,,,
-UNINOVE,Itaú Unibanco,,,,
-UNINOVE,Bradesco,,,,
-UNINOVE,Santander Brasil,,,,
-ESTACIO,Google,,,,
-ESTACIO,Microsoft,,,,
-ESTACIO,Amazon,,,,
-ESTACIO,Meta,,,,
-ESTACIO,IBM,,,,
-ESTACIO,Oracle,,,,
-ESTACIO,Salesforce,,,,
-ESTACIO,SAP,,,,
-ESTACIO,Mercado Livre,,,,
-ESTACIO,iFood,,,,
-ESTACIO,VTEX,,,,
-ESTACIO,TOTVS,,,,
-ESTACIO,QuintoAndar,,,,
-ESTACIO,Hotmart,,,,
-ESTACIO,Nubank,,,,
-ESTACIO,PicPay,,,,
-ESTACIO,Banco Inter,,,,
-ESTACIO,C6 Bank,,,,
-ESTACIO,PagBank,,,,
-ESTACIO,Stone,,,,
-ESTACIO,XP Inc.,,,,
-ESTACIO,BTG Pactual,,,,
-ESTACIO,Creditas,,,,
-ESTACIO,EBANX,,,,
-ESTACIO,Neon,,,,
-ESTACIO,Itaú Unibanco,,,,
-ESTACIO,Bradesco,,,,
-ESTACIO,Santander Brasil,,,,
-ANHANGUERA,Google,,,,
-ANHANGUERA,Microsoft,,,,
-ANHANGUERA,Amazon,,,,
-ANHANGUERA,Meta,,,,
-ANHANGUERA,IBM,,,,
-ANHANGUERA,Oracle,,,,
-ANHANGUERA,Salesforce,,,,
-ANHANGUERA,SAP,,,,
-ANHANGUERA,Mercado Livre,,,,
-ANHANGUERA,iFood,,,,
-ANHANGUERA,VTEX,,,,
-ANHANGUERA,TOTVS,,,,
-ANHANGUERA,QuintoAndar,,,,
-ANHANGUERA,Hotmart,,,,
-ANHANGUERA,Nubank,,,,
-ANHANGUERA,PicPay,,,,
-ANHANGUERA,Banco Inter,,,,
-ANHANGUERA,C6 Bank,,,,
-ANHANGUERA,PagBank,,,,
-ANHANGUERA,Stone,,,,
-ANHANGUERA,XP Inc.,,,,
-ANHANGUERA,BTG Pactual,,,,
-ANHANGUERA,Creditas,,,,
-ANHANGUERA,EBANX,,,,
-ANHANGUERA,Neon,,,,
-ANHANGUERA,Itaú Unibanco,,,,
-ANHANGUERA,Bradesco,,,,
-ANHANGUERA,Santander Brasil,,,,
+UNINOVE,Google,25,faceta,2026-12-30,
+UNINOVE,Microsoft,34,faceta,2026-12-30,
+UNINOVE,Amazon,248,faceta,2026-12-30,
+UNINOVE,Meta,10,faceta,2026-12-30,
+UNINOVE,IBM,150,faceta,2026-12-30,
+UNINOVE,Oracle,51,faceta,2026-12-30,
+UNINOVE,Salesforce,19,faceta,2026-12-30,
+UNINOVE,SAP,32,faceta,2026-12-30,
+UNINOVE,Mercado Livre,1574,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (1579), registrado o total filtrado"
+UNINOVE,iFood,239,faceta,2026-12-30,
+UNINOVE,VTEX,6,faceta,2026-12-30,
+UNINOVE,TOTVS,587,faceta,2026-12-30,
+UNINOVE,QuintoAndar,189,faceta,2026-12-30,
+UNINOVE,Hotmart,23,faceta,2026-12-30,
+UNINOVE,Nubank,393,faceta,2026-12-30,
+UNINOVE,PicPay,210,faceta,2026-12-30,
+UNINOVE,Banco Inter,42,faceta,2026-12-30,página oficial exibida como Inter
+UNINOVE,C6 Bank,414,faceta,2026-12-30,
+UNINOVE,PagBank,480,faceta,2026-12-30,
+UNINOVE,Stone,161,faceta,2026-12-30,
+UNINOVE,XP Inc.,331,faceta,2026-12-30,
+UNINOVE,BTG Pactual,285,faceta,2026-12-30,
+UNINOVE,Creditas,127,faceta,2026-12-30,
+UNINOVE,EBANX,2,faceta,2026-12-30,
+UNINOVE,Neon,57,faceta,2026-12-30,
+UNINOVE,Itaú Unibanco,3682,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (3705), registrado o total filtrado"
+UNINOVE,Bradesco,2850,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (2862), registrado o total filtrado"
+UNINOVE,Santander Brasil,935,faceta,2026-12-30,
+ESTACIO,Google,45,faceta,2026-12-30,
+ESTACIO,Microsoft,58,faceta,2026-12-30,
+ESTACIO,Amazon,446,faceta,2026-12-30,
+ESTACIO,Meta,10,faceta,2026-12-30,
+ESTACIO,IBM,415,faceta,2026-12-30,
+ESTACIO,Oracle,74,faceta,2026-12-30,
+ESTACIO,Salesforce,32,faceta,2026-12-30,
+ESTACIO,SAP,125,faceta,2026-12-30,
+ESTACIO,Mercado Livre,1952,faceta,2026-12-30,
+ESTACIO,iFood,456,faceta,2026-12-30,
+ESTACIO,VTEX,42,faceta,2026-12-30,
+ESTACIO,TOTVS,924,faceta,2026-12-30,
+ESTACIO,QuintoAndar,262,faceta,2026-12-30,
+ESTACIO,Hotmart,113,faceta,2026-12-30,
+ESTACIO,Nubank,227,faceta,2026-12-30,
+ESTACIO,PicPay,275,faceta,2026-12-30,
+ESTACIO,Banco Inter,221,faceta,2026-12-30,página oficial exibida como Inter
+ESTACIO,C6 Bank,194,faceta,2026-12-30,
+ESTACIO,PagBank,678,faceta,2026-12-30,
+ESTACIO,Stone,1174,faceta,2026-12-30,
+ESTACIO,XP Inc.,299,faceta,2026-12-30,
+ESTACIO,BTG Pactual,346,faceta,2026-12-30,
+ESTACIO,Creditas,65,faceta,2026-12-30,
+ESTACIO,EBANX,25,faceta,2026-12-30,
+ESTACIO,Neon,41,faceta,2026-12-30,
+ESTACIO,Itaú Unibanco,4668,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (4730), registrado o total filtrado"
+ESTACIO,Bradesco,3158,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (3174), registrado o total filtrado"
+ESTACIO,Santander Brasil,1527,faceta,2026-12-30,
+ANHANGUERA,Google,29,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Microsoft,42,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Amazon,289,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Meta,7,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,IBM,387,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Oracle,26,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Salesforce,14,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,SAP,52,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Mercado Livre,2115,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (2136), registrado o total filtrado"
+ANHANGUERA,iFood,245,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,VTEX,7,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,TOTVS,663,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,QuintoAndar,136,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Hotmart,67,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Nubank,178,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,PicPay,118,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Banco Inter,138,faceta,2026-12-30,página de instituição anhanguera-educacional-sa; página oficial exibida como Inter
+ANHANGUERA,C6 Bank,179,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,PagBank,447,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Stone,417,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,XP Inc.,166,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,BTG Pactual,132,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Creditas,68,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,EBANX,10,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Neon,43,faceta,2026-12-30,página de instituição anhanguera-educacional-sa
+ANHANGUERA,Itaú Unibanco,3184,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (3196), registrado o total filtrado"
+ANHANGUERA,Bradesco,2384,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (2395), registrado o total filtrado"
+ANHANGUERA,Santander Brasil,1027,faceta,2026-12-30,página de instituição anhanguera-educacional-sa

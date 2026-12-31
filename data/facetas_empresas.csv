@@ -1,57 +1,841 @@
 empresa,faceta,item,total,data_coleta,observacao
-Google,o_que_estudaram,,,,
-Google,o_que_fazem,,,,
-Microsoft,o_que_estudaram,,,,
-Microsoft,o_que_fazem,,,,
-Amazon,o_que_estudaram,,,,
-Amazon,o_que_fazem,,,,
-Meta,o_que_estudaram,,,,
-Meta,o_que_fazem,,,,
-IBM,o_que_estudaram,,,,
-IBM,o_que_fazem,,,,
-Oracle,o_que_estudaram,,,,
-Oracle,o_que_fazem,,,,
-Salesforce,o_que_estudaram,,,,
-Salesforce,o_que_fazem,,,,
-SAP,o_que_estudaram,,,,
-SAP,o_que_fazem,,,,
-Mercado Livre,o_que_estudaram,,,,
-Mercado Livre,o_que_fazem,,,,
-iFood,o_que_estudaram,,,,
-iFood,o_que_fazem,,,,
-VTEX,o_que_estudaram,,,,
-VTEX,o_que_fazem,,,,
-TOTVS,o_que_estudaram,,,,
-TOTVS,o_que_fazem,,,,
-QuintoAndar,o_que_estudaram,,,,
-QuintoAndar,o_que_fazem,,,,
-Hotmart,o_que_estudaram,,,,
-Hotmart,o_que_fazem,,,,
-Nubank,o_que_estudaram,,,,
-Nubank,o_que_fazem,,,,
-PicPay,o_que_estudaram,,,,
-PicPay,o_que_fazem,,,,
-Banco Inter,o_que_estudaram,,,,
-Banco Inter,o_que_fazem,,,,
-C6 Bank,o_que_estudaram,,,,
-C6 Bank,o_que_fazem,,,,
-PagBank,o_que_estudaram,,,,
-PagBank,o_que_fazem,,,,
-Stone,o_que_estudaram,,,,
-Stone,o_que_fazem,,,,
-XP Inc.,o_que_estudaram,,,,
-XP Inc.,o_que_fazem,,,,
-BTG Pactual,o_que_estudaram,,,,
-BTG Pactual,o_que_fazem,,,,
-Creditas,o_que_estudaram,,,,
-Creditas,o_que_fazem,,,,
-EBANX,o_que_estudaram,,,,
-EBANX,o_que_fazem,,,,
-Neon,o_que_estudaram,,,,
-Neon,o_que_fazem,,,,
-Itaú Unibanco,o_que_estudaram,,,,
-Itaú Unibanco,o_que_fazem,,,,
-Bradesco,o_que_estudaram,,,,
-Bradesco,o_que_fazem,,,,
-Santander Brasil,o_que_estudaram,,,,
-Santander Brasil,o_que_fazem,,,,
+Google,o_que_estudaram,Computer Science,521,2026-12-30,
+Google,o_que_estudaram,"Business Administration and Management, General",431,2026-12-30,
+Google,o_que_estudaram,Marketing,412,2026-12-30,
+Google,o_que_estudaram,Computational Science,342,2026-12-30,
+Google,o_que_estudaram,Information Technology,267,2026-12-30,
+Google,o_que_estudaram,Advertising,254,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,"Business/Commerce, General",231,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,Computer Engineering,172,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,"Business Administration, Management and Operations",125,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,"Communication, General",123,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,Computer Engineering Technologies/Technicians,114,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,Computer Engineering Technology/Technician,107,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,Project Management,102,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,Organizational Leadership,96,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_estudaram,"BUSINESS, MANAGEMENT, MARKETING, AND RELATED SUPPORT SERVICES",85,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Engenharia,822,2026-12-30,
+Google,o_que_fazem,Vendas,628,2026-12-30,
+Google,o_que_fazem,Desenvolvimento de negócios,346,2026-12-30,
+Google,o_que_fazem,Marketing,278,2026-12-30,
+Google,o_que_fazem,Tecnologia da informação,189,2026-12-30,
+Google,o_que_fazem,Operações,167,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Suporte,148,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Gestão de projetos,127,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Educação,115,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Mídia e comunicação,113,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Arte e design,84,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Administração,54,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Consultoria,52,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Gestão de produtos,50,2026-12-30,total filtrado ao selecionar o item
+Google,o_que_fazem,Recursos humanos,49,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Information Technology,322,2026-12-30,
+Microsoft,o_que_estudaram,"Business Administration and Management, General",273,2026-12-30,
+Microsoft,o_que_estudaram,Computer Science,261,2026-12-30,
+Microsoft,o_que_estudaram,Computational Science,168,2026-12-30,
+Microsoft,o_que_estudaram,"Business/Commerce, General",123,2026-12-30,
+Microsoft,o_que_estudaram,Project Management,109,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Marketing,97,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Computer Systems Networking and Telecommunications,91,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Computer Software Engineering,87,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Computer Engineering,83,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Artificial Intelligence,68,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Electrical and Electronics Engineering,62,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Computer/Information Technology Administration and Management,60,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,Computer Engineering Technologies/Technicians,59,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_estudaram,"Business Administration, Management and Operations",57,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Engenharia,596,2026-12-30,
+Microsoft,o_que_fazem,Tecnologia da informação,272,2026-12-30,
+Microsoft,o_que_fazem,Vendas,262,2026-12-30,
+Microsoft,o_que_fazem,Operações,166,2026-12-30,
+Microsoft,o_que_fazem,Desenvolvimento de negócios,152,2026-12-30,
+Microsoft,o_que_fazem,Suporte,82,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Educação,72,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Gestão de projetos,71,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Administração,68,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Marketing,48,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Arte e design,45,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Pesquisa,41,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Consultoria,38,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Serviços de proteção e militares,29,2026-12-30,total filtrado ao selecionar o item
+Microsoft,o_que_fazem,Recursos humanos,27,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,"Business Administration and Management, General",955,2026-12-30,
+Amazon,o_que_estudaram,"Logistics, Materials, and Supply Chain Management",893,2026-12-30,
+Amazon,o_que_estudaram,"Business/Commerce, General",608,2026-12-30,
+Amazon,o_que_estudaram,"Business Administration, Management and Operations",541,2026-12-30,
+Amazon,o_que_estudaram,Computer Science,435,2026-12-30,
+Amazon,o_que_estudaram,Marketing,421,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,"Human Resources Management/Personnel Administration, General",347,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Information Technology,340,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Project Management,333,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Manufacturing Engineering,331,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Accounting,234,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,ENGINEERING,222,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,High School/Secondary Certificate Programs,209,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Law,205,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_estudaram,Advertising,191,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Operações,3981,2026-12-30,
+Amazon,o_que_fazem,Vendas,1443,2026-12-30,
+Amazon,o_que_fazem,Suporte,1230,2026-12-30,
+Amazon,o_que_fazem,Administração,917,2026-12-30,
+Amazon,o_que_fazem,Engenharia,712,2026-12-30,
+Amazon,o_que_fazem,Desenvolvimento de negócios,567,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Tecnologia da informação,535,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Mídia e comunicação,516,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Gestão de projetos,491,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Marketing,390,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Educação,375,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Recursos humanos,297,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Contabilidade,261,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Serviços de proteção e militares,221,2026-12-30,total filtrado ao selecionar o item
+Amazon,o_que_fazem,Financeiro,192,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,"Business Administration and Management, General",90,2026-12-30,
+Meta,o_que_estudaram,Marketing,90,2026-12-30,
+Meta,o_que_estudaram,Law,57,2026-12-30,
+Meta,o_que_estudaram,Advertising,55,2026-12-30,
+Meta,o_que_estudaram,"Business/Commerce, General",51,2026-12-30,
+Meta,o_que_estudaram,"Communication, General",35,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Economics,26,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,"Business Administration, Management and Operations",25,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,ENGLISH LANGUAGE AND LITERATURE/LETTERS,23,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Journalism,21,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Project Management,18,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Computer Science,17,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Organizational Leadership,16,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,Political Science and Government,15,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_estudaram,"BUSINESS, MANAGEMENT, MARKETING, AND RELATED SUPPORT SERVICES",14,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Desenvolvimento de negócios,95,2026-12-30,
+Meta,o_que_fazem,Marketing,81,2026-12-30,
+Meta,o_que_fazem,Vendas,58,2026-12-30,
+Meta,o_que_fazem,Operações,38,2026-12-30,
+Meta,o_que_fazem,Área jurídica,36,2026-12-30,
+Meta,o_que_fazem,Engenharia,35,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Gestão de projetos,33,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Mídia e comunicação,28,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Serviços sociais e comunitários,24,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Tecnologia da informação,16,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Suporte,16,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Arte e design,13,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Educação,12,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Financeiro,11,2026-12-30,total filtrado ao selecionar o item
+Meta,o_que_fazem,Administração,9,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Information Technology,1382,2026-12-30,
+IBM,o_que_estudaram,"Business Administration and Management, General",1104,2026-12-30,
+IBM,o_que_estudaram,Computer Science,907,2026-12-30,
+IBM,o_que_estudaram,"Business Administration, Management and Operations",612,2026-12-30,
+IBM,o_que_estudaram,"Business/Commerce, General",527,2026-12-30,
+IBM,o_que_estudaram,Computer Systems Analysis,519,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Project Management,424,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Computational Science,360,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,"Human Resources Management/Personnel Administration, General",344,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Marketing,326,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Computer Systems Analysis/Analyst,303,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Computer Software Engineering,301,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Computer Engineering,250,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,Accounting,218,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_estudaram,"Finance, General",210,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Tecnologia da informação,2299,2026-12-30,
+IBM,o_que_fazem,Engenharia,1890,2026-12-30,
+IBM,o_que_fazem,Operações,1057,2026-12-30,
+IBM,o_que_fazem,Gestão de projetos,795,2026-12-30,
+IBM,o_que_fazem,Administração,673,2026-12-30,
+IBM,o_que_fazem,Vendas,658,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Desenvolvimento de negócios,651,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Financeiro,438,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Suporte,422,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Recursos humanos,400,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Educação,294,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Contabilidade,250,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Consultoria,228,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Pesquisa,207,2026-12-30,total filtrado ao selecionar o item
+IBM,o_que_fazem,Arte e design,178,2026-12-30,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,"Business Administration and Management, General",408,2026-12-30,
+Oracle,o_que_estudaram,Information Technology,355,2026-12-30,
+Oracle,o_que_estudaram,Computer Science,217,2026-12-30,
+Oracle,o_que_estudaram,Project Management,168,2026-12-30,
+Oracle,o_que_estudaram,"Business/Commerce, General",148,2026-12-30,
+Oracle,o_que_estudaram,Marketing,145,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,"Business Administration, Management and Operations",124,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Computational Science,116,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Organizational Leadership,69,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Computer Systems Analysis,58,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Computer Systems Networking and Telecommunications,56,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Artificial Intelligence,55,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Law,54,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Economics,54,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_estudaram,Computer/Information Technology Administration and Management,51,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Engenharia,503,2026-12-30,
+Oracle,o_que_fazem,Vendas,484,2026-12-30,
+Oracle,o_que_fazem,Tecnologia da informação,378,2026-12-30,
+Oracle,o_que_fazem,Consultoria,180,2026-12-30,
+Oracle,o_que_fazem,Desenvolvimento de negócios,172,2026-12-30,
+Oracle,o_que_fazem,Suporte,167,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Operações,135,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Gestão de projetos,111,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Educação,80,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Financeiro,63,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Marketing,58,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Recursos humanos,52,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Administração,52,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Arte e design,44,2026-12-31,total filtrado ao selecionar o item
+Oracle,o_que_fazem,Pesquisa,43,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,"Business Administration and Management, General",296,2026-12-31,
+Salesforce,o_que_estudaram,Information Technology,198,2026-12-31,
+Salesforce,o_que_estudaram,Marketing,160,2026-12-31,
+Salesforce,o_que_estudaram,"Business/Commerce, General",135,2026-12-31,
+Salesforce,o_que_estudaram,Computer Science,128,2026-12-31,
+Salesforce,o_que_estudaram,Project Management,85,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Computational Science,76,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,"Business Administration, Management and Operations",74,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Organizational Leadership,68,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Artificial Intelligence,53,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Advertising,51,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,"BUSINESS, MANAGEMENT, MARKETING, AND RELATED SUPPORT SERVICES",43,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Computer Systems Analysis,41,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,Economics,41,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_estudaram,ENGLISH LANGUAGE AND LITERATURE/LETTERS,39,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Vendas,494,2026-12-31,
+Salesforce,o_que_fazem,Engenharia,259,2026-12-31,
+Salesforce,o_que_fazem,Desenvolvimento de negócios,126,2026-12-31,
+Salesforce,o_que_fazem,Tecnologia da informação,113,2026-12-31,
+Salesforce,o_que_fazem,Suporte,63,2026-12-31,
+Salesforce,o_que_fazem,Operações,57,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Marketing,48,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Consultoria,48,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Recursos humanos,27,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Gestão de projetos,27,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Financeiro,20,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Educação,18,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Empreendedorismo,16,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Contabilidade,15,2026-12-31,total filtrado ao selecionar o item
+Salesforce,o_que_fazem,Arte e design,15,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Information Technology,742,2026-12-31,
+SAP,o_que_estudaram,Computer Science,699,2026-12-31,
+SAP,o_que_estudaram,"Business Administration and Management, General",572,2026-12-31,
+SAP,o_que_estudaram,Computational Science,354,2026-12-31,
+SAP,o_que_estudaram,"Business/Commerce, General",251,2026-12-31,
+SAP,o_que_estudaram,Project Management,248,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Computer Systems Analysis,230,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,"Business Administration, Management and Operations",167,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Computer Engineering,163,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Computer Software Engineering,158,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Marketing,153,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Organizational Leadership,129,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,Analysis and Functional Analysis,115,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,"Electrical, Electronic and Communications Engineering Technology/Technician",108,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_estudaram,International Business/Trade/Commerce,99,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Tecnologia da informação,1211,2026-12-31,
+SAP,o_que_fazem,Engenharia,1209,2026-12-31,
+SAP,o_que_fazem,Operações,418,2026-12-31,
+SAP,o_que_fazem,Vendas,396,2026-12-31,
+SAP,o_que_fazem,Suporte,383,2026-12-31,
+SAP,o_que_fazem,Consultoria,238,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Desenvolvimento de negócios,228,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Gestão de projetos,208,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Administração,198,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Educação,190,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Recursos humanos,112,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Arte e design,102,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Gestão de produtos,100,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Financeiro,93,2026-12-31,total filtrado ao selecionar o item
+SAP,o_que_fazem,Área jurídica,84,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,"Logistics, Materials, and Supply Chain Management",5425,2026-12-31,
+Mercado Livre,o_que_estudaram,"Business Administration and Management, General",3071,2026-12-31,
+Mercado Livre,o_que_estudaram,Information Technology,2063,2026-12-31,
+Mercado Livre,o_que_estudaram,"Business Administration, Management and Operations",2061,2026-12-31,
+Mercado Livre,o_que_estudaram,"Business/Commerce, General",1959,2026-12-31,
+Mercado Livre,o_que_estudaram,"Human Resources Management/Personnel Administration, General",1741,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Computer Science,1447,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Manufacturing Engineering,1217,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Project Management,1142,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Marketing,1140,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Computer Systems Analysis,1090,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Organizational Leadership,843,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Computer Software Engineering,775,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,ENGINEERING,621,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_estudaram,Data Science,510,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Operações,22786,2026-12-31,
+Mercado Livre,o_que_fazem,Vendas,5252,2026-12-31,
+Mercado Livre,o_que_fazem,Tecnologia da informação,4231,2026-12-31,
+Mercado Livre,o_que_fazem,Engenharia,3716,2026-12-31,
+Mercado Livre,o_que_fazem,Suporte,2706,2026-12-31,
+Mercado Livre,o_que_fazem,Desenvolvimento de negócios,2346,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Financeiro,877,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Recursos humanos,786,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Marketing,620,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Arte e design,457,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Gestão de projetos,406,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Contabilidade,306,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Pesquisa,293,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Imóveis,199,2026-12-31,total filtrado ao selecionar o item
+Mercado Livre,o_que_fazem,Gestão de produtos,148,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Information Technology,1001,2026-12-31,
+iFood,o_que_estudaram,"Business Administration and Management, General",923,2026-12-31,
+iFood,o_que_estudaram,Computer Science,830,2026-12-31,
+iFood,o_que_estudaram,"Business/Commerce, General",735,2026-12-31,
+iFood,o_que_estudaram,Marketing,729,2026-12-31,
+iFood,o_que_estudaram,"Business Administration, Management and Operations",553,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Computer Software Engineering,439,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Artificial Intelligence,412,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Data Science,400,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Computer Systems Analysis,392,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Project Management,327,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Advertising,322,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Manufacturing Engineering,302,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,"Human Resources Management/Personnel Administration, General",299,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_estudaram,Organizational Leadership,296,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Operações,5343,2026-12-31,
+iFood,o_que_fazem,Engenharia,2359,2026-12-31,
+iFood,o_que_fazem,Vendas,1291,2026-12-31,
+iFood,o_que_fazem,Desenvolvimento de negócios,863,2026-12-31,
+iFood,o_que_fazem,Tecnologia da informação,753,2026-12-31,
+iFood,o_que_fazem,Pesquisa,573,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Empreendedorismo,568,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Marketing,506,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Gestão de produtos,394,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Suporte,394,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Administração,391,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Arte e design,251,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Financeiro,249,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Educação,212,2026-12-31,total filtrado ao selecionar o item
+iFood,o_que_fazem,Imóveis,178,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Computer Science,154,2026-12-31,
+VTEX,o_que_estudaram,Information Technology,118,2026-12-31,
+VTEX,o_que_estudaram,"Business Administration and Management, General",80,2026-12-31,
+VTEX,o_que_estudaram,Computational Science,75,2026-12-31,
+VTEX,o_que_estudaram,Computer Software Engineering,51,2026-12-31,
+VTEX,o_que_estudaram,Computer Engineering,49,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,"Business/Commerce, General",41,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Marketing,38,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,"Business Administration, Management and Operations",32,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Project Management,32,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Accounting,32,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Law,30,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Economics,28,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,Computer Engineering Technologies/Technicians,27,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_estudaram,"Design and Visual Communications, General",27,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Engenharia,795,2026-12-31,
+VTEX,o_que_fazem,Tecnologia da informação,151,2026-12-31,
+VTEX,o_que_fazem,Gestão de produtos,73,2026-12-31,
+VTEX,o_que_fazem,Desenvolvimento de negócios,64,2026-12-31,
+VTEX,o_que_fazem,Vendas,59,2026-12-31,
+VTEX,o_que_fazem,Recursos humanos,50,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Financeiro,46,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Operações,45,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Controle de qualidade,45,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Arte e design,34,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Marketing,32,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Contabilidade,28,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Administração,23,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Mídia e comunicação,20,2026-12-31,total filtrado ao selecionar o item
+VTEX,o_que_fazem,Suporte,19,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Information Technology,2710,2026-12-31,
+TOTVS,o_que_estudaram,"Business Administration and Management, General",1733,2026-12-31,
+TOTVS,o_que_estudaram,Computer Science,1250,2026-12-31,
+TOTVS,o_que_estudaram,Computer Systems Analysis,1163,2026-12-31,
+TOTVS,o_que_estudaram,"Business Administration, Management and Operations",1133,2026-12-31,
+TOTVS,o_que_estudaram,"Business/Commerce, General",1040,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Project Management,1018,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Computer Software Engineering,743,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,"Human Resources Management/Personnel Administration, General",683,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Marketing,674,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Computer Systems Analysis/Analyst,552,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Accounting,532,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Computer/Information Technology Administration and Management,374,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Computer Software Technology/Technician,357,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_estudaram,Informatics,353,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Tecnologia da informação,3768,2026-12-31,
+TOTVS,o_que_fazem,Engenharia,2504,2026-12-31,
+TOTVS,o_que_fazem,Desenvolvimento de negócios,1742,2026-12-31,
+TOTVS,o_que_fazem,Vendas,1482,2026-12-31,
+TOTVS,o_que_fazem,Suporte,1089,2026-12-31,
+TOTVS,o_que_fazem,Operações,773,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Administração,760,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Pesquisa,689,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Consultoria,568,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Gestão de projetos,491,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Controle de qualidade,382,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Financeiro,349,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Gestão de produtos,346,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Serviços sociais e comunitários,283,2026-12-31,total filtrado ao selecionar o item
+TOTVS,o_que_fazem,Marketing,272,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,"Business Administration and Management, General",411,2026-12-31,
+QuintoAndar,o_que_estudaram,Law,341,2026-12-31,
+QuintoAndar,o_que_estudaram,"Business Administration, Management and Operations",312,2026-12-31,
+QuintoAndar,o_que_estudaram,Real Estate,307,2026-12-31,
+QuintoAndar,o_que_estudaram,"Business/Commerce, General",302,2026-12-31,
+QuintoAndar,o_que_estudaram,Marketing,293,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Computer Science,207,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,"Human Resources Management/Personnel Administration, General",197,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Information Technology,182,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Advertising,128,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Computational Science,107,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Accounting,105,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,"Communication, General",100,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Project Management,98,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_estudaram,Retail Management,94,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Imóveis,1571,2026-12-31,
+QuintoAndar,o_que_fazem,Engenharia,940,2026-12-31,
+QuintoAndar,o_que_fazem,Desenvolvimento de negócios,501,2026-12-31,
+QuintoAndar,o_que_fazem,Vendas,500,2026-12-31,
+QuintoAndar,o_que_fazem,Operações,493,2026-12-31,
+QuintoAndar,o_que_fazem,Financeiro,325,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Suporte,228,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Arte e design,214,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Tecnologia da informação,204,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Administração,141,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Gestão de produtos,125,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Marketing,111,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Pesquisa,94,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Consultoria,86,2026-12-31,total filtrado ao selecionar o item
+QuintoAndar,o_que_fazem,Recursos humanos,84,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Information Technology,230,2026-12-31,
+Hotmart,o_que_estudaram,Marketing,202,2026-12-31,
+Hotmart,o_que_estudaram,"Business Administration and Management, General",196,2026-12-31,
+Hotmart,o_que_estudaram,Computer Science,180,2026-12-31,
+Hotmart,o_que_estudaram,"Business/Commerce, General",155,2026-12-31,
+Hotmart,o_que_estudaram,"Business Administration, Management and Operations",123,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,High School/Secondary Certificate Programs,114,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Law,97,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,"Human Resources Management/Personnel Administration, General",88,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Advertising,86,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Computer Software Engineering,86,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,"BUSINESS, MANAGEMENT, MARKETING, AND RELATED SUPPORT SERVICES",71,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Project Management,67,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Computer Systems Analysis,66,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_estudaram,Accounting,56,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Marketing,2197,2026-12-31,
+Hotmart,o_que_fazem,Vendas,1890,2026-12-31,
+Hotmart,o_que_fazem,Desenvolvimento de negócios,1143,2026-12-31,
+Hotmart,o_que_fazem,Suporte,406,2026-12-31,
+Hotmart,o_que_fazem,Engenharia,387,2026-12-31,
+Hotmart,o_que_fazem,Serviços sociais e comunitários,359,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Arte e design,309,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Mídia e comunicação,272,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Educação,272,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Operações,270,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Administração,220,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Tecnologia da informação,219,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Empreendedorismo,218,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Gestão de projetos,81,2026-12-31,total filtrado ao selecionar o item
+Hotmart,o_que_fazem,Saúde,76,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Computer Science,966,2026-12-31,
+Nubank,o_que_estudaram,Information Technology,899,2026-12-31,
+Nubank,o_que_estudaram,"Business Administration and Management, General",766,2026-12-31,
+Nubank,o_que_estudaram,"Business/Commerce, General",524,2026-12-31,
+Nubank,o_que_estudaram,"Business Administration, Management and Operations",459,2026-12-31,
+Nubank,o_que_estudaram,Computational Science,435,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Computer Software Engineering,434,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Marketing,405,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,"Human Resources Management/Personnel Administration, General",361,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Computer Engineering,350,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Law,327,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Economics,309,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Project Management,296,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Computer Systems Analysis,284,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_estudaram,Data Science,277,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Engenharia,2657,2026-12-31,
+Nubank,o_que_fazem,Suporte,790,2026-12-31,
+Nubank,o_que_fazem,Financeiro,780,2026-12-31,
+Nubank,o_que_fazem,Tecnologia da informação,739,2026-12-31,
+Nubank,o_que_fazem,Pesquisa,700,2026-12-31,
+Nubank,o_que_fazem,Operações,649,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Desenvolvimento de negócios,594,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Área jurídica,385,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Gestão de produtos,335,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Vendas,329,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Arte e design,284,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Marketing,262,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Administração,240,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Educação,212,2026-12-31,total filtrado ao selecionar o item
+Nubank,o_que_fazem,Recursos humanos,190,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Information Technology,789,2026-12-31,
+PicPay,o_que_estudaram,"Business Administration and Management, General",495,2026-12-31,
+PicPay,o_que_estudaram,Computer Science,468,2026-12-31,
+PicPay,o_que_estudaram,"Business/Commerce, General",344,2026-12-31,
+PicPay,o_que_estudaram,"Business Administration, Management and Operations",313,2026-12-31,
+PicPay,o_que_estudaram,Computer Systems Analysis,304,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Computer Software Engineering,251,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Marketing,219,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Project Management,199,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,"Human Resources Management/Personnel Administration, General",173,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Law,158,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Data Science,157,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,"Finance, General",149,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Computer Systems Analysis/Analyst,133,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_estudaram,Accounting,124,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Engenharia,1527,2026-12-31,
+PicPay,o_que_fazem,Operações,701,2026-12-31,
+PicPay,o_que_fazem,Tecnologia da informação,655,2026-12-31,
+PicPay,o_que_fazem,Desenvolvimento de negócios,570,2026-12-31,
+PicPay,o_que_fazem,Financeiro,458,2026-12-31,
+PicPay,o_que_fazem,Vendas,458,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Educação,411,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Gestão de produtos,306,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Marketing,288,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Pesquisa,247,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Arte e design,239,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Suporte,210,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Administração,199,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Empreendedorismo,115,2026-12-31,total filtrado ao selecionar o item
+PicPay,o_que_fazem,Recursos humanos,103,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Information Technology,604,2026-12-31,
+Banco Inter,o_que_estudaram,"Business Administration and Management, General",537,2026-12-31,
+Banco Inter,o_que_estudaram,Computer Science,408,2026-12-31,
+Banco Inter,o_que_estudaram,"Business Administration, Management and Operations",355,2026-12-31,
+Banco Inter,o_que_estudaram,"Business/Commerce, General",339,2026-12-31,
+Banco Inter,o_que_estudaram,Computer Software Engineering,239,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Project Management,227,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Accounting,223,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Economics,222,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,"Finance, General",200,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Law,182,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Computer Systems Analysis,171,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Marketing,160,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Manufacturing Engineering,154,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_estudaram,Advertising,122,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Engenharia,1036,2026-12-31,
+Banco Inter,o_que_fazem,Operações,617,2026-12-31,
+Banco Inter,o_que_fazem,Financeiro,591,2026-12-31,
+Banco Inter,o_que_fazem,Tecnologia da informação,591,2026-12-31,
+Banco Inter,o_que_fazem,Vendas,392,2026-12-31,
+Banco Inter,o_que_fazem,Desenvolvimento de negócios,375,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Educação,263,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Suporte,242,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Administração,205,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Arte e design,183,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Pesquisa,173,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Marketing,163,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Contabilidade,134,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Imóveis,109,2026-12-31,total filtrado ao selecionar o item
+Banco Inter,o_que_fazem,Serviços sociais e comunitários,101,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,"Business Administration and Management, General",653,2026-12-31,
+C6 Bank,o_que_estudaram,"Business Administration, Management and Operations",618,2026-12-31,
+C6 Bank,o_que_estudaram,"Business/Commerce, General",475,2026-12-31,
+C6 Bank,o_que_estudaram,Information Technology,437,2026-12-31,
+C6 Bank,o_que_estudaram,"Finance, General",344,2026-12-31,
+C6 Bank,o_que_estudaram,Computer Science,273,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Economics,255,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,"Human Resources Management/Personnel Administration, General",227,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Computer Systems Analysis,224,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Marketing,221,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Law,204,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Accounting,184,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Organizational Leadership,129,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Project Management,121,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_estudaram,Finance and Financial Management Services,117,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Vendas,1005,2026-12-31,
+C6 Bank,o_que_fazem,Engenharia,911,2026-12-31,
+C6 Bank,o_que_fazem,Financeiro,717,2026-12-31,
+C6 Bank,o_que_fazem,Tecnologia da informação,605,2026-12-31,
+C6 Bank,o_que_fazem,Operações,495,2026-12-31,
+C6 Bank,o_que_fazem,Desenvolvimento de negócios,327,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Suporte,310,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Administração,294,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Pesquisa,216,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Gestão de produtos,175,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Educação,174,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Empreendedorismo,167,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Contabilidade,95,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Marketing,87,2026-12-31,total filtrado ao selecionar o item
+C6 Bank,o_que_fazem,Controle de qualidade,87,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,"Business Administration and Management, General",826,2026-12-31,
+PagBank,o_que_estudaram,Information Technology,820,2026-12-31,
+PagBank,o_que_estudaram,"Business/Commerce, General",783,2026-12-31,
+PagBank,o_que_estudaram,"Business Administration, Management and Operations",724,2026-12-31,
+PagBank,o_que_estudaram,Marketing,490,2026-12-31,
+PagBank,o_que_estudaram,Computer Science,485,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Retail Management,465,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,"Human Resources Management/Personnel Administration, General",421,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Computer Systems Analysis,350,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,"Finance, General",288,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Law,253,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Accounting,251,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Computer Software Engineering,250,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,"Logistics, Materials, and Supply Chain Management",216,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_estudaram,Organizational Leadership,200,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Vendas,3917,2026-12-31,
+PagBank,o_que_fazem,Engenharia,1260,2026-12-31,
+PagBank,o_que_fazem,Desenvolvimento de negócios,892,2026-12-31,
+PagBank,o_que_fazem,Operações,796,2026-12-31,
+PagBank,o_que_fazem,Tecnologia da informação,653,2026-12-31,
+PagBank,o_que_fazem,Financeiro,393,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Suporte,377,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Administração,298,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Pesquisa,211,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Imóveis,172,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Marketing,165,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Gestão de produtos,142,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Arte e design,105,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Educação,103,2026-12-31,total filtrado ao selecionar o item
+PagBank,o_que_fazem,Consultoria,90,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,"Business Administration and Management, General",1019,2026-12-31,
+Stone,o_que_estudaram,"Business Administration, Management and Operations",984,2026-12-31,
+Stone,o_que_estudaram,"Business/Commerce, General",887,2026-12-31,
+Stone,o_que_estudaram,Marketing,632,2026-12-31,
+Stone,o_que_estudaram,Information Technology,631,2026-12-31,
+Stone,o_que_estudaram,"Human Resources Management/Personnel Administration, General",558,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Retail Management,479,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Computer Science,441,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Law,413,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,"Logistics, Materials, and Supply Chain Management",362,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Accounting,324,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Computer Systems Analysis,278,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Economics,271,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,"Finance, General",271,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_estudaram,Organizational Leadership,269,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Vendas,2816,2026-12-31,
+Stone,o_que_fazem,Imóveis,1614,2026-12-31,
+Stone,o_que_fazem,Operações,1526,2026-12-31,
+Stone,o_que_fazem,Engenharia,1393,2026-12-31,
+Stone,o_que_fazem,Suporte,805,2026-12-31,
+Stone,o_que_fazem,Desenvolvimento de negócios,792,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Tecnologia da informação,624,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Financeiro,501,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Consultoria,460,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Pesquisa,409,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Administração,285,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Marketing,236,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Gestão de produtos,222,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Recursos humanos,184,2026-12-31,total filtrado ao selecionar o item
+Stone,o_que_fazem,Educação,129,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,"Business Administration, Management and Operations",1162,2026-12-31,
+XP Inc.,o_que_estudaram,Economics,1140,2026-12-31,
+XP Inc.,o_que_estudaram,"Business Administration and Management, General",1127,2026-12-31,
+XP Inc.,o_que_estudaram,"Business/Commerce, General",832,2026-12-31,
+XP Inc.,o_que_estudaram,"Finance, General",729,2026-12-31,
+XP Inc.,o_que_estudaram,Information Technology,672,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Investments and Securities,448,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Law,435,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Computer Science,416,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Accounting,373,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Finance and Financial Management Services,360,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Marketing,339,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Computer Systems Analysis,324,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Manufacturing Engineering,283,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_estudaram,Banking and Financial Support Services,238,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Financeiro,4411,2026-12-31,
+XP Inc.,o_que_fazem,Engenharia,1214,2026-12-31,
+XP Inc.,o_que_fazem,Desenvolvimento de negócios,674,2026-12-31,
+XP Inc.,o_que_fazem,Tecnologia da informação,655,2026-12-31,
+XP Inc.,o_que_fazem,Operações,638,2026-12-31,
+XP Inc.,o_que_fazem,Vendas,560,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Empreendedorismo,329,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Pesquisa,282,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Suporte,272,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Administração,243,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Educação,221,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Gestão de produtos,204,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Área jurídica,199,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Recursos humanos,188,2026-12-31,total filtrado ao selecionar o item
+XP Inc.,o_que_fazem,Imóveis,164,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Information Technology,995,2026-12-31,
+BTG Pactual,o_que_estudaram,"Business Administration and Management, General",872,2026-12-31,
+BTG Pactual,o_que_estudaram,Economics,854,2026-12-31,
+BTG Pactual,o_que_estudaram,Computer Science,802,2026-12-31,
+BTG Pactual,o_que_estudaram,"Business Administration, Management and Operations",735,2026-12-31,
+BTG Pactual,o_que_estudaram,"Business/Commerce, General",652,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,"Finance, General",595,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Computer Systems Analysis,493,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Law,436,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Computer Software Engineering,395,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Computer Engineering,378,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Accounting,314,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Finance and Financial Management Services,313,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Marketing,256,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_estudaram,Project Management,240,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Financeiro,2176,2026-12-31,
+BTG Pactual,o_que_fazem,Tecnologia da informação,1802,2026-12-31,
+BTG Pactual,o_que_fazem,Desenvolvimento de negócios,1436,2026-12-31,
+BTG Pactual,o_que_fazem,Engenharia,1297,2026-12-31,
+BTG Pactual,o_que_fazem,Operações,586,2026-12-31,
+BTG Pactual,o_que_fazem,Vendas,357,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Área jurídica,241,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Administração,193,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Empreendedorismo,188,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Suporte,182,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Pesquisa,174,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Contabilidade,140,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Educação,135,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Recursos humanos,125,2026-12-31,total filtrado ao selecionar o item
+BTG Pactual,o_que_fazem,Gestão de produtos,123,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,"Business/Commerce, General",144,2026-12-31,
+Creditas,o_que_estudaram,"Business Administration, Management and Operations",144,2026-12-31,
+Creditas,o_que_estudaram,"Business Administration and Management, General",143,2026-12-31,
+Creditas,o_que_estudaram,Law,107,2026-12-31,
+Creditas,o_que_estudaram,"Human Resources Management/Personnel Administration, General",100,2026-12-31,
+Creditas,o_que_estudaram,Information Technology,96,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Marketing,85,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,"Finance, General",81,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Computer Science,56,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Accounting,51,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Economics,49,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Computer Systems Analysis,42,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Retail Management,41,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Project Management,33,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_estudaram,Data Science,29,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Financeiro,269,2026-12-31,
+Creditas,o_que_fazem,Operações,220,2026-12-31,
+Creditas,o_que_fazem,Vendas,217,2026-12-31,
+Creditas,o_que_fazem,Desenvolvimento de negócios,211,2026-12-31,
+Creditas,o_que_fazem,Engenharia,188,2026-12-31,
+Creditas,o_que_fazem,Tecnologia da informação,122,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Consultoria,99,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Suporte,83,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Contabilidade,61,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Área jurídica,60,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Pesquisa,60,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Imóveis,37,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Administração,36,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Gestão de produtos,27,2026-12-31,total filtrado ao selecionar o item
+Creditas,o_que_fazem,Educação,25,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,"Business Administration and Management, General",84,2026-12-31,
+EBANX,o_que_estudaram,Information Technology,78,2026-12-31,
+EBANX,o_que_estudaram,Computer Science,53,2026-12-31,
+EBANX,o_que_estudaram,"Business/Commerce, General",49,2026-12-31,
+EBANX,o_que_estudaram,"Business Administration, Management and Operations",48,2026-12-31,
+EBANX,o_que_estudaram,Computer Software Engineering,47,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Accounting,44,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Computer Systems Analysis,43,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Law,40,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Economics,40,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Marketing,33,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Data Science,32,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,Project Management,30,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,"Finance, General",29,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_estudaram,"Human Resources Management/Personnel Administration, General",28,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Engenharia,166,2026-12-31,
+EBANX,o_que_fazem,Financeiro,113,2026-12-31,
+EBANX,o_que_fazem,Tecnologia da informação,84,2026-12-31,
+EBANX,o_que_fazem,Desenvolvimento de negócios,61,2026-12-31,
+EBANX,o_que_fazem,Operações,57,2026-12-31,
+EBANX,o_que_fazem,Gestão de produtos,51,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Vendas,51,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Área jurídica,40,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Contabilidade,34,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Recursos humanos,32,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Marketing,22,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Administração,18,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Pesquisa,17,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Gestão de projetos,14,2026-12-31,total filtrado ao selecionar o item
+EBANX,o_que_fazem,Suporte,13,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Information Technology,137,2026-12-31,
+Neon,o_que_estudaram,"Business Administration and Management, General",101,2026-12-31,
+Neon,o_que_estudaram,Computer Science,81,2026-12-31,
+Neon,o_que_estudaram,"Business Administration, Management and Operations",79,2026-12-31,
+Neon,o_que_estudaram,"Business/Commerce, General",64,2026-12-31,
+Neon,o_que_estudaram,Computer Software Engineering,60,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Computer Systems Analysis,55,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Marketing,55,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,"Human Resources Management/Personnel Administration, General",53,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Law,48,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,"Finance, General",48,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Economics,42,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Project Management,37,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Accounting,37,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_estudaram,Data Science,33,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Engenharia,310,2026-12-31,
+Neon,o_que_fazem,Desenvolvimento de negócios,144,2026-12-31,
+Neon,o_que_fazem,Operações,129,2026-12-31,
+Neon,o_que_fazem,Financeiro,125,2026-12-31,
+Neon,o_que_fazem,Pesquisa,125,2026-12-31,
+Neon,o_que_fazem,Tecnologia da informação,103,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Suporte,59,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Administração,54,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Contabilidade,49,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Área jurídica,46,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Vendas,44,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Gestão de produtos,43,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Marketing,42,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Educação,37,2026-12-31,total filtrado ao selecionar o item
+Neon,o_que_fazem,Recursos humanos,35,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,"Business Administration, Management and Operations",12959,2026-12-31,
+Itaú Unibanco,o_que_estudaram,"Business Administration and Management, General",11959,2026-12-31,
+Itaú Unibanco,o_que_estudaram,"Business/Commerce, General",9987,2026-12-31,
+Itaú Unibanco,o_que_estudaram,Information Technology,5683,2026-12-31,
+Itaú Unibanco,o_que_estudaram,Accounting,4871,2026-12-31,
+Itaú Unibanco,o_que_estudaram,"Finance, General",4624,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,"Human Resources Management/Personnel Administration, General",4180,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Economics,3648,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Computer Science,3385,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Organizational Leadership,3255,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Marketing,2881,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Law,2712,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Project Management,2446,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Computer Systems Analysis,2126,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_estudaram,Investments and Securities,1985,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Operações,21513,2026-12-31,
+Itaú Unibanco,o_que_fazem,Vendas,15700,2026-12-31,
+Itaú Unibanco,o_que_fazem,Financeiro,13962,2026-12-31,
+Itaú Unibanco,o_que_fazem,Engenharia,9574,2026-12-31,
+Itaú Unibanco,o_que_fazem,Suporte,7285,2026-12-31,
+Itaú Unibanco,o_que_fazem,Tecnologia da informação,5797,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Desenvolvimento de negócios,5473,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Educação,4860,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Pesquisa,2204,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Gestão de produtos,1955,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Serviços sociais e comunitários,1585,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Marketing,1325,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Arte e design,1180,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Mídia e comunicação,1161,2026-12-31,total filtrado ao selecionar o item
+Itaú Unibanco,o_que_fazem,Recursos humanos,709,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,"Business Administration, Management and Operations",9453,2026-12-31,
+Bradesco,o_que_estudaram,"Business Administration and Management, General",8090,2026-12-31,
+Bradesco,o_que_estudaram,"Business/Commerce, General",7469,2026-12-31,
+Bradesco,o_que_estudaram,Accounting,5127,2026-12-31,
+Bradesco,o_que_estudaram,"Finance, General",4561,2026-12-31,
+Bradesco,o_que_estudaram,Information Technology,3427,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,"Human Resources Management/Personnel Administration, General",3218,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Law,3142,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Economics,3017,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Investments and Securities,1959,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Marketing,1928,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Computer Science,1894,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Organizational Leadership,1813,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Finance and Financial Management Services,1688,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_estudaram,Project Management,1673,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Vendas,19980,2026-12-31,
+Bradesco,o_que_fazem,Financeiro,12750,2026-12-31,
+Bradesco,o_que_fazem,Operações,10472,2026-12-31,
+Bradesco,o_que_fazem,Desenvolvimento de negócios,6436,2026-12-31,
+Bradesco,o_que_fazem,Tecnologia da informação,5308,2026-12-31,
+Bradesco,o_que_fazem,Suporte,4535,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Engenharia,3773,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Gestão de projetos,3513,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Área jurídica,2508,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Educação,2401,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Pesquisa,1439,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Recursos humanos,1218,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Serviços sociais e comunitários,1153,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Gestão de produtos,998,2026-12-31,total filtrado ao selecionar o item
+Bradesco,o_que_fazem,Marketing,937,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,"Business Administration, Management and Operations",4281,2026-12-31,
+Santander Brasil,o_que_estudaram,"Business Administration and Management, General",3328,2026-12-31,
+Santander Brasil,o_que_estudaram,"Business/Commerce, General",2918,2026-12-31,
+Santander Brasil,o_que_estudaram,"Finance, General",2099,2026-12-31,
+Santander Brasil,o_que_estudaram,Accounting,1677,2026-12-31,
+Santander Brasil,o_que_estudaram,Economics,1543,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,"Human Resources Management/Personnel Administration, General",1327,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Law,1096,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Marketing,937,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Finance and Financial Management Services,815,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Organizational Leadership,794,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Investments and Securities,774,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Information Technology,714,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Banking and Financial Support Services,591,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_estudaram,Project Management,463,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Vendas,5654,2026-12-31,
+Santander Brasil,o_que_fazem,Financeiro,5199,2026-12-31,
+Santander Brasil,o_que_fazem,Suporte,2962,2026-12-31,
+Santander Brasil,o_que_fazem,Operações,2546,2026-12-31,
+Santander Brasil,o_que_fazem,Desenvolvimento de negócios,2000,2026-12-31,
+Santander Brasil,o_que_fazem,Tecnologia da informação,1507,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Educação,746,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Arte e design,693,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Engenharia,514,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Área jurídica,448,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Contabilidade,434,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Gestão de produtos,356,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Pesquisa,315,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Marketing,281,2026-12-31,total filtrado ao selecionar o item
+Santander Brasil,o_que_fazem,Recursos humanos,262,2026-12-31,total filtrado ao selecionar o item

@@ -42,7 +42,7 @@ What this shows (first collection):
 - **With an official yardstick** (professionals per 100 graduates per year in the target fields), Mackenzie, Unip, Insper and USP lead.
 - **Employers' stated preferences and observed presence only partly agree:** Spearman 0.34 between the RUF Market rank and this study's rank (15 universities).
 - **LinkedIn coverage varies a lot by company:** about 98% of Nubank's official headcount, 108% of Bradesco's and 58% of Santander Brasil's. Compare shares within a company, not across companies.
-- **2nd collection, full count (31 of 35 universities so far)**: every university counted at every company, without the top-5 cut. ITA, IME and Unicamp now have data (389, 100 and 3,709 professionals). USP's total triples (10,440 against 3,569 in the top-5 view). Per 100 graduates per year in the target fields (INEP), Insper leads (699), then PUCRS (580), PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), PUC-Rio and FIAP (275), ITA (259), Unicamp (237) and USP (224).
+- **2nd collection, full count (all 35 universities, 980 rows)**: every university counted at every company, without the top-5 cut. ITA, IME and Unicamp now have data (389, 100 and 3,709 professionals). USP's total triples (10,440 against 3,569 in the top-5 view). Per 100 graduates per year in the target fields (INEP), Insper leads (699), then PUCRS (580), PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), PUC-Rio and FIAP (275), ITA (259), Unicamp (237) and USP (224).
 
 QS employer reputation was also considered, but QS blocks automated access, so it is not included.
 

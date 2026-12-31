@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30",
+  "gerado_em": "2026-12-31",
   "linhas_coletadas": 136,
   "status": "ok",
   "ranking_geral": [
@@ -3778,6 +3778,20 @@
         "por_100_formados_alvo": 1663.8735177866
       },
       {
+        "sigla": "ESTACIO",
+        "profissionais": 17852.0,
+        "em_banco_tradicional": 9353.0,
+        "em_big_tech": 1205.0,
+        "em_fintech": 3545.0,
+        "em_tech_br": 3749.0,
+        "nome": "Universidade Estácio de Sá",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 1279236.0,
+        "por_mil_ex_alunos": 13.9552045127,
+        "formados_areas_alvo_2025": 62987,
+        "por_100_formados_alvo": 28.3423563592
+      },
+      {
         "sigla": "UNIP",
         "profissionais": 16859.0,
         "em_banco_tradicional": 9641.0,
@@ -3790,6 +3804,34 @@
         "por_mil_ex_alunos": 17.5031873056,
         "formados_areas_alvo_2025": 14158,
         "por_100_formados_alvo": 119.0775533267
+      },
+      {
+        "sigla": "UNINOVE",
+        "profissionais": 13156.0,
+        "em_banco_tradicional": 7467.0,
+        "em_big_tech": 569.0,
+        "em_fintech": 2502.0,
+        "em_tech_br": 2618.0,
+        "nome": "Universidade Nove de Julho",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 454208.0,
+        "por_mil_ex_alunos": 28.9647033958,
+        "formados_areas_alvo_2025": 13165,
+        "por_100_formados_alvo": 99.9316369161
+      },
+      {
+        "sigla": "ANHANGUERA",
+        "profissionais": 12570.0,
+        "em_banco_tradicional": 6595.0,
+        "em_big_tech": 846.0,
+        "em_fintech": 1896.0,
+        "em_tech_br": 3233.0,
+        "nome": "Anhanguera Educacional",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 835100.0,
+        "por_mil_ex_alunos": 15.0520895701,
+        "formados_areas_alvo_2025": 56412,
+        "por_100_formados_alvo": 22.2824930866
       },
       {
         "sigla": "MACKENZIE",
@@ -3846,6 +3888,20 @@
         "por_mil_ex_alunos": 30.2219868881,
         "formados_areas_alvo_2025": 1162,
         "por_100_formados_alvo": 579.604130809
+      },
+      {
+        "sigla": "PUCMINAS",
+        "profissionais": 6290.0,
+        "em_banco_tradicional": 2162.0,
+        "em_big_tech": 408.0,
+        "em_fintech": 2182.0,
+        "em_tech_br": 1538.0,
+        "nome": "Pontifícia Universidade Católica de Minas Gerais",
+        "tipo": "privada",
+        "ex_alunos_linkedin": 261847.0,
+        "por_mil_ex_alunos": 24.0216615046,
+        "formados_areas_alvo_2025": 4263,
+        "por_100_formados_alvo": 147.5486746423
       },
       {
         "sigla": "PUCSP",

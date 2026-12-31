@@ -66,3 +66,27 @@ def test_dados_reais_externos_validos():
     assert set(e["inep"]["sigla"]) == set(unis["sigla"])  # toda universidade tem formados no INEP
     assert (e["inep"]["formados_2025"] > 0).all()
     assert set(e["ruf"]["sigla"]) <= set(unis["sigla"])
+
+
+def test_area_estudo():
+    assert externos.area_estudo("Computer Science") == "tecnologia"
+    assert externos.area_estudo("Business Administration and Management, General") == "negocios"
+    assert externos.area_estudo("Law") == "direito"
+    assert externos.area_estudo("Psychology") == "outras"
+
+
+def test_perfil_empresas(tudo):
+    d, _ = tudo
+    f = pd.DataFrame({"empresa": ["TechX"] * 4, "faceta": ["o_que_estudaram", "o_que_estudaram", "o_que_fazem", "o_que_fazem"],
+                      "item": ["Computer Science", "Marketing", "Engenharia", "Vendas"], "total": [60.0, 40.0, 30.0, 70.0]})
+    p = externos.perfil_empresas(f, d["empresas"]).set_index("empresa")
+    assert p.loc["TechX", "pct_estudou_tecnologia"] == pytest.approx(60)
+    assert p.loc["TechX", "pct_funcao_tecnica"] == pytest.approx(30)
+    assert p.loc["TechX", "curso_mais_comum"] == "Computer Science"
+
+
+def test_matriz_separa_bancos(tudo):
+    d, e = tudo
+    m = externos.matriz_completa(e["matriz"], d["universidades"], d["empresas"], e["inep"]).set_index("sigla")
+    assert m.loc["AAA", "em_tech_e_fintech"] == 750
+    assert m.loc["AAA", "pct_em_bancos"] == 0

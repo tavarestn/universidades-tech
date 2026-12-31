@@ -75,6 +75,8 @@ def main():
     ruf = externos.contra_ruf(geral, ext["ruf"])
     cob = externos.cobertura(dados["empresas"], ext["oficiais"])
     mat = externos.matriz_completa(ext["matriz"], dados["universidades"], dados["empresas"], ext["inep"])
+    perf = externos.perfil_empresas(ext["facetas"], dados["empresas"])
+    perf_cat = perf.groupby("categoria")[[c for c in perf.columns if c.startswith("pct_")]].mean().reset_index() if not perf.empty else perf
     resultado["externos"] = {
         "inflacao_linkedin": _records(inf),
         "por_formado": _records(pf),
@@ -82,9 +84,11 @@ def main():
         "cobertura": _records(cob),
         "matriz": _records(mat),
         "matriz_status": "ok" if not mat.empty else "aguardando_coleta",
+        "perfil_empresas": _records(perf),
+        "perfil_categorias": _records(perf_cat),
     }
     (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
-    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]), ("cobertura_linkedin", cob), ("ranking_matriz", mat)]:
+    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]), ("cobertura_linkedin", cob), ("ranking_matriz", mat), ("perfil_empresas", perf)]:
         if not df.empty:
             df.to_csv(out / f"{nome}.csv", index=False)
 

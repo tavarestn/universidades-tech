@@ -34,6 +34,8 @@ O que isso mostra (primeira coleta):
 - **O que o RH diz preferir e onde o pessoal estudou concordam só em parte:** Spearman de 0,34 entre a posição no RUF Mercado e a posição neste estudo (15 universidades).
 - **A cobertura do LinkedIn muda muito por empresa:** cerca de 98% do número oficial do Nubank, 108% do Bradesco e 58% do Santander Brasil. Compare fatias dentro de uma empresa, não entre empresas.
 - **2ª coleta, contagem completa (as 35 universidades, 980 linhas)**: cada universidade contada em cada empresa, sem o corte do top 5. ITA, IME e Unicamp agora têm dado (389, 100 e 3.709 profissionais). O total da USP triplica (10.440, contra 3.569 na visão do top 5). A cada 100 formados por ano nas áreas-alvo (INEP), lidera o Insper (699), depois PUCRS (580), PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), PUC-Rio e FIAP (275), ITA (259), Unicamp (237) e USP (224).
+- **Sem os bancos tradicionais** (só big techs, techs brasileiras e fintechs, a cada 100 formados por ano): lideram Insper (369), PUCRS (273), PUC-Rio (229), PUC-SP (214) e ITA (177). A PUC-Rio sobe porque só 17% do seu pessoal nessas empresas está em bancos; em UFABC, Mackenzie e FEI são 60% ou mais.
+- **Big tech no Brasil não é só engenheiro.** No quadro "O que fazem", as funções de engenharia e TI são em média 31% nas big techs, 29% nas techs brasileiras, 27% nas fintechs e 12% nos bancos tradicionais. VTEX (64%), SAP (47%) e Microsoft (44%) são as mais técnicas; Amazon e Meta no Brasil ficam em 10%. O Nubank é a fintech mais técnica (37%).
 
 A reputação entre empregadores do QS também foi considerada, mas o QS bloqueia acesso automatizado, então ficou de fora.
 

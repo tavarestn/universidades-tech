@@ -29,6 +29,7 @@ def carregar(data_dir: str | Path) -> dict[str, pd.DataFrame]:
         "ruf": _ler(d / "ruf_2026.csv"),
         "oficiais": _ler(d / "funcionarios_oficiais.csv"),
         "matriz": _ler(d / "matriz_universidade_empresa.csv", dtype={"ex_alunos_na_empresa": "Float64"}),
+        "facetas": _ler(d / "facetas_empresas.csv", dtype={"total": "Float64"}),
     }
 
 
@@ -102,8 +103,59 @@ def matriz_completa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame
     for cat, sub in m.groupby("categoria"):
         g = g.merge(sub.groupby("universidade", as_index=False)["ex_alunos_na_empresa"].sum().rename(columns={"ex_alunos_na_empresa": f"em_{cat}"}), on="universidade", how="left")
     g = g.rename(columns={"universidade": "sigla"}).merge(unis[["sigla", "nome", "tipo", "ex_alunos_linkedin"]], on="sigla", how="left")
+    for col in ("em_big_tech", "em_tech_br", "em_fintech", "em_banco_tradicional"):
+        if col not in g:
+            g[col] = 0
+    g["em_tech_e_fintech"] = g["em_big_tech"].fillna(0) + g["em_tech_br"].fillna(0) + g["em_fintech"].fillna(0)
+    g["pct_em_bancos"] = 100 * g["em_banco_tradicional"].fillna(0) / g["profissionais"]
     g["por_mil_ex_alunos"] = 1000 * g["profissionais"] / g["ex_alunos_linkedin"]
     if not inep.empty:
         g = g.merge(inep[["sigla", "formados_areas_alvo_2025"]], on="sigla", how="left")
         g["por_100_formados_alvo"] = 100 * g["profissionais"] / g["formados_areas_alvo_2025"]
+        # Sem os bancos tradicionais: a pergunta do estudo é big tech e fintech.
+        g["tech_fintech_por_100_formados"] = 100 * g["em_tech_e_fintech"] / g["formados_areas_alvo_2025"]
     return g.sort_values("profissionais", ascending=False).reset_index(drop=True)
+
+
+# Agrupa os itens do LinkedIn ("O que estudaram") em grandes áreas.
+AREAS_ESTUDO = {
+    "tecnologia": ["computer", "information technology", "computational", "software", "data science", "information systems", "informática", "sistemas de informação", "ciência da computação"],
+    "engenharia": ["engineering", "engenharia"],
+    "negocios": ["business", "administration", "management", "accounting", "finance", "marketing", "economics", "commerce", "logistics", "leadership", "human resources", "administração", "economia", "contabilidade"],
+    "direito": ["law", "direito"],
+}
+FUNCOES_TECNICAS = {"Engenharia", "Tecnologia da informação", "Engineering", "Information Technology"}
+
+
+def area_estudo(item: str) -> str:
+    i = str(item).lower()
+    if any(k in i for k in AREAS_ESTUDO["tecnologia"]):
+        return "tecnologia"
+    for area in ("engenharia", "direito", "negocios"):
+        if any(k in i for k in AREAS_ESTUDO[area]):
+            return area
+    return "outras"
+
+
+def perfil_empresas(facetas: pd.DataFrame, emps: pd.DataFrame) -> pd.DataFrame:
+    """Perfil de cada empresa a partir dos quadros "O que estudaram" e "O que fazem".
+
+    As fatias são calculadas sobre os 15 itens mais comuns que o LinkedIn mostra, não sobre
+    todos os funcionários (uma pessoa pode aparecer em mais de um item).
+    """
+    if facetas.empty or facetas["total"].notna().sum() == 0:
+        return pd.DataFrame()
+    f = facetas.dropna(subset=["total"]).copy()
+    est = f[f["faceta"] == "o_que_estudaram"].copy()
+    est["area"] = est["item"].map(area_estudo)
+    a = est.pivot_table(index="empresa", columns="area", values="total", aggfunc="sum", fill_value=0)
+    a = 100 * a.div(a.sum(axis=1), axis=0)
+    a.columns = [f"pct_estudou_{c}" for c in a.columns]
+    fz = f[f["faceta"] == "o_que_fazem"].copy()
+    fz["tecnica"] = fz["item"].isin(FUNCOES_TECNICAS)
+    t = fz.groupby("empresa").apply(lambda g: 100 * g.loc[g["tecnica"], "total"].sum() / g["total"].sum(), include_groups=False).rename("pct_funcao_tecnica")
+    top_est = est.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("curso_mais_comum")
+    top_fz = fz.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("funcao_mais_comum")
+    out = emps[["empresa", "categoria"]].merge(a, left_on="empresa", right_index=True, how="inner")
+    out = out.merge(t, left_on="empresa", right_index=True, how="left").merge(top_est, left_on="empresa", right_index=True, how="left").merge(top_fz, left_on="empresa", right_index=True, how="left")
+    return out.sort_values("pct_funcao_tecnica", ascending=False).reset_index(drop=True)

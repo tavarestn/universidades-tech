@@ -43,6 +43,8 @@ What this shows (first collection):
 - **Employers' stated preferences and observed presence only partly agree:** Spearman 0.34 between the RUF Market rank and this study's rank (15 universities).
 - **LinkedIn coverage varies a lot by company:** about 98% of Nubank's official headcount, 108% of Bradesco's and 58% of Santander Brasil's. Compare shares within a company, not across companies.
 - **2nd collection, full count (all 35 universities, 980 rows)**: every university counted at every company, without the top-5 cut. ITA, IME and Unicamp now have data (389, 100 and 3,709 professionals). USP's total triples (10,440 against 3,569 in the top-5 view). Per 100 graduates per year in the target fields (INEP), Insper leads (699), then PUCRS (580), PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), PUC-Rio and FIAP (275), ITA (259), Unicamp (237) and USP (224).
+- **Without the traditional banks** (big tech, Brazilian tech and fintech only, per 100 graduates a year): Insper (369), PUCRS (273), PUC-Rio (229), PUC-SP (214) and ITA (177) lead. PUC-Rio jumps because only 17% of its people at these companies are in banks; at UFABC, Mackenzie and FEI it is 60% or more.
+- **Big techs in Brazil are not mostly engineers.** Across the "What they do" box, engineering and IT roles average 31% at big techs, 29% at Brazilian techs, 27% at fintechs and 12% at traditional banks. VTEX (64%), SAP (47%) and Microsoft (44%) are the most technical; Amazon and Meta in Brazil sit at 10%. Nubank is the most technical fintech (37%).
 
 QS employer reputation was also considered, but QS blocks automated access, so it is not included.
 

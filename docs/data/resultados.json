@@ -3773,9 +3773,12 @@
         "nome": "Fundação Getulio Vargas",
         "tipo": "privada",
         "ex_alunos_linkedin": 646895.0,
+        "em_tech_e_fintech": 8965.0,
+        "pct_em_bancos": 57.4068795135,
         "por_mil_ex_alunos": 32.5369650407,
         "formados_areas_alvo_2025": 1265,
-        "por_100_formados_alvo": 1663.8735177866
+        "por_100_formados_alvo": 1663.8735177866,
+        "tech_fintech_por_100_formados": 708.6956521739
       },
       {
         "sigla": "ESTACIO",
@@ -3787,9 +3790,12 @@
         "nome": "Universidade Estácio de Sá",
         "tipo": "privada",
         "ex_alunos_linkedin": 1279236.0,
+        "em_tech_e_fintech": 8499.0,
+        "pct_em_bancos": 52.391888864,
         "por_mil_ex_alunos": 13.9552045127,
         "formados_areas_alvo_2025": 62987,
-        "por_100_formados_alvo": 28.3423563592
+        "por_100_formados_alvo": 28.3423563592,
+        "tech_fintech_por_100_formados": 13.4932605141
       },
       {
         "sigla": "UNIP",
@@ -3801,9 +3807,12 @@
         "nome": "Universidade Paulista",
         "tipo": "privada",
         "ex_alunos_linkedin": 963196.0,
+        "em_tech_e_fintech": 7218.0,
+        "pct_em_bancos": 57.1860727208,
         "por_mil_ex_alunos": 17.5031873056,
         "formados_areas_alvo_2025": 14158,
-        "por_100_formados_alvo": 119.0775533267
+        "por_100_formados_alvo": 119.0775533267,
+        "tech_fintech_por_100_formados": 50.9817770872
       },
       {
         "sigla": "UNINOVE",
@@ -3815,9 +3824,12 @@
         "nome": "Universidade Nove de Julho",
         "tipo": "privada",
         "ex_alunos_linkedin": 454208.0,
+        "em_tech_e_fintech": 5689.0,
+        "pct_em_bancos": 56.7573730617,
         "por_mil_ex_alunos": 28.9647033958,
         "formados_areas_alvo_2025": 13165,
-        "por_100_formados_alvo": 99.9316369161
+        "por_100_formados_alvo": 99.9316369161,
+        "tech_fintech_por_100_formados": 43.2130649449
       },
       {
         "sigla": "ANHANGUERA",
@@ -3829,9 +3841,12 @@
         "nome": "Anhanguera Educacional",
         "tipo": "privada",
         "ex_alunos_linkedin": 835100.0,
+        "em_tech_e_fintech": 5975.0,
+        "pct_em_bancos": 52.4661893397,
         "por_mil_ex_alunos": 15.0520895701,
         "formados_areas_alvo_2025": 56412,
-        "por_100_formados_alvo": 22.2824930866
+        "por_100_formados_alvo": 22.2824930866,
+        "tech_fintech_por_100_formados": 10.5917180742
       },
       {
         "sigla": "MACKENZIE",
@@ -3843,9 +3858,12 @@
         "nome": "Universidade Presbiteriana Mackenzie",
         "tipo": "privada",
         "ex_alunos_linkedin": 218337.0,
+        "em_tech_e_fintech": 4822.0,
+        "pct_em_bancos": 60.2145214521,
         "por_mil_ex_alunos": 55.510518144,
         "formados_areas_alvo_2025": 3583,
-        "por_100_formados_alvo": 338.2640245604
+        "por_100_formados_alvo": 338.2640245604,
+        "tech_fintech_por_100_formados": 134.5799609266
       },
       {
         "sigla": "USP",
@@ -3857,9 +3875,12 @@
         "nome": "Universidade de São Paulo",
         "tipo": "publica",
         "ex_alunos_linkedin": 387412.0,
+        "em_tech_e_fintech": 5881.0,
+        "pct_em_bancos": 43.6685823755,
         "por_mil_ex_alunos": 26.9480553003,
         "formados_areas_alvo_2025": 4666,
-        "por_100_formados_alvo": 223.7462494642
+        "por_100_formados_alvo": 223.7462494642,
+        "tech_fintech_por_100_formados": 126.0394342049
       },
       {
         "sigla": "FIAP",
@@ -3871,9 +3892,12 @@
         "nome": "FIAP",
         "tipo": "privada",
         "ex_alunos_linkedin": 75913.0,
+        "em_tech_e_fintech": 4468.0,
+        "pct_em_bancos": 53.3563002401,
         "por_mil_ex_alunos": 126.1839210675,
         "formados_areas_alvo_2025": 3489,
-        "por_100_formados_alvo": 274.5485812554
+        "por_100_formados_alvo": 274.5485812554,
+        "tech_fintech_por_100_formados": 128.0596159358
       },
       {
         "sigla": "PUCRS",
@@ -3885,9 +3909,12 @@
         "nome": "Pontifícia Universidade Católica do Rio Grande do Sul",
         "tipo": "privada",
         "ex_alunos_linkedin": 222851.0,
+        "em_tech_e_fintech": 3172.0,
+        "pct_em_bancos": 52.9027468448,
         "por_mil_ex_alunos": 30.2219868881,
         "formados_areas_alvo_2025": 1162,
-        "por_100_formados_alvo": 579.604130809
+        "por_100_formados_alvo": 579.604130809,
+        "tech_fintech_por_100_formados": 272.9776247849
       },
       {
         "sigla": "PUCMINAS",
@@ -3899,9 +3926,12 @@
         "nome": "Pontifícia Universidade Católica de Minas Gerais",
         "tipo": "privada",
         "ex_alunos_linkedin": 261847.0,
+        "em_tech_e_fintech": 4128.0,
+        "pct_em_bancos": 34.3720190779,
         "por_mil_ex_alunos": 24.0216615046,
         "formados_areas_alvo_2025": 4263,
-        "por_100_formados_alvo": 147.5486746423
+        "por_100_formados_alvo": 147.5486746423,
+        "tech_fintech_por_100_formados": 96.833216045
       },
       {
         "sigla": "PUCSP",
@@ -3913,9 +3943,12 @@
         "nome": "Pontifícia Universidade Católica de São Paulo",
         "tipo": "privada",
         "ex_alunos_linkedin": 131595.0,
+        "em_tech_e_fintech": 2050.0,
+        "pct_em_bancos": 49.5446714251,
         "por_mil_ex_alunos": 30.8750332459,
         "formados_areas_alvo_2025": 957,
-        "por_100_formados_alvo": 424.5559038662
+        "por_100_formados_alvo": 424.5559038662,
+        "tech_fintech_por_100_formados": 214.21107628
       },
       {
         "sigla": "UNICAMP",
@@ -3927,9 +3960,12 @@
         "nome": "Universidade Estadual de Campinas",
         "tipo": "publica",
         "ex_alunos_linkedin": 127383.0,
+        "em_tech_e_fintech": 2294.0,
+        "pct_em_bancos": 38.1504448638,
         "por_mil_ex_alunos": 29.11691513,
         "formados_areas_alvo_2025": 1567,
-        "por_100_formados_alvo": 236.6943203574
+        "por_100_formados_alvo": 236.6943203574,
+        "tech_fintech_por_100_formados": 146.3943841736
       },
       {
         "sigla": "INSPER",
@@ -3941,9 +3977,12 @@
         "nome": "Insper",
         "tipo": "privada",
         "ex_alunos_linkedin": 49606.0,
+        "em_tech_e_fintech": 1881.0,
+        "pct_em_bancos": 47.237026648,
         "por_mil_ex_alunos": 71.8663064952,
         "formados_areas_alvo_2025": 510,
-        "por_100_formados_alvo": 699.0196078431
+        "por_100_formados_alvo": 699.0196078431,
+        "tech_fintech_por_100_formados": 368.8235294118
       },
       {
         "sigla": "UFABC",
@@ -3955,9 +3994,12 @@
         "nome": "Universidade Federal do ABC",
         "tipo": "publica",
         "ex_alunos_linkedin": 32015.0,
+        "em_tech_e_fintech": 1122.0,
+        "pct_em_bancos": 67.067801585,
         "por_mil_ex_alunos": 106.4188661565,
         "formados_areas_alvo_2025": 1748,
-        "por_100_formados_alvo": 194.9084668192
+        "por_100_formados_alvo": 194.9084668192,
+        "tech_fintech_por_100_formados": 64.1876430206
       },
       {
         "sigla": "UNESP",
@@ -3969,9 +4011,12 @@
         "nome": "Universidade Estadual Paulista",
         "tipo": "publica",
         "ex_alunos_linkedin": 155415.0,
+        "em_tech_e_fintech": 1382.0,
+        "pct_em_bancos": 40.7121407121,
         "por_mil_ex_alunos": 14.9985522633,
         "formados_areas_alvo_2025": 1853,
-        "por_100_formados_alvo": 125.796006476
+        "por_100_formados_alvo": 125.796006476,
+        "tech_fintech_por_100_formados": 74.5817593092
       },
       {
         "sigla": "UFMG",
@@ -3983,9 +4028,12 @@
         "nome": "Universidade Federal de Minas Gerais",
         "tipo": "publica",
         "ex_alunos_linkedin": 145182.0,
+        "em_tech_e_fintech": 1869.0,
+        "pct_em_bancos": 14.8519362187,
         "por_mil_ex_alunos": 15.1189541403,
         "formados_areas_alvo_2025": 1983,
-        "por_100_formados_alvo": 110.6908724155
+        "por_100_formados_alvo": 110.6908724155,
+        "tech_fintech_por_100_formados": 94.2511346445
       },
       {
         "sigla": "FEI",
@@ -3997,9 +4045,12 @@
         "nome": "Centro Universitário FEI",
         "tipo": "privada",
         "ex_alunos_linkedin": 45583.0,
+        "em_tech_e_fintech": 813.0,
+        "pct_em_bancos": 59.592445328,
         "por_mil_ex_alunos": 44.1392624443,
         "formados_areas_alvo_2025": 513,
-        "por_100_formados_alvo": 392.2027290448
+        "por_100_formados_alvo": 392.2027290448,
+        "tech_fintech_por_100_formados": 158.4795321637
       },
       {
         "sigla": "UFF",
@@ -4011,9 +4062,12 @@
         "nome": "Universidade Federal Fluminense",
         "tipo": "publica",
         "ex_alunos_linkedin": 156702.0,
+        "em_tech_e_fintech": 1287.0,
+        "pct_em_bancos": 33.1428571429,
         "por_mil_ex_alunos": 12.284463504,
         "formados_areas_alvo_2025": 1844,
-        "por_100_formados_alvo": 104.3926247289
+        "por_100_formados_alvo": 104.3926247289,
+        "tech_fintech_por_100_formados": 69.7939262473
       },
       {
         "sigla": "PUCRIO",
@@ -4025,9 +4079,12 @@
         "nome": "Pontifícia Universidade Católica do Rio de Janeiro",
         "tipo": "privada",
         "ex_alunos_linkedin": 102777.0,
+        "em_tech_e_fintech": 1570.0,
+        "pct_em_bancos": 16.533758639,
         "por_mil_ex_alunos": 18.3017601214,
         "formados_areas_alvo_2025": 685,
-        "por_100_formados_alvo": 274.598540146
+        "por_100_formados_alvo": 274.598540146,
+        "tech_fintech_por_100_formados": 229.197080292
       },
       {
         "sigla": "FATEC",
@@ -4039,9 +4096,12 @@
         "nome": "Faculdade de Tecnologia do Estado de São Paulo (Fatec)",
         "tipo": "publica",
         "ex_alunos_linkedin": 42418.0,
+        "em_tech_e_fintech": 870.0,
+        "pct_em_bancos": 49.6818970503,
         "por_mil_ex_alunos": 40.7609976897,
         "formados_areas_alvo_2025": 1548,
-        "por_100_formados_alvo": 111.6925064599
+        "por_100_formados_alvo": 111.6925064599,
+        "tech_fintech_por_100_formados": 56.2015503876
       },
       {
         "sigla": "UTFPR",
@@ -4053,9 +4113,12 @@
         "nome": "Universidade Tecnológica Federal do Paraná",
         "tipo": "publica",
         "ex_alunos_linkedin": 89313.0,
+        "em_tech_e_fintech": 835.0,
+        "pct_em_bancos": 37.2180451128,
         "por_mil_ex_alunos": 14.8914491731,
         "formados_areas_alvo_2025": 2530,
-        "por_100_formados_alvo": 52.5691699605
+        "por_100_formados_alvo": 52.5691699605,
+        "tech_fintech_por_100_formados": 33.0039525692
       },
       {
         "sigla": "UFPR",
@@ -4067,9 +4130,12 @@
         "nome": "Universidade Federal do Paraná",
         "tipo": "publica",
         "ex_alunos_linkedin": 124145.0,
+        "em_tech_e_fintech": 623.0,
+        "pct_em_bancos": 53.0519969857,
         "por_mil_ex_alunos": 10.6891135366,
         "formados_areas_alvo_2025": 1429,
-        "por_100_formados_alvo": 92.8621413576
+        "por_100_formados_alvo": 92.8621413576,
+        "tech_fintech_por_100_formados": 43.5969209237
       },
       {
         "sigla": "UNIFESP",
@@ -4081,9 +4147,12 @@
         "nome": "Universidade Federal de São Paulo",
         "tipo": "publica",
         "ex_alunos_linkedin": 66284.0,
+        "em_tech_e_fintech": 558.0,
+        "pct_em_bancos": 55.9936908517,
         "por_mil_ex_alunos": 19.1298050812,
         "formados_areas_alvo_2025": 853,
-        "por_100_formados_alvo": 148.6518171161
+        "por_100_formados_alvo": 148.6518171161,
+        "tech_fintech_por_100_formados": 65.4161781946
       },
       {
         "sigla": "UFRGS",
@@ -4095,9 +4164,12 @@
         "nome": "Universidade Federal do Rio Grande do Sul",
         "tipo": "publica",
         "ex_alunos_linkedin": 126035.0,
+        "em_tech_e_fintech": 995.0,
+        "pct_em_bancos": 21.0317460317,
         "por_mil_ex_alunos": 9.9972229936,
         "formados_areas_alvo_2025": 1496,
-        "por_100_formados_alvo": 84.2245989305
+        "por_100_formados_alvo": 84.2245989305,
+        "tech_fintech_por_100_formados": 66.5106951872
       },
       {
         "sigla": "UFRJ",
@@ -4109,9 +4181,12 @@
         "nome": "Universidade Federal do Rio de Janeiro",
         "tipo": "publica",
         "ex_alunos_linkedin": 114001.0,
+        "em_tech_e_fintech": 850.0,
+        "pct_em_bancos": 23.3543733093,
         "por_mil_ex_alunos": 9.7279848422,
         "formados_areas_alvo_2025": 2052,
-        "por_100_formados_alvo": 54.044834308
+        "por_100_formados_alvo": 54.044834308,
+        "tech_fintech_por_100_formados": 41.4230019493
       },
       {
         "sigla": "MAUA",
@@ -4123,9 +4198,12 @@
         "nome": "Instituto Mauá de Tecnologia",
         "tipo": "privada",
         "ex_alunos_linkedin": 21704.0,
+        "em_tech_e_fintech": 544.0,
+        "pct_em_bancos": 47.2868217054,
         "por_mil_ex_alunos": 47.5488389237,
         "formados_areas_alvo_2025": 351,
-        "por_100_formados_alvo": 294.0170940171
+        "por_100_formados_alvo": 294.0170940171,
+        "tech_fintech_por_100_formados": 154.9857549858
       },
       {
         "sigla": "UFSC",
@@ -4137,9 +4215,12 @@
         "nome": "Universidade Federal de Santa Catarina",
         "tipo": "publica",
         "ex_alunos_linkedin": 107923.0,
+        "em_tech_e_fintech": 779.0,
+        "pct_em_bancos": 21.4717741935,
         "por_mil_ex_alunos": 9.1917385543,
         "formados_areas_alvo_2025": 1316,
-        "por_100_formados_alvo": 75.3799392097
+        "por_100_formados_alvo": 75.3799392097,
+        "tech_fintech_por_100_formados": 59.1945288754
       },
       {
         "sigla": "UERJ",
@@ -4151,9 +4232,12 @@
         "nome": "Universidade do Estado do Rio de Janeiro",
         "tipo": "publica",
         "ex_alunos_linkedin": 114624.0,
+        "em_tech_e_fintech": 697.0,
+        "pct_em_bancos": 29.3103448276,
         "por_mil_ex_alunos": 8.6020379676,
         "formados_areas_alvo_2025": 1167,
-        "por_100_formados_alvo": 84.4901456727
+        "por_100_formados_alvo": 84.4901456727,
+        "tech_fintech_por_100_formados": 59.7257926307
       },
       {
         "sigla": "UFPE",
@@ -4165,9 +4249,12 @@
         "nome": "Universidade Federal de Pernambuco",
         "tipo": "publica",
         "ex_alunos_linkedin": 102937.0,
+        "em_tech_e_fintech": 526.0,
+        "pct_em_bancos": 42.1342134213,
         "por_mil_ex_alunos": 8.8306439861,
         "formados_areas_alvo_2025": 1357,
-        "por_100_formados_alvo": 66.9859985262
+        "por_100_formados_alvo": 66.9859985262,
+        "tech_fintech_por_100_formados": 38.7619749447
       },
       {
         "sigla": "UNB",
@@ -4179,9 +4266,12 @@
         "nome": "Universidade de Brasília",
         "tipo": "publica",
         "ex_alunos_linkedin": 122609.0,
+        "em_tech_e_fintech": 645.0,
+        "pct_em_bancos": 23.305588585,
         "por_mil_ex_alunos": 6.8592028318,
         "formados_areas_alvo_2025": 1765,
-        "por_100_formados_alvo": 47.6487252125
+        "por_100_formados_alvo": 47.6487252125,
+        "tech_fintech_por_100_formados": 36.5439093484
       },
       {
         "sigla": "UFBA",
@@ -4193,9 +4283,12 @@
         "nome": "Universidade Federal da Bahia",
         "tipo": "publica",
         "ex_alunos_linkedin": 87417.0,
+        "em_tech_e_fintech": 384.0,
+        "pct_em_bancos": 37.8640776699,
         "por_mil_ex_alunos": 7.0695631285,
         "formados_areas_alvo_2025": 1117,
-        "por_100_formados_alvo": 55.3267681289
+        "por_100_formados_alvo": 55.3267681289,
+        "tech_fintech_por_100_formados": 34.3777976723
       },
       {
         "sigla": "UFC",
@@ -4207,9 +4300,12 @@
         "nome": "Universidade Federal do Ceará",
         "tipo": "publica",
         "ex_alunos_linkedin": 68528.0,
+        "em_tech_e_fintech": 321.0,
+        "pct_em_bancos": 43.2862190813,
         "por_mil_ex_alunos": 8.2593976185,
         "formados_areas_alvo_2025": 1935,
-        "por_100_formados_alvo": 29.2506459948
+        "por_100_formados_alvo": 29.2506459948,
+        "tech_fintech_por_100_formados": 16.5891472868
       },
       {
         "sigla": "UFSCAR",
@@ -4221,9 +4317,12 @@
         "nome": "Universidade Federal de São Carlos",
         "tipo": "publica",
         "ex_alunos_linkedin": 20258.0,
+        "em_tech_e_fintech": 270.0,
+        "pct_em_bancos": 37.7880184332,
         "por_mil_ex_alunos": 21.4236351071,
         "formados_areas_alvo_2025": 948,
-        "por_100_formados_alvo": 45.7805907173
+        "por_100_formados_alvo": 45.7805907173,
+        "tech_fintech_por_100_formados": 28.4810126582
       },
       {
         "sigla": "ITA",
@@ -4235,9 +4334,12 @@
         "nome": "Instituto Tecnológico de Aeronáutica",
         "tipo": "publica",
         "ex_alunos_linkedin": 15745.0,
+        "em_tech_e_fintech": 266.0,
+        "pct_em_bancos": 31.6195372751,
         "por_mil_ex_alunos": 24.7062559543,
         "formados_areas_alvo_2025": 150,
-        "por_100_formados_alvo": 259.3333333333
+        "por_100_formados_alvo": 259.3333333333,
+        "tech_fintech_por_100_formados": 177.3333333333
       },
       {
         "sigla": "IME",
@@ -4249,11 +4351,390 @@
         "nome": "Instituto Militar de Engenharia",
         "tipo": "publica",
         "ex_alunos_linkedin": 5804.0,
+        "em_tech_e_fintech": 88.0,
+        "pct_em_bancos": 12.0,
         "por_mil_ex_alunos": 17.2294968987,
         "formados_areas_alvo_2025": 101,
-        "por_100_formados_alvo": 99.0099009901
+        "por_100_formados_alvo": 99.0099009901,
+        "tech_fintech_por_100_formados": 87.1287128713
       }
     ],
-    "matriz_status": "ok"
+    "matriz_status": "ok",
+    "perfil_empresas": [
+      {
+        "empresa": "VTEX",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 3.6855036855,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 34.7665847666,
+        "pct_estudou_outras": 3.316953317,
+        "pct_estudou_tecnologia": 58.230958231,
+        "pct_funcao_tecnica": 63.7466307278,
+        "curso_mais_comum": "Computer Science",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "SAP",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 2.5787965616,
+        "pct_estudou_negocios": 38.6580706781,
+        "pct_estudou_outras": 2.7459407832,
+        "pct_estudou_tecnologia": 56.0171919771,
+        "pct_funcao_tecnica": 46.8085106383,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Tecnologia da informação"
+      },
+      {
+        "empresa": "Microsoft",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 3.2291666667,
+        "pct_estudou_negocios": 34.3229166667,
+        "pct_estudou_outras": 3.5416666667,
+        "pct_estudou_tecnologia": 58.90625,
+        "pct_funcao_tecnica": 44.0832910107,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "TOTVS",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 47.5934334614,
+        "pct_estudou_outras": 2.4659448131,
+        "pct_estudou_tecnologia": 49.9406217255,
+        "pct_funcao_tecnica": 40.4697380307,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Tecnologia da informação"
+      },
+      {
+        "empresa": "IBM",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 48.3498137922,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 51.6501862078,
+        "pct_funcao_tecnica": 40.1245210728,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Tecnologia da informação"
+      },
+      {
+        "empresa": "Nubank",
+        "categoria": "fintech",
+        "pct_estudou_direito": 4.6108291032,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 43.9932318105,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 51.3959390863,
+        "pct_funcao_tecnica": 37.1309862235,
+        "curso_mais_comum": "Computer Science",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "Oracle",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 2.5986525505,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 53.7054860443,
+        "pct_estudou_outras": 2.6467757459,
+        "pct_estudou_tecnologia": 41.0490856593,
+        "pct_funcao_tecnica": 34.93259318,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "BTG Pactual",
+        "categoria": "fintech",
+        "pct_estudou_direito": 5.2340936375,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 57.9951980792,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 36.7707082833,
+        "pct_funcao_tecnica": 33.8503549973,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Financeiro"
+      },
+      {
+        "empresa": "PicPay",
+        "categoria": "fintech",
+        "pct_estudou_direito": 3.6950420954,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 47.1468662301,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 49.1580916745,
+        "pct_funcao_tecnica": 33.6365037768,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "EBANX",
+        "categoria": "fintech",
+        "pct_estudou_direito": 5.8997050147,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 56.784660767,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 37.3156342183,
+        "pct_funcao_tecnica": 32.3415265201,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "Banco Inter",
+        "categoria": "fintech",
+        "pct_estudou_direito": 4.3929519672,
+        "pct_estudou_engenharia": 3.717113203,
+        "pct_estudou_negocios": 54.622254405,
+        "pct_estudou_outras": 2.9447260439,
+        "pct_estudou_tecnologia": 34.3229543809,
+        "pct_funcao_tecnica": 31.4396135266,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "Google",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 43.8202247191,
+        "pct_estudou_outras": 11.1472501478,
+        "pct_estudou_tecnologia": 45.0325251331,
+        "pct_funcao_tecnica": 31.3780260708,
+        "curso_mais_comum": "Computer Science",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "Neon",
+        "categoria": "fintech",
+        "pct_estudou_direito": 5.1612903226,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 55.4838709677,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 39.3548387097,
+        "pct_funcao_tecnica": 30.7063197026,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Engenharia"
+      },
+      {
+        "empresa": "Salesforce",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 60.6182795699,
+        "pct_estudou_outras": 9.6102150538,
+        "pct_estudou_tecnologia": 29.7715053763,
+        "pct_funcao_tecnica": 27.6374442793,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "C6 Bank",
+        "categoria": "fintech",
+        "pct_estudou_direito": 4.5515394913,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 74.6095493083,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 20.8389112004,
+        "pct_funcao_tecnica": 26.7608120035,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "iFood",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 3.7939698492,
+        "pct_estudou_negocios": 48.5175879397,
+        "pct_estudou_outras": 9.2211055276,
+        "pct_estudou_tecnologia": 38.4673366834,
+        "pct_funcao_tecnica": 21.7242582897,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Operações"
+      },
+      {
+        "empresa": "QuintoAndar",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 10.709798995,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 56.9095477387,
+        "pct_estudou_outras": 16.8027638191,
+        "pct_estudou_tecnologia": 15.5778894472,
+        "pct_funcao_tecnica": 20.3667438134,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Imóveis"
+      },
+      {
+        "empresa": "PagBank",
+        "categoria": "fintech",
+        "pct_estudou_direito": 3.7085898563,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 68.3670477866,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 27.9243623571,
+        "pct_funcao_tecnica": 19.9811990808,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "XP Inc.",
+        "categoria": "fintech",
+        "pct_estudou_direito": 4.8997521964,
+        "pct_estudou_engenharia": 3.1876548772,
+        "pct_estudou_negocios": 68.2811444019,
+        "pct_estudou_outras": 7.7269655328,
+        "pct_estudou_tecnologia": 15.9044829917,
+        "pct_funcao_tecnica": 18.2270333528,
+        "curso_mais_comum": "Business Administration, Management and Operations",
+        "funcao_mais_comum": "Financeiro"
+      },
+      {
+        "empresa": "Creditas",
+        "categoria": "fintech",
+        "pct_estudou_direito": 8.9092422981,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 72.5228975853,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 18.5678601166,
+        "pct_funcao_tecnica": 18.0758017493,
+        "curso_mais_comum": "Business/Commerce, General",
+        "funcao_mais_comum": "Financeiro"
+      },
+      {
+        "empresa": "Mercado Livre",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 0.0,
+        "pct_estudou_engenharia": 7.3212507469,
+        "pct_estudou_negocios": 69.2372037443,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 23.4415455089,
+        "pct_funcao_tecnica": 17.6095193778,
+        "curso_mais_comum": "Logistics, Materials, and Supply Chain Management",
+        "funcao_mais_comum": "Operações"
+      },
+      {
+        "empresa": "Stone",
+        "categoria": "fintech",
+        "pct_estudou_direito": 5.2820053715,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 77.4523596368,
+        "pct_estudou_outras": 0.0,
+        "pct_estudou_tecnologia": 17.2656349917,
+        "pct_funcao_tecnica": 16.8139379793,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "Itaú Unibanco",
+        "categoria": "banco_tradicional",
+        "pct_estudou_direito": 3.5358078773,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 79.2818868072,
+        "pct_estudou_outras": 2.5879714736,
+        "pct_estudou_tecnologia": 14.5943338418,
+        "pct_funcao_tecnica": 16.3030450877,
+        "curso_mais_comum": "Business Administration, Management and Operations",
+        "funcao_mais_comum": "Operações"
+      },
+      {
+        "empresa": "Bradesco",
+        "categoria": "banco_tradicional",
+        "pct_estudou_direito": 5.3747070596,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 82.1721206316,
+        "pct_estudou_outras": 3.3510665595,
+        "pct_estudou_tecnologia": 9.1021057493,
+        "pct_funcao_tecnica": 11.7293757508,
+        "curso_mais_comum": "Business Administration, Management and Operations",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "Amazon",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 3.2721468476,
+        "pct_estudou_engenharia": 8.8268156425,
+        "pct_estudou_negocios": 69.1460494812,
+        "pct_estudou_outras": 6.3846767757,
+        "pct_estudou_tecnologia": 12.370311253,
+        "pct_funcao_tecnica": 10.2819920844,
+        "curso_mais_comum": "Business Administration and Management, General",
+        "funcao_mais_comum": "Operações"
+      },
+      {
+        "empresa": "Meta",
+        "categoria": "big_tech",
+        "pct_estudou_direito": 10.3074141049,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 59.6745027125,
+        "pct_estudou_outras": 26.9439421338,
+        "pct_estudou_tecnologia": 3.0741410488,
+        "pct_funcao_tecnica": 10.099009901,
+        "curso_mais_comum": "Marketing",
+        "funcao_mais_comum": "Desenvolvimento de negócios"
+      },
+      {
+        "empresa": "Santander Brasil",
+        "categoria": "banco_tradicional",
+        "pct_estudou_direito": 4.6923834397,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 86.406644689,
+        "pct_estudou_outras": 5.8440724408,
+        "pct_estudou_tecnologia": 3.0568994306,
+        "pct_funcao_tecnica": 8.4500564452,
+        "curso_mais_comum": "Business Administration, Management and Operations",
+        "funcao_mais_comum": "Vendas"
+      },
+      {
+        "empresa": "Hotmart",
+        "categoria": "tech_br",
+        "pct_estudou_direito": 5.3384700055,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 52.724270776,
+        "pct_estudou_outras": 11.0071546505,
+        "pct_estudou_tecnologia": 30.930104568,
+        "pct_funcao_tecnica": 7.2845293906,
+        "curso_mais_comum": "Information Technology",
+        "funcao_mais_comum": "Marketing"
+      }
+    ],
+    "perfil_categorias": [
+      {
+        "categoria": "banco_tradicional",
+        "pct_estudou_direito": 4.5342994589,
+        "pct_estudou_engenharia": 0.0,
+        "pct_estudou_negocios": 82.6202173759,
+        "pct_estudou_outras": 3.9277034913,
+        "pct_estudou_tecnologia": 8.9177796739,
+        "pct_funcao_tecnica": 12.1608257612
+      },
+      {
+        "categoria": "big_tech",
+        "pct_estudou_direito": 2.0222766879,
+        "pct_estudou_engenharia": 1.8293473588,
+        "pct_estudou_negocios": 51.036917958,
+        "pct_estudou_outras": 7.8775584134,
+        "pct_estudou_tecnologia": 37.2338995819,
+        "pct_funcao_tecnica": 30.6681735297
+      },
+      {
+        "categoria": "fintech",
+        "pct_estudou_direito": 5.1222764868,
+        "pct_estudou_engenharia": 0.6277061891,
+        "pct_estudou_negocios": 61.5690073617,
+        "pct_estudou_outras": 0.9701537797,
+        "pct_estudou_tecnologia": 31.7108561828,
+        "pct_funcao_tecnica": 27.1785535375
+      },
+      {
+        "categoria": "tech_br",
+        "pct_estudou_direito": 3.2889621143,
+        "pct_estudou_engenharia": 1.852536766,
+        "pct_estudou_negocios": 51.6247714044,
+        "pct_estudou_outras": 7.1356536879,
+        "pct_estudou_tecnologia": 36.0980760273,
+        "pct_funcao_tecnica": 28.5335699383
+      }
+    ]
   }
 }

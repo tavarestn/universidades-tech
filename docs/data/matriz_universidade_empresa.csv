@@ -1,0 +1,981 @@
+sigla,empresa,profissionais,metodo,data_coleta,observacao,nome,tipo,uf,categoria,funcionarios_brasil_linkedin,pct_das_mencoes_matriz_empresa,mencoes_por_100_funcionarios_linkedin
+FGV,Amazon,524.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,12568.0,12.508952017187873,4.169318905155952
+ESTACIO,Amazon,446.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,12568.0,10.64693244211029,3.5486950986632717
+USP,Amazon,435.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,12568.0,10.384339937932682,3.4611712285168683
+UNIP,Amazon,322.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,12568.0,7.686798758653617,2.562062380649268
+ANHANGUERA,Amazon,289.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,12568.0,6.8990212461207925,2.299490770210057
+UNINOVE,Amazon,248.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,12568.0,5.920267366913344,1.9732654360280077
+MACKENZIE,Amazon,226.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,12568.0,5.3950823585581285,1.7982176957352005
+UNICAMP,Amazon,165.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,12568.0,3.9388875626641204,1.3128580521960536
+INSPER,Amazon,130.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,12568.0,3.10336595846264,1.034373010821133
+UFABC,Amazon,113.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,12568.0,2.6975411792790642,0.8991088478676003
+PUCMINAS,Amazon,109.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,12568.0,2.602052995941752,0.8672819859961808
+PUCSP,Amazon,107.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,12568.0,2.554308904273096,0.851368555060471
+PUCRS,Amazon,107.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,12568.0,2.554308904273096,0.851368555060471
+FIAP,Amazon,92.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,12568.0,2.1962282167581764,0.732017823042648
+UFMG,Amazon,88.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,12568.0,2.1007400334208643,0.7001909611712285
+UNESP,Amazon,81.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,12568.0,1.933635712580568,0.6444939528962444
+FEI,Amazon,69.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,12568.0,1.647171162568632,0.549013367281986
+MAUA,Amazon,68.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,12568.0,1.623299116734304,0.5410566518141311
+UFF,Amazon,57.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,12568.0,1.360706612556696,0.45353278166772754
+PUCRIO,Amazon,56.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,12568.0,1.336834566722368,0.44557606619987267
+UFPE,Amazon,52.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,12568.0,1.2413463833850562,0.4137492043284532
+FATEC,Amazon,48.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,12568.0,1.1458582000477442,0.3819223424570337
+UNIFESP,Amazon,39.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,12568.0,0.931009787538792,0.3103119032463399
+UFRJ,Amazon,36.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,12568.0,0.859393650035808,0.2864417568427753
+UNB,Amazon,36.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,12568.0,0.859393650035808,0.2864417568427753
+UFSC,Amazon,35.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,12568.0,0.83552160420148,0.2784850413749204
+UFRGS,Amazon,32.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,12568.0,0.763905466698496,0.2546148949713558
+UFC,Amazon,31.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,12568.0,0.740033420864168,0.24665817950350097
+UERJ,Amazon,29.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,12568.0,0.692289329195512,0.2307447485677912
+UFBA,Amazon,28.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,12568.0,0.668417283361184,0.22278803309993633
+UTFPR,Amazon,27.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,12568.0,0.644545237526856,0.21483131763208146
+UFPR,Amazon,26.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,12568.0,0.6206731916925281,0.2068746021642266
+UFSCAR,Amazon,21.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,12568.0,0.5013129625208881,0.16709102482495225
+ITA,Amazon,13.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,12568.0,0.31033659584626405,0.1034373010821133
+IME,Amazon,4.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,12568.0,0.095488183337312,0.031826861871419476
+FGV,BTG Pactual,757.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,9330.0,12.475280158206987,8.113612004287246
+USP,BTG Pactual,545.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,9330.0,8.981542518127885,5.841371918542337
+MACKENZIE,BTG Pactual,483.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,9330.0,7.959789057350033,5.176848874598071
+INSPER,BTG Pactual,391.0,faceta,2026-12-30,,Insper,privada,SP,fintech,9330.0,6.443638760711932,4.190782422293676
+FIAP,BTG Pactual,382.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,9330.0,6.295319709953857,4.094319399785638
+UNIP,BTG Pactual,358.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,9330.0,5.899802241265656,3.837084673097535
+ESTACIO,BTG Pactual,346.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,9330.0,5.702043506921556,3.7084673097534835
+PUCRIO,BTG Pactual,335.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,9330.0,5.52076466710613,3.590568060021436
+UNINOVE,BTG Pactual,285.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,9330.0,4.69676994067238,3.054662379421222
+PUCSP,BTG Pactual,266.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,9330.0,4.383651944627554,2.8510182207931405
+UNICAMP,BTG Pactual,188.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,9330.0,3.098220171390903,2.015005359056806
+PUCRS,BTG Pactual,169.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,9330.0,2.785102175346078,1.8113612004287245
+PUCMINAS,BTG Pactual,150.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,9330.0,2.4719841793012525,1.607717041800643
+UFF,BTG Pactual,145.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,9330.0,2.3895847066578773,1.5541264737406217
+UFRJ,BTG Pactual,140.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,9330.0,2.3071852340145025,1.5005359056806002
+ANHANGUERA,BTG Pactual,132.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,9330.0,2.175346077785102,1.414790996784566
+UERJ,BTG Pactual,101.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,9330.0,1.6644693473961767,1.082529474812433
+UNESP,BTG Pactual,89.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,9330.0,1.4667106130520764,0.9539121114683816
+UFABC,BTG Pactual,82.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,9330.0,1.3513513513513513,0.8788853161843515
+MAUA,BTG Pactual,79.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,9330.0,1.3019116677653264,0.8467309753483387
+FEI,BTG Pactual,74.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,9330.0,1.2195121951219512,0.7931404072883173
+UNIFESP,BTG Pactual,59.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,9330.0,0.972313777191826,0.632368703108253
+FATEC,BTG Pactual,59.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,9330.0,0.972313777191826,0.632368703108253
+UFMG,BTG Pactual,57.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,9330.0,0.9393539881344759,0.6109324758842444
+UFSC,BTG Pactual,57.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,9330.0,0.9393539881344759,0.6109324758842444
+UTFPR,BTG Pactual,57.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,9330.0,0.9393539881344759,0.6109324758842444
+UNB,BTG Pactual,56.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,9330.0,0.922874093605801,0.6002143622722401
+UFRGS,BTG Pactual,34.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,9330.0,0.5603164139749506,0.36441586280814575
+UFSCAR,BTG Pactual,32.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,9330.0,0.5273566249176005,0.3429796355841372
+UFPR,BTG Pactual,31.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,9330.0,0.5108767303889256,0.3322615219721329
+ITA,BTG Pactual,30.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,9330.0,0.4943968358602505,0.3215434083601286
+UFC,BTG Pactual,29.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,9330.0,0.4779169413315755,0.3108252947481243
+UFPE,BTG Pactual,28.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,9330.0,0.4614370468029005,0.30010718113612006
+IME,BTG Pactual,23.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,9330.0,0.3790375741595254,0.2465166130760986
+UFBA,BTG Pactual,19.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,9330.0,0.3131179960448253,0.20364415862808147
+PUCMINAS,Banco Inter,1153.0,faceta,2026-12-30,página de instituição pucminas; página oficial exibida como Inter,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,5468.0,41.51962549513864,21.08632040965618
+UFMG,Banco Inter,535.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal de Minas Gerais,publica,MG,fintech,5468.0,19.265394310406915,9.784198975859546
+ESTACIO,Banco Inter,221.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Estácio de Sá,privada,RJ,fintech,5468.0,7.958228303925099,4.041697147037308
+FGV,Banco Inter,212.0,faceta,2026-12-30,página oficial exibida como Inter,Fundação Getulio Vargas,privada,SP,fintech,5468.0,7.634137558516384,3.8771031455742504
+ANHANGUERA,Banco Inter,138.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa; página oficial exibida como Inter,Anhanguera Educacional,privada,SP,fintech,5468.0,4.969391429600288,2.5237746891002195
+PUCRS,Banco Inter,74.0,faceta,2026-12-30,página oficial exibida como Inter,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,5468.0,2.6647461289160965,1.3533284564740307
+FIAP,Banco Inter,59.0,faceta,2026-12-30,página oficial exibida como Inter,FIAP,privada,SP,fintech,5468.0,2.124594886568239,1.0790051207022677
+USP,Banco Inter,57.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade de São Paulo,publica,SP,fintech,5468.0,2.052574720921858,1.0424286759326993
+MACKENZIE,Banco Inter,44.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Presbiteriana Mackenzie,privada,SP,fintech,5468.0,1.5844436442203818,0.8046817849305048
+UNIP,Banco Inter,43.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Paulista,privada,SP,fintech,5468.0,1.5484335613971911,0.7863935625457206
+UNINOVE,Banco Inter,42.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Nove de Julho,privada,SP,fintech,5468.0,1.5124234785740007,0.7681053401609363
+INSPER,Banco Inter,38.0,faceta,2026-12-30,página oficial exibida como Inter,Insper,privada,SP,fintech,5468.0,1.3683831472812387,0.6949524506217996
+UFPE,Banco Inter,20.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal de Pernambuco,publica,PE,fintech,5468.0,0.7202016564638098,0.365764447695684
+UFPR,Banco Inter,19.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal do Paraná,publica,PR,fintech,5468.0,0.6841915736406193,0.3474762253108998
+PUCSP,Banco Inter,19.0,faceta,2026-12-30,página de instituição puc-sp; página oficial exibida como Inter,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,5468.0,0.6841915736406193,0.3474762253108998
+UFABC,Banco Inter,15.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal do ABC,publica,SP,fintech,5468.0,0.5401512423478574,0.274323335771763
+UNICAMP,Banco Inter,14.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Estadual de Campinas,publica,SP,fintech,5468.0,0.5041411595246669,0.25603511338697876
+UTFPR,Banco Inter,10.0,faceta,2026-12-30,página de instituição utfpr-oficial; página oficial exibida como Inter,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,5468.0,0.3601008282319049,0.182882223847842
+PUCRIO,Banco Inter,9.0,faceta,2026-12-30,página oficial exibida como Inter,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,5468.0,0.32409074540871446,0.1645940014630578
+UNESP,Banco Inter,7.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Estadual Paulista,publica,SP,fintech,5468.0,0.25207057976233344,0.12801755669348938
+UFF,Banco Inter,7.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal Fluminense,publica,RJ,fintech,5468.0,0.25207057976233344,0.12801755669348938
+UNIFESP,Banco Inter,5.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal de São Paulo,publica,SP,fintech,5468.0,0.18005041411595246,0.091441111923921
+UERJ,Banco Inter,5.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,5468.0,0.18005041411595246,0.091441111923921
+UFRGS,Banco Inter,5.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,5468.0,0.18005041411595246,0.091441111923921
+FATEC,Banco Inter,4.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede; página oficial exibida como Inter",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,5468.0,0.14404033129276198,0.07315288953913679
+UFRJ,Banco Inter,4.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,5468.0,0.14404033129276198,0.07315288953913679
+ITA,Banco Inter,3.0,faceta,2026-12-30,página oficial exibida como Inter,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,5468.0,0.10803024846957147,0.0548646671543526
+UFSC,Banco Inter,3.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal de Santa Catarina,publica,SC,fintech,5468.0,0.10803024846957147,0.0548646671543526
+MAUA,Banco Inter,3.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; página oficial exibida como Inter,Instituto Mauá de Tecnologia,privada,SP,fintech,5468.0,0.10803024846957147,0.0548646671543526
+UFSCAR,Banco Inter,2.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal de São Carlos,publica,SP,fintech,5468.0,0.07202016564638099,0.036576444769568395
+IME,Banco Inter,2.0,faceta,2026-12-30,página oficial exibida como Inter,Instituto Militar de Engenharia,publica,RJ,fintech,5468.0,0.07202016564638099,0.036576444769568395
+UFC,Banco Inter,2.0,faceta,2026-12-30,página de instituição ufcinforma; página oficial exibida como Inter,Universidade Federal do Ceará,publica,CE,fintech,5468.0,0.07202016564638099,0.036576444769568395
+UNB,Banco Inter,1.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia; página oficial exibida como Inter,Universidade de Brasília,publica,DF,fintech,5468.0,0.036010082823190494,0.018288222384784197
+UFBA,Banco Inter,1.0,faceta,2026-12-30,página oficial exibida como Inter,Universidade Federal da Bahia,publica,BA,fintech,5468.0,0.036010082823190494,0.018288222384784197
+FEI,Banco Inter,1.0,faceta,2026-12-30,página de instituição fei-online; página oficial exibida como Inter,Centro Universitário FEI,privada,SP,fintech,5468.0,0.036010082823190494,0.018288222384784197
+UNIP,Bradesco,3677.0,faceta,2026-12-30,"total filtrado no topo 3677; barra geral só Brasil mostrava 3722 - divergência do LinkedIn, registrado o total filtrado",Universidade Paulista,privada,SP,banco_tradicional,88874.0,13.67168618702361,4.137318000765128
+FGV,Bradesco,3327.0,faceta,2026-12-30,"total filtrado no topo 3327; barra geral só Brasil mostrava 3388 - divergência do LinkedIn, registrado o total filtrado",Fundação Getulio Vargas,privada,SP,banco_tradicional,88874.0,12.370329057445622,3.743502036591129
+ESTACIO,Bradesco,3158.0,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (3174), registrado o total filtrado",Universidade Estácio de Sá,privada,RJ,banco_tradicional,88874.0,11.741959472020822,3.5533451853185407
+UNINOVE,Bradesco,2850.0,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (2862), registrado o total filtrado",Universidade Nove de Julho,privada,SP,banco_tradicional,88874.0,10.596765197992191,3.2067871368454215
+ANHANGUERA,Bradesco,2384.0,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (2395), registrado o total filtrado",Anhanguera Educacional,privada,SP,banco_tradicional,88874.0,8.864101134039784,2.6824493102594684
+MACKENZIE,Bradesco,2048.0,faceta,2026-12-30,"total filtrado no topo 2048; barra geral só Brasil mostrava 2068 - divergência do LinkedIn, registrado o total filtrado",Universidade Presbiteriana Mackenzie,privada,SP,banco_tradicional,88874.0,7.614798289644916,2.3043859846524293
+FIAP,Bradesco,1633.0,faceta,2026-12-30,"total filtrado no topo 1633; barra geral só Brasil mostrava 1640 - divergência do LinkedIn, registrado o total filtrado",FIAP,privada,SP,banco_tradicional,88874.0,6.0717605502881575,1.8374327699889732
+PUCRS,Bradesco,1191.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,banco_tradicional,88874.0,4.428332403792527,1.3400994666606656
+USP,Bradesco,1141.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,banco_tradicional,88874.0,4.242424242424242,1.2838400432072372
+PUCMINAS,Bradesco,733.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,banco_tradicional,88874.0,2.7254136456590445,0.824763147827261
+PUCSP,Bradesco,608.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,banco_tradicional,88874.0,2.2606432422383342,0.68411458919369
+INSPER,Bradesco,507.0,faceta,2026-12-30,,Insper,privada,SP,banco_tradicional,88874.0,1.8851087562744004,0.5704705538177645
+UFPR,Bradesco,493.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,banco_tradicional,88874.0,1.8330544710912808,0.5547179152508045
+UNICAMP,Bradesco,317.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,banco_tradicional,88874.0,1.178657743074921,0.3566847446947364
+UNESP,Bradesco,274.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,banco_tradicional,88874.0,1.0187767242981967,0.3083016405247879
+UTFPR,Bradesco,266.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,banco_tradicional,88874.0,0.9890314184792712,0.2993001327722393
+UNIFESP,Bradesco,254.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,banco_tradicional,88874.0,0.9444134597508831,0.28579787114341654
+FATEC,Bradesco,250.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,banco_tradicional,88874.0,0.9295408068414204,0.28129711726714224
+UFABC,Bradesco,230.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,banco_tradicional,88874.0,0.8551775422941067,0.25879334788577085
+UFF,Bradesco,203.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,banco_tradicional,88874.0,0.7547871351552333,0.2284132592209195
+FEI,Bradesco,185.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,banco_tradicional,88874.0,0.687860197062651,0.20815986677768525
+UFPE,Bradesco,183.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,banco_tradicional,88874.0,0.6804238706079196,0.20590948983954813
+UFC,Bradesco,130.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,banco_tradicional,88874.0,0.4833612195575386,0.14627450097891398
+UFBA,Bradesco,115.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,banco_tradicional,88874.0,0.42758877114705335,0.12939667394288543
+UERJ,Bradesco,108.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,banco_tradicional,88874.0,0.4015616285554936,0.12152035465940544
+UFRGS,Bradesco,104.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,banco_tradicional,88874.0,0.3866889756460309,0.11701960078313117
+UFRJ,Bradesco,94.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,banco_tradicional,88874.0,0.34950734337237405,0.10576771609244548
+PUCRIO,Bradesco,85.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,banco_tradicional,88874.0,0.31604387432608294,0.09564101987082836
+UFMG,Bradesco,80.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,banco_tradicional,88874.0,0.2974530581892545,0.09001507752548552
+UFSC,Bradesco,77.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,banco_tradicional,88874.0,0.28629856850715746,0.08663951211827982
+UNB,Bradesco,71.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,banco_tradicional,88874.0,0.2639895891429634,0.0798883813038684
+MAUA,Bradesco,66.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,banco_tradicional,88874.0,0.24539877300613497,0.07426243895852555
+UFSCAR,Bradesco,31.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,banco_tradicional,88874.0,0.11526306004833613,0.03488084254112564
+ITA,Bradesco,19.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,banco_tradicional,88874.0,0.07064510131994794,0.02137858091230281
+IME,Bradesco,3.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,banco_tradicional,88874.0,0.011154489682097044,0.003375565407205707
+UNINOVE,C6 Bank,414.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,5251.0,14.39499304589708,7.8842125309464866
+UNIP,C6 Bank,335.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,5251.0,11.648122392211405,6.379737192915635
+FGV,C6 Bank,327.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,5251.0,11.369958275382476,6.227385259950486
+MACKENZIE,C6 Bank,315.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,5251.0,10.952712100139083,5.998857360502761
+FIAP,C6 Bank,200.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,5251.0,6.954102920723226,3.8087983241287375
+ESTACIO,C6 Bank,194.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,5251.0,6.7454798331015295,3.694534374404875
+ANHANGUERA,C6 Bank,179.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,5251.0,6.223922114047288,3.40887450009522
+USP,C6 Bank,167.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,5251.0,5.806675938803894,3.180346600647496
+PUCSP,C6 Bank,120.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,5251.0,4.172461752433936,2.2852789944772423
+PUCRS,C6 Bank,86.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,5251.0,2.9902642559109873,1.637783279375357
+INSPER,C6 Bank,85.0,faceta,2026-12-30,,Insper,privada,SP,fintech,5251.0,2.955493741307371,1.6187392877547133
+UFABC,C6 Bank,71.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,5251.0,2.4687065368567453,1.3521234050657018
+PUCMINAS,C6 Bank,57.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,5251.0,1.9819193324061195,1.0855075223766901
+UNICAMP,C6 Bank,50.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,5251.0,1.7385257301808066,0.9521995810321844
+MAUA,C6 Bank,38.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,5251.0,1.321279554937413,0.7236716815844602
+FEI,C6 Bank,37.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,5251.0,1.2865090403337969,0.7046276899638164
+UNIFESP,C6 Bank,31.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,5251.0,1.0778859527121,0.5903637402399543
+UNESP,C6 Bank,30.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,5251.0,1.043115438108484,0.5713197486193106
+FATEC,C6 Bank,27.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,5251.0,0.9388038942976356,0.5141877737573796
+UTFPR,C6 Bank,16.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,5251.0,0.5563282336578581,0.30470386593029897
+UFRJ,C6 Bank,14.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,5251.0,0.48678720445062584,0.2666158826890116
+PUCRIO,C6 Bank,13.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,5251.0,0.4520166898470097,0.24757189106836794
+UFMG,C6 Bank,10.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,5251.0,0.3477051460361613,0.19043991620643688
+UFF,C6 Bank,9.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,5251.0,0.3129346314325452,0.17139592458579317
+UERJ,C6 Bank,8.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,5251.0,0.27816411682892905,0.15235193296514948
+ITA,C6 Bank,7.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,5251.0,0.24339360222531292,0.1333079413445058
+UFSC,C6 Bank,7.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,5251.0,0.24339360222531292,0.1333079413445058
+UFSCAR,C6 Bank,6.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,5251.0,0.2086230876216968,0.11426394972386213
+UFPE,C6 Bank,6.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,5251.0,0.2086230876216968,0.11426394972386213
+UFRGS,C6 Bank,5.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,5251.0,0.17385257301808066,0.09521995810321844
+UFPR,C6 Bank,4.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,5251.0,0.13908205841446453,0.07617596648257474
+UFBA,C6 Bank,4.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,5251.0,0.13908205841446453,0.07617596648257474
+UNB,C6 Bank,2.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,5251.0,0.06954102920723226,0.03808798324128737
+UFC,C6 Bank,2.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,5251.0,0.06954102920723226,0.03808798324128737
+IME,C6 Bank,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Militar de Engenharia,publica,RJ,fintech,5251.0,0.0,0.0
+UNINOVE,Creditas,127.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,1681.0,16.73254281949934,7.555026769779893
+UNIP,Creditas,93.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,1681.0,12.25296442687747,5.532421177870315
+ANHANGUERA,Creditas,68.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,1681.0,8.959156785243742,4.045211183819156
+ESTACIO,Creditas,65.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,1681.0,8.563899868247693,3.866745984533016
+FGV,Creditas,58.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,1681.0,7.64163372859025,3.4503271861986913
+MACKENZIE,Creditas,50.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,1681.0,6.587615283267457,2.97441998810232
+USP,Creditas,49.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,1681.0,6.455862977602108,2.9149315883402735
+FIAP,Creditas,33.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,1681.0,4.3478260869565215,1.9631171921475312
+PUCMINAS,Creditas,28.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,1681.0,3.689064558629776,1.6656751933372993
+PUCRS,Creditas,27.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,1681.0,3.5573122529644268,1.6061867935752527
+PUCSP,Creditas,23.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,1681.0,3.0303030303030303,1.3682331945270672
+UNICAMP,Creditas,18.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,1681.0,2.3715415019762847,1.0707911957168352
+UNESP,Creditas,16.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,1681.0,2.1080368906455864,0.9518143961927424
+UFABC,Creditas,13.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,1681.0,1.7127799736495388,0.7733491969066032
+INSPER,Creditas,11.0,faceta,2026-12-30,,Insper,privada,SP,fintech,1681.0,1.4492753623188406,0.6543723973825104
+UFMG,Creditas,8.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,1681.0,1.0540184453227932,0.4759071980963712
+FEI,Creditas,8.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,1681.0,1.0540184453227932,0.4759071980963712
+UFPR,Creditas,7.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,1681.0,0.922266139657444,0.4164187983343248
+PUCRIO,Creditas,7.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,1681.0,0.922266139657444,0.4164187983343248
+UNIFESP,Creditas,6.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,1681.0,0.7905138339920948,0.35693039857227843
+MAUA,Creditas,6.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,1681.0,0.7905138339920948,0.35693039857227843
+UFSC,Creditas,5.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,1681.0,0.6587615283267457,0.297441998810232
+UFBA,Creditas,5.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,1681.0,0.6587615283267457,0.297441998810232
+UERJ,Creditas,4.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,1681.0,0.5270092226613966,0.2379535990481856
+UFRGS,Creditas,4.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,1681.0,0.5270092226613966,0.2379535990481856
+UTFPR,Creditas,4.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,1681.0,0.5270092226613966,0.2379535990481856
+FATEC,Creditas,3.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,1681.0,0.3952569169960474,0.17846519928613921
+UFRJ,Creditas,3.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,1681.0,0.3952569169960474,0.17846519928613921
+UFSCAR,Creditas,2.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,1681.0,0.2635046113306983,0.1189767995240928
+ITA,Creditas,2.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,1681.0,0.2635046113306983,0.1189767995240928
+UFF,Creditas,2.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,1681.0,0.2635046113306983,0.1189767995240928
+UNB,Creditas,2.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,1681.0,0.2635046113306983,0.1189767995240928
+IME,Creditas,1.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,1681.0,0.13175230566534915,0.0594883997620464
+UFPE,Creditas,1.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,1681.0,0.13175230566534915,0.0594883997620464
+UFC,Creditas,0.0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn,Universidade Federal do Ceará,publica,CE,fintech,1681.0,0.0,0.0
+UFPR,EBANX,131.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,759.0,29.241071428571427,17.25955204216074
+UTFPR,EBANX,55.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,759.0,12.276785714285714,7.246376811594203
+FGV,EBANX,50.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,759.0,11.160714285714286,6.587615283267457
+ESTACIO,EBANX,25.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,759.0,5.580357142857143,3.2938076416337285
+FIAP,EBANX,23.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,759.0,5.133928571428571,3.0303030303030303
+MACKENZIE,EBANX,21.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,759.0,4.6875,2.766798418972332
+PUCRS,EBANX,20.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,759.0,4.464285714285714,2.635046113306983
+USP,EBANX,19.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,759.0,4.241071428571429,2.503293807641634
+PUCSP,EBANX,13.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,759.0,2.9017857142857144,1.7127799736495388
+PUCMINAS,EBANX,13.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,759.0,2.9017857142857144,1.7127799736495388
+UNIP,EBANX,13.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,759.0,2.9017857142857144,1.7127799736495388
+INSPER,EBANX,11.0,faceta,2026-12-30,,Insper,privada,SP,fintech,759.0,2.455357142857143,1.4492753623188406
+ANHANGUERA,EBANX,10.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,759.0,2.232142857142857,1.3175230566534915
+UFRJ,EBANX,5.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,759.0,1.1160714285714286,0.6587615283267457
+UFSC,EBANX,4.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,759.0,0.8928571428571429,0.5270092226613966
+UFPE,EBANX,4.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,759.0,0.8928571428571429,0.5270092226613966
+PUCRIO,EBANX,4.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,759.0,0.8928571428571429,0.5270092226613966
+UNICAMP,EBANX,3.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,759.0,0.6696428571428571,0.3952569169960474
+UFBA,EBANX,3.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,759.0,0.6696428571428571,0.3952569169960474
+UNESP,EBANX,2.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,759.0,0.44642857142857145,0.2635046113306983
+UFABC,EBANX,2.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,759.0,0.44642857142857145,0.2635046113306983
+UFF,EBANX,2.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,759.0,0.44642857142857145,0.2635046113306983
+UERJ,EBANX,2.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,759.0,0.44642857142857145,0.2635046113306983
+UFRGS,EBANX,2.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,759.0,0.44642857142857145,0.2635046113306983
+UNB,EBANX,2.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,759.0,0.44642857142857145,0.2635046113306983
+MAUA,EBANX,2.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,759.0,0.44642857142857145,0.2635046113306983
+UNINOVE,EBANX,2.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,759.0,0.44642857142857145,0.2635046113306983
+UNIFESP,EBANX,1.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,759.0,0.22321428571428573,0.13175230566534915
+FATEC,EBANX,1.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,759.0,0.22321428571428573,0.13175230566534915
+UFMG,EBANX,1.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,759.0,0.22321428571428573,0.13175230566534915
+UFC,EBANX,1.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,759.0,0.22321428571428573,0.13175230566534915
+FEI,EBANX,1.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,759.0,0.22321428571428573,0.13175230566534915
+UFSCAR,EBANX,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Universidade Federal de São Carlos,publica,SP,fintech,759.0,0.0,0.0
+ITA,EBANX,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,759.0,0.0,0.0
+IME,EBANX,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Militar de Engenharia,publica,RJ,fintech,759.0,0.0,0.0
+USP,Google,375.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,3177.0,17.369152385363595,11.803588290840416
+FGV,Google,334.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,3177.0,15.470125057897175,10.51306263770853
+MACKENZIE,Google,153.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,3177.0,7.086614173228346,4.81586402266289
+UFMG,Google,152.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,3177.0,7.040296433534044,4.784387787220648
+UNICAMP,Google,128.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,3177.0,5.928670680870773,4.028958136606862
+INSPER,Google,103.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,3177.0,4.7707271885132005,3.242052250550834
+FIAP,Google,96.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,3177.0,4.44650301065308,3.0217186024551466
+PUCSP,Google,90.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,3177.0,4.168596572487263,2.8328611898016995
+UNIP,Google,78.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,3177.0,3.6127836961556277,2.4551463644948064
+PUCRS,Google,64.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,3177.0,2.9643353404353867,2.014479068303431
+PUCMINAS,Google,61.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,3177.0,2.825382121352478,1.9200503619767075
+PUCRIO,Google,58.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,3177.0,2.686428902269569,1.8256216556499842
+UNB,Google,50.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,3177.0,2.3158869847151458,1.5738117721120555
+ESTACIO,Google,45.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,3177.0,2.0842982862436314,1.4164305949008498
+UNESP,Google,35.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,3177.0,1.6211208893006022,1.1016682404784388
+UFPE,Google,35.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,3177.0,1.6211208893006022,1.1016682404784388
+UFRGS,Google,31.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,3177.0,1.4358499305233905,0.9757632987094743
+ANHANGUERA,Google,29.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,3177.0,1.3432144511347845,0.9128108278249921
+UNINOVE,Google,25.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,3177.0,1.1579434923575729,0.7869058860560277
+ITA,Google,24.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,3177.0,1.11162575266327,0.7554296506137866
+UFABC,Google,23.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,3177.0,1.0653080129689672,0.7239534151715454
+UFRJ,Google,18.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,3177.0,0.8337193144974525,0.56657223796034
+UTFPR,Google,17.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,3177.0,0.7874015748031497,0.5350960025180989
+MAUA,Google,17.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,3177.0,0.7874015748031497,0.5350960025180989
+UFF,Google,16.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,3177.0,0.7410838351088467,0.5036197670758578
+UERJ,Google,16.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,3177.0,0.7410838351088467,0.5036197670758578
+FATEC,Google,14.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,3177.0,0.6484483557202408,0.4406672961913755
+FEI,Google,13.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,3177.0,0.602130616025938,0.4091910607491344
+UFPR,Google,11.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,3177.0,0.5094951366373321,0.34623858986465217
+UFSC,Google,10.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,3177.0,0.4631773969430292,0.3147623544224111
+UFBA,Google,10.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,3177.0,0.4631773969430292,0.3147623544224111
+UNIFESP,Google,9.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,3177.0,0.41685965724872626,0.28328611898017
+UFC,Google,8.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,3177.0,0.37054191755442334,0.2518098835379289
+IME,Google,6.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,3177.0,0.2779064381658175,0.18885741265344666
+UFSCAR,Google,5.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,3177.0,0.2315886984715146,0.15738117721120554
+PUCMINAS,Hotmart,348.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,7820.0,31.210762331838566,4.450127877237851
+UFMG,Hotmart,164.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,7820.0,14.708520179372197,2.0971867007672635
+ESTACIO,Hotmart,113.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,7820.0,10.134529147982063,1.4450127877237853
+FGV,Hotmart,73.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,7820.0,6.547085201793722,0.9335038363171355
+ANHANGUERA,Hotmart,67.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,tech_br,7820.0,6.00896860986547,0.8567774936061381
+USP,Hotmart,55.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,7820.0,4.932735426008969,0.7033248081841432
+UNIP,Hotmart,49.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,7820.0,4.394618834080718,0.6265984654731458
+MACKENZIE,Hotmart,24.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,7820.0,2.1524663677130045,0.3069053708439898
+PUCRS,Hotmart,24.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,7820.0,2.1524663677130045,0.3069053708439898
+UNINOVE,Hotmart,23.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,tech_br,7820.0,2.062780269058296,0.29411764705882354
+FIAP,Hotmart,22.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,7820.0,1.9730941704035874,0.2813299232736573
+PUCSP,Hotmart,18.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,7820.0,1.6143497757847534,0.23017902813299232
+UNICAMP,Hotmart,15.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,7820.0,1.345291479820628,0.1918158567774936
+INSPER,Hotmart,14.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,7820.0,1.2556053811659194,0.17902813299232737
+UFRGS,Hotmart,13.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,7820.0,1.1659192825112108,0.16624040920716113
+UNESP,Hotmart,12.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,7820.0,1.0762331838565022,0.1534526854219949
+UNB,Hotmart,12.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,7820.0,1.0762331838565022,0.1534526854219949
+UFF,Hotmart,8.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,7820.0,0.7174887892376681,0.10230179028132992
+UFRJ,Hotmart,7.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,7820.0,0.6278026905829597,0.08951406649616368
+PUCRIO,Hotmart,7.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,7820.0,0.6278026905829597,0.08951406649616368
+UFABC,Hotmart,6.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,7820.0,0.5381165919282511,0.07672634271099744
+UERJ,Hotmart,6.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,7820.0,0.5381165919282511,0.07672634271099744
+UFBA,Hotmart,6.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,7820.0,0.5381165919282511,0.07672634271099744
+UFSC,Hotmart,5.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,7820.0,0.4484304932735426,0.0639386189258312
+UFC,Hotmart,5.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,7820.0,0.4484304932735426,0.0639386189258312
+FATEC,Hotmart,4.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,7820.0,0.35874439461883406,0.05115089514066496
+UFPE,Hotmart,4.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,7820.0,0.35874439461883406,0.05115089514066496
+UFPR,Hotmart,3.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,7820.0,0.26905829596412556,0.03836317135549872
+UTFPR,Hotmart,3.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,7820.0,0.26905829596412556,0.03836317135549872
+UNIFESP,Hotmart,2.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,7820.0,0.17937219730941703,0.02557544757033248
+IME,Hotmart,2.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,7820.0,0.17937219730941703,0.02557544757033248
+FEI,Hotmart,1.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,7820.0,0.08968609865470852,0.01278772378516624
+UFSCAR,Hotmart,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Universidade Federal de São Carlos,publica,SP,tech_br,7820.0,0.0,0.0
+ITA,Hotmart,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,7820.0,0.0,0.0
+MAUA,Hotmart,0.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn,Instituto Mauá de Tecnologia,privada,SP,tech_br,7820.0,0.0,0.0
+FGV,IBM,627.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,10528.0,13.452048916541514,5.955547112462006
+UNIP,IBM,598.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,10528.0,12.829864835872131,5.680091185410334
+ESTACIO,IBM,415.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,10528.0,8.903668740613602,3.941869300911854
+ANHANGUERA,IBM,387.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,10528.0,8.302939283415576,3.6759118541033433
+MACKENZIE,IBM,307.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,10528.0,6.58656940570693,2.9160334346504557
+FIAP,IBM,281.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,10528.0,6.02874919545162,2.6690729483282674
+UNICAMP,IBM,242.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,10528.0,5.192018880068654,2.298632218844985
+USP,IBM,235.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,10528.0,5.041836515769148,2.232142857142857
+PUCRIO,IBM,199.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,10528.0,4.269470070800257,1.8901975683890577
+UNINOVE,IBM,150.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,10528.0,3.2181935207037116,1.424772036474164
+PUCSP,IBM,136.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,10528.0,2.9178287921046984,1.2917933130699089
+PUCMINAS,IBM,133.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,10528.0,2.8534649216906245,1.2632978723404256
+UFF,IBM,125.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,10528.0,2.6818279339197595,1.1873100303951367
+PUCRS,IBM,122.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,10528.0,2.6174640635056856,1.1588145896656534
+UNESP,IBM,93.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,10528.0,1.9952799828363013,0.8833586626139818
+UERJ,IBM,89.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,10528.0,1.909461488950869,0.8453647416413373
+FATEC,IBM,71.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,10528.0,1.5232782664664235,0.6743920972644377
+UFRJ,IBM,61.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,10528.0,1.3087320317528428,0.5794072948328267
+UFABC,IBM,60.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,10528.0,1.2872774082814846,0.5699088145896657
+FEI,IBM,48.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,10528.0,1.0298219266251878,0.45592705167173253
+UNB,IBM,43.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,10528.0,0.9225488092683973,0.40843465045592703
+INSPER,IBM,34.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,10528.0,0.7294571980261746,0.3229483282674772
+MAUA,IBM,24.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,10528.0,0.5149109633125939,0.22796352583586627
+UNIFESP,IBM,23.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,10528.0,0.49345633984123577,0.21846504559270516
+UFRGS,IBM,22.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,10528.0,0.4720017163698777,0.20896656534954408
+UFPE,IBM,21.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,10528.0,0.45054709289851963,0.19946808510638298
+UTFPR,IBM,20.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,10528.0,0.42909246942716156,0.1899696048632219
+UFMG,IBM,19.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,10528.0,0.4076378459558035,0.1804711246200608
+UFSC,IBM,19.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,10528.0,0.4076378459558035,0.1804711246200608
+UFBA,IBM,16.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,10528.0,0.3432739755417292,0.1519756838905775
+UFPR,IBM,12.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,10528.0,0.25745548165629695,0.11398176291793313
+UFC,IBM,9.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,10528.0,0.1930916112422227,0.08548632218844984
+ITA,IBM,8.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,10528.0,0.1716369877708646,0.07598784194528875
+UFSCAR,IBM,6.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,10528.0,0.12872774082814847,0.056990881458966566
+IME,IBM,6.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,10528.0,0.12872774082814847,0.056990881458966566
+FGV,Itaú Unibanco,6939.0,faceta,2026-12-30,"total filtrado no topo 6939; barra geral só Brasil mostrava 7096 - divergência do LinkedIn, registrado o total filtrado",Fundação Getulio Vargas,privada,SP,banco_tradicional,100014.0,15.045859624016131,6.938028675985362
+ESTACIO,Itaú Unibanco,4668.0,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (4730), registrado o total filtrado",Universidade Estácio de Sá,privada,RJ,banco_tradicional,100014.0,10.12164183958889,4.667346571479992
+UNIP,Itaú Unibanco,4533.0,faceta,2026-12-30,"total filtrado no topo 4533; barra geral só Brasil mostrava 4562 - divergência do LinkedIn, registrado o total filtrado",Universidade Paulista,privada,SP,banco_tradicional,100014.0,9.8289208352306,4.532365468834363
+MACKENZIE,Itaú Unibanco,4378.0,faceta,2026-12-30,"total filtrado no topo 4378; barra geral só Brasil mostrava 4444 - divergência do LinkedIn, registrado o total filtrado",Universidade Presbiteriana Mackenzie,privada,SP,banco_tradicional,100014.0,9.492833756152562,4.377387165796788
+UNINOVE,Itaú Unibanco,3682.0,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (3705), registrado o total filtrado",Universidade Nove de Julho,privada,SP,banco_tradicional,100014.0,7.983694355905375,3.6814845921570982
+ANHANGUERA,Itaú Unibanco,3184.0,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (3196), registrado o total filtrado",Anhanguera Educacional,privada,SP,banco_tradicional,100014.0,6.903879095383681,3.1835543023976642
+FIAP,Itaú Unibanco,3142.0,faceta,2026-12-30,"total filtrado no topo 3142; barra geral só Brasil mostrava 3158 - divergência do LinkedIn, registrado o total filtrado",FIAP,privada,SP,banco_tradicional,100014.0,6.812810338472214,3.1415601815745795
+USP,Itaú Unibanco,2929.0,faceta,2026-12-30,"total filtrado no topo 2929; barra geral Onde trabalham (só Brasil) mostrava 2947 - divergência do LinkedIn, registrado o total filtrado",Universidade de São Paulo,publica,SP,banco_tradicional,100014.0,6.350961642706911,2.9285899974003637
+PUCRS,Itaú Unibanco,1868.0,faceta,2026-12-30,total filtrado divergiu da barra geral apenas com Brasil (1877); registrado o total filtrado,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,banco_tradicional,100014.0,4.0503913788243455,1.867738516607675
+UFABC,Itaú Unibanco,1852.0,faceta,2026-12-30,total filtrado no topo; barra geral só com Brasil mostrava 1879,Universidade Federal do ABC,publica,SP,banco_tradicional,100014.0,4.015698519048549,1.8517407562941188
+PUCSP,Itaú Unibanco,1128.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,banco_tradicional,100014.0,2.4458466141937163,1.1278421021057052
+PUCMINAS,Itaú Unibanco,1104.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,banco_tradicional,100014.0,2.39380732453002,1.103845461635371
+UNICAMP,Itaú Unibanco,971.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,banco_tradicional,100014.0,2.1054229276437044,0.9708640790289359
+FEI,Itaú Unibanco,919.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,banco_tradicional,100014.0,1.9926711333723628,0.9188713580098786
+INSPER,Itaú Unibanco,865.0,faceta,2026-12-30,,Insper,privada,SP,banco_tradicional,100014.0,1.8755827316290465,0.8648789169516268
+UNESP,Itaú Unibanco,552.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,banco_tradicional,100014.0,1.19690366226501,0.5519227308176855
+FATEC,Itaú Unibanco,520.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,banco_tradicional,100014.0,1.1275179427134152,0.5199272101905733
+MAUA,Itaú Unibanco,370.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,banco_tradicional,100014.0,0.8022723823153147,0.3699482072509849
+UNIFESP,Itaú Unibanco,368.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,banco_tradicional,100014.0,0.7979357748433401,0.36794848721179035
+UFF,Itaú Unibanco,340.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,banco_tradicional,100014.0,0.7372232702356946,0.3399524066630672
+PUCRIO,Itaú Unibanco,187.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,banco_tradicional,100014.0,0.40547279862963204,0.18697382366468696
+UTFPR,Itaú Unibanco,186.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,banco_tradicional,100014.0,0.4033044948936447,0.1859739636450897
+UFMG,Itaú Unibanco,185.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,banco_tradicional,100014.0,0.40113619115765736,0.18497410362549244
+UFPR,Itaú Unibanco,164.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,banco_tradicional,100014.0,0.35560181270192326,0.16397704321395004
+UERJ,Itaú Unibanco,139.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,banco_tradicional,100014.0,0.30139421930223986,0.13898054272401864
+UFPE,Itaú Unibanco,138.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,banco_tradicional,100014.0,0.2992259155662525,0.13798068270442138
+UFRGS,Itaú Unibanco,128.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,banco_tradicional,100014.0,0.27754287820637913,0.1279820825084488
+UFRJ,Itaú Unibanco,127.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,banco_tradicional,100014.0,0.2753745744703918,0.12698222248885155
+UFSCAR,Itaú Unibanco,115.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,banco_tradicional,100014.0,0.24935492963854378,0.11498390225368449
+UFSC,Itaú Unibanco,114.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,banco_tradicional,100014.0,0.24718662590255644,0.11398404223408723
+ITA,Itaú Unibanco,88.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,banco_tradicional,100014.0,0.19081072876688568,0.08798768172455856
+UFBA,Itaú Unibanco,85.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,banco_tradicional,100014.0,0.18430581755892364,0.0849881016657668
+UNB,Itaú Unibanco,78.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,banco_tradicional,100014.0,0.16912769140701228,0.077989081528586
+UFC,Itaú Unibanco,68.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,banco_tradicional,100014.0,0.1474446540471389,0.06799048133261343
+IME,Itaú Unibanco,5.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,banco_tradicional,100014.0,0.010841518679936685,0.004999300097986282
+ANHANGUERA,Mercado Livre,2115.0,faceta,2026-12-30,"página de instituição anhanguera-educacional-sa; total filtrado divergiu da barra geral apenas com Brasil (2136), registrado o total filtrado",Anhanguera Educacional,privada,SP,tech_br,56644.0,15.03411998862667,3.733846479768378
+ESTACIO,Mercado Livre,1952.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,56644.0,13.875462041512653,3.446084316079373
+UNIP,Mercado Livre,1714.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,56644.0,12.18367927210691,3.0259162488524822
+UNINOVE,Mercado Livre,1574.0,faceta,2026-12-30,"total filtrado divergiu da barra geral apenas com Brasil (1579), registrado o total filtrado",Universidade Nove de Julho,privada,SP,tech_br,56644.0,11.188512937162354,2.778758562248429
+FGV,Mercado Livre,1248.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,56644.0,8.87119704293432,2.203234234870419
+USP,Mercado Livre,769.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,56644.0,5.466306511231163,1.3576018642751218
+FIAP,Mercado Livre,651.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,56644.0,4.627523457492181,1.1492832427088482
+MACKENZIE,Mercado Livre,609.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,56644.0,4.328973557008815,1.0751359367276323
+PUCMINAS,Mercado Livre,407.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,56644.0,2.893090702303099,0.7185227031989266
+PUCRS,Mercado Livre,388.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,56644.0,2.7580324139891954,0.6849798743026623
+UNICAMP,Mercado Livre,336.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,56644.0,2.388399203866932,0.5931784478497282
+UNESP,Mercado Livre,238.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,56644.0,1.6917827694057435,0.42016806722689076
+PUCSP,Mercado Livre,197.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,56644.0,1.4003411998862667,0.34778617329284656
+FATEC,Mercado Livre,193.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,56644.0,1.371907876030708,0.3407245251041593
+UFABC,Mercado Livre,170.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,56644.0,1.2084162638612455,0.30012004801920766
+UFSC,Mercado Livre,159.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,56644.0,1.130224623258459,0.28070051550031777
+UFF,Mercado Livre,136.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,56644.0,0.9667330110889963,0.24009603841536614
+INSPER,Mercado Livre,136.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,56644.0,0.9667330110889963,0.24009603841536614
+FEI,Mercado Livre,135.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,56644.0,0.9596246801251066,0.23833062636819433
+UFMG,Mercado Livre,129.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,56644.0,0.9169746943417686,0.22773815408516349
+UTFPR,Mercado Livre,123.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,56644.0,0.8743247085584305,0.21714568180213262
+PUCRIO,Mercado Livre,88.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,56644.0,0.6255331248222917,0.15535626015111928
+UNIFESP,Mercado Livre,81.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,56644.0,0.575774808075064,0.1429983758209166
+MAUA,Mercado Livre,72.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,tech_br,56644.0,0.5117998294000569,0.1271096673963703
+UFPR,Mercado Livre,62.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,56644.0,0.44071651976116005,0.10945554692465222
+UFRJ,Mercado Livre,54.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,56644.0,0.3838498720500427,0.09533225054727773
+UERJ,Mercado Livre,54.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,56644.0,0.3838498720500427,0.09533225054727773
+UFRGS,Mercado Livre,47.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,56644.0,0.3340915553028149,0.08297436621707506
+UFSCAR,Mercado Livre,41.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,tech_br,56644.0,0.2914415695194768,0.0723818939340442
+UNB,Mercado Livre,41.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,56644.0,0.2914415695194768,0.0723818939340442
+UFPE,Mercado Livre,41.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,56644.0,0.2914415695194768,0.0723818939340442
+UFBA,Mercado Livre,39.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,56644.0,0.2772249075916975,0.06885106983970059
+UFC,Mercado Livre,33.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,56644.0,0.2345749218083594,0.058258597556669726
+ITA,Mercado Livre,30.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,56644.0,0.21324992891669037,0.0529623614151543
+IME,Mercado Livre,6.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,56644.0,0.04264998578333807,0.01059247228303086
+FGV,Meta,76.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,528.0,18.90547263681592,14.393939393939394
+USP,Meta,61.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,528.0,15.17412935323383,11.553030303030303
+MACKENZIE,Meta,41.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,528.0,10.199004975124378,7.765151515151516
+PUCSP,Meta,41.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,528.0,10.199004975124378,7.765151515151516
+INSPER,Meta,20.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,528.0,4.975124378109452,3.787878787878788
+UNIP,Meta,19.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,528.0,4.72636815920398,3.5984848484848486
+PUCRIO,Meta,11.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,528.0,2.736318407960199,2.0833333333333335
+PUCRS,Meta,11.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,528.0,2.736318407960199,2.0833333333333335
+UNINOVE,Meta,10.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,528.0,2.487562189054726,1.893939393939394
+ESTACIO,Meta,10.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,528.0,2.487562189054726,1.893939393939394
+UNESP,Meta,8.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,528.0,1.9900497512437811,1.5151515151515151
+UNB,Meta,8.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,528.0,1.9900497512437811,1.5151515151515151
+FIAP,Meta,8.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,528.0,1.9900497512437811,1.5151515151515151
+UNICAMP,Meta,7.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,528.0,1.7412935323383085,1.3257575757575757
+ANHANGUERA,Meta,7.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,528.0,1.7412935323383085,1.3257575757575757
+UFRGS,Meta,6.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,528.0,1.492537313432836,1.1363636363636365
+UFPR,Meta,6.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,528.0,1.492537313432836,1.1363636363636365
+PUCMINAS,Meta,6.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,528.0,1.492537313432836,1.1363636363636365
+UFABC,Meta,5.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,528.0,1.243781094527363,0.946969696969697
+UERJ,Meta,5.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,528.0,1.243781094527363,0.946969696969697
+UFMG,Meta,5.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,528.0,1.243781094527363,0.946969696969697
+UFBA,Meta,5.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,528.0,1.243781094527363,0.946969696969697
+FATEC,Meta,4.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,528.0,0.9950248756218906,0.7575757575757576
+UFRJ,Meta,4.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,528.0,0.9950248756218906,0.7575757575757576
+UFPE,Meta,4.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,528.0,0.9950248756218906,0.7575757575757576
+UFF,Meta,3.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,528.0,0.746268656716418,0.5681818181818182
+UFSC,Meta,3.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,528.0,0.746268656716418,0.5681818181818182
+FEI,Meta,3.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,528.0,0.746268656716418,0.5681818181818182
+UNIFESP,Meta,2.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,528.0,0.4975124378109453,0.3787878787878788
+UTFPR,Meta,2.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,528.0,0.4975124378109453,0.3787878787878788
+IME,Meta,1.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,528.0,0.24875621890547264,0.1893939393939394
+UFSCAR,Meta,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Universidade Federal de São Carlos,publica,SP,big_tech,528.0,0.0,0.0
+ITA,Meta,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,528.0,0.0,0.0
+UFC,Meta,0.0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn,Universidade Federal do Ceará,publica,CE,big_tech,528.0,0.0,0.0
+MAUA,Meta,0.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn,Instituto Mauá de Tecnologia,privada,SP,big_tech,528.0,0.0,0.0
+FGV,Microsoft,226.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,2239.0,18.585526315789473,10.093791871371147
+USP,Microsoft,124.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,2239.0,10.197368421052632,5.538186690486825
+FIAP,Microsoft,105.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,2239.0,8.634868421052632,4.689593568557392
+UNIP,Microsoft,85.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,2239.0,6.990131578947368,3.796337650736936
+MACKENZIE,Microsoft,83.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,2239.0,6.8256578947368425,3.7070120589548905
+ESTACIO,Microsoft,58.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,2239.0,4.769736842105263,2.590442161679321
+UNICAMP,Microsoft,50.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,2239.0,4.1118421052631575,2.233139794551139
+ANHANGUERA,Microsoft,42.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,2239.0,3.4539473684210527,1.8758374274229568
+PUCSP,Microsoft,36.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,2239.0,2.960526315789474,1.60786065207682
+UNINOVE,Microsoft,34.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,2239.0,2.7960526315789473,1.5185350602947745
+PUCRS,Microsoft,32.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,2239.0,2.6315789473684212,1.4292094685127288
+PUCRIO,Microsoft,27.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,2239.0,2.2203947368421053,1.205895489057615
+UFMG,Microsoft,25.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,2239.0,2.0559210526315788,1.1165698972755695
+UNESP,Microsoft,24.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,2239.0,1.9736842105263157,1.0719071013845467
+FATEC,Microsoft,20.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,2239.0,1.644736842105263,0.8932559178204555
+UFF,Microsoft,20.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,2239.0,1.644736842105263,0.8932559178204555
+INSPER,Microsoft,20.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,2239.0,1.644736842105263,0.8932559178204555
+FEI,Microsoft,20.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,2239.0,1.644736842105263,0.8932559178204555
+PUCMINAS,Microsoft,20.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,2239.0,1.644736842105263,0.8932559178204555
+UFRGS,Microsoft,18.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,2239.0,1.480263157894737,0.80393032603841
+UNB,Microsoft,18.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,2239.0,1.480263157894737,0.80393032603841
+UFABC,Microsoft,17.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,2239.0,1.3980263157894737,0.7592675301473872
+UFPE,Microsoft,15.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,2239.0,1.2335526315789473,0.6699419383653417
+ITA,Microsoft,12.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,2239.0,0.9868421052631579,0.5359535506922734
+UFRJ,Microsoft,12.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,2239.0,0.9868421052631579,0.5359535506922734
+UFPR,Microsoft,12.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,2239.0,0.9868421052631579,0.5359535506922734
+UERJ,Microsoft,11.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,2239.0,0.9046052631578947,0.49129075480125056
+UTFPR,Microsoft,11.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,2239.0,0.9046052631578947,0.49129075480125056
+MAUA,Microsoft,11.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,2239.0,0.9046052631578947,0.49129075480125056
+UFSC,Microsoft,9.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,2239.0,0.7401315789473685,0.401965163019205
+UFBA,Microsoft,7.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,2239.0,0.5756578947368421,0.31263957123715946
+IME,Microsoft,4.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,2239.0,0.32894736842105265,0.1786511835640911
+UFSCAR,Microsoft,3.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,2239.0,0.24671052631578946,0.13398838767306834
+UNIFESP,Microsoft,3.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,2239.0,0.24671052631578946,0.13398838767306834
+UFC,Microsoft,2.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,2239.0,0.16447368421052633,0.08932559178204555
+FGV,Neon,61.0,faceta,2026-12-30,página oficial de serviços financeiros,Fundação Getulio Vargas,privada,SP,fintech,1490.0,9.53125,4.093959731543624
+USP,Neon,60.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,1490.0,9.375,4.026845637583893
+UNINOVE,Neon,57.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,1490.0,8.90625,3.825503355704698
+UNIP,Neon,47.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Paulista,privada,SP,fintech,1490.0,7.34375,3.1543624161073827
+MACKENZIE,Neon,43.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Presbiteriana Mackenzie,privada,SP,fintech,1490.0,6.71875,2.8859060402684564
+ANHANGUERA,Neon,43.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,1490.0,6.71875,2.8859060402684564
+FIAP,Neon,42.0,faceta,2026-12-30,página oficial de serviços financeiros,FIAP,privada,SP,fintech,1490.0,6.5625,2.8187919463087248
+ESTACIO,Neon,41.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,1490.0,6.40625,2.751677852348993
+PUCMINAS,Neon,35.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,1490.0,5.46875,2.348993288590604
+PUCRS,Neon,27.0,faceta,2026-12-30,página oficial de serviços financeiros,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,1490.0,4.21875,1.8120805369127517
+UNICAMP,Neon,25.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,1490.0,3.90625,1.6778523489932886
+UNESP,Neon,21.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Estadual Paulista,publica,SP,fintech,1490.0,3.28125,1.4093959731543624
+PUCSP,Neon,19.0,faceta,2026-12-30,página de instituição puc-sp; página oficial de serviços financeiros,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,1490.0,2.96875,1.2751677852348993
+INSPER,Neon,13.0,faceta,2026-12-30,,Insper,privada,SP,fintech,1490.0,2.03125,0.87248322147651
+UFRJ,Neon,11.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,1490.0,1.71875,0.738255033557047
+UFSC,Neon,11.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,1490.0,1.71875,0.738255033557047
+UTFPR,Neon,11.0,faceta,2026-12-30,página de instituição utfpr-oficial; página oficial de serviços financeiros,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,1490.0,1.71875,0.738255033557047
+UFBA,Neon,11.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal da Bahia,publica,BA,fintech,1490.0,1.71875,0.738255033557047
+UFMG,Neon,10.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,1490.0,1.5625,0.6711409395973155
+FATEC,Neon,8.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede; página oficial de serviços financeiros",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,1490.0,1.25,0.5369127516778524
+UFF,Neon,8.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal Fluminense,publica,RJ,fintech,1490.0,1.25,0.5369127516778524
+UNIFESP,Neon,7.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal de São Paulo,publica,SP,fintech,1490.0,1.09375,0.4697986577181208
+UFABC,Neon,6.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal do ABC,publica,SP,fintech,1490.0,0.9375,0.40268456375838924
+UFRGS,Neon,3.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,1490.0,0.46875,0.20134228187919462
+UNB,Neon,3.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia; página oficial de serviços financeiros,Universidade de Brasília,publica,DF,fintech,1490.0,0.46875,0.20134228187919462
+UFPE,Neon,3.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal de Pernambuco,publica,PE,fintech,1490.0,0.46875,0.20134228187919462
+UFC,Neon,3.0,faceta,2026-12-30,página de instituição ufcinforma; página oficial de serviços financeiros,Universidade Federal do Ceará,publica,CE,fintech,1490.0,0.46875,0.20134228187919462
+FEI,Neon,3.0,faceta,2026-12-30,página de instituição fei-online; página oficial de serviços financeiros,Centro Universitário FEI,privada,SP,fintech,1490.0,0.46875,0.20134228187919462
+UERJ,Neon,2.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,1490.0,0.3125,0.1342281879194631
+UFPR,Neon,2.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal do Paraná,publica,PR,fintech,1490.0,0.3125,0.1342281879194631
+UFSCAR,Neon,1.0,faceta,2026-12-30,página oficial de serviços financeiros,Universidade Federal de São Carlos,publica,SP,fintech,1490.0,0.15625,0.06711409395973154
+ITA,Neon,1.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,1490.0,0.15625,0.06711409395973154
+MAUA,Neon,1.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; página oficial de serviços financeiros,Instituto Mauá de Tecnologia,privada,SP,fintech,1490.0,0.15625,0.06711409395973154
+PUCRIO,Neon,1.0,faceta,2026-12-30,página oficial de serviços financeiros,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,1490.0,0.15625,0.06711409395973154
+IME,Neon,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Militar de Engenharia,publica,RJ,fintech,1490.0,0.0,0.0
+USP,Nubank,755.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,9780.0,13.850669601907907,7.719836400817996
+FGV,Nubank,464.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,9780.0,8.51219959640433,4.74437627811861
+UNINOVE,Nubank,393.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,9780.0,7.20968629609246,4.0184049079754605
+FIAP,Nubank,351.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,9780.0,6.439185470555861,3.588957055214724
+UNIP,Nubank,336.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,9780.0,6.164006604292791,3.4355828220858897
+MACKENZIE,Nubank,318.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,9780.0,5.833791964777105,3.2515337423312882
+UNICAMP,Nubank,279.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,9780.0,5.118326912493121,2.852760736196319
+ESTACIO,Nubank,227.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,9780.0,4.164373509447808,2.321063394683027
+PUCMINAS,Nubank,224.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,9780.0,4.109337736195194,2.2903885480572597
+UFMG,Nubank,211.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,9780.0,3.8708493854338655,2.1574642126789367
+ANHANGUERA,Nubank,178.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,9780.0,3.265455879655109,1.820040899795501
+PUCRS,Nubank,161.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,9780.0,2.9535864978902953,1.6462167689161553
+UNESP,Nubank,155.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,9780.0,2.843514951385067,1.5848670756646217
+UFABC,Nubank,143.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,9780.0,2.62337185837461,1.4621676891615543
+PUCSP,Nubank,141.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,9780.0,2.5866813428728674,1.4417177914110428
+INSPER,Nubank,106.0,faceta,2026-12-30,,Insper,privada,SP,fintech,9780.0,1.9445973215923684,1.0838445807770962
+PUCRIO,Nubank,90.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,9780.0,1.651073197578426,0.9202453987730062
+FATEC,Nubank,75.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,9780.0,1.3758943313153549,0.7668711656441718
+UNB,Nubank,75.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,9780.0,1.3758943313153549,0.7668711656441718
+UFRJ,Nubank,73.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,9780.0,1.3392038158136121,0.7464212678936605
+UTFPR,Nubank,73.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,9780.0,1.3392038158136121,0.7464212678936605
+UFF,Nubank,72.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,9780.0,1.3208585580627408,0.7361963190184049
+UFRGS,Nubank,63.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,9780.0,1.1557512383048982,0.6441717791411042
+UNIFESP,Nubank,61.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,9780.0,1.1190607228031555,0.623721881390593
+UFPE,Nubank,61.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,9780.0,1.1190607228031555,0.623721881390593
+UFBA,Nubank,59.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,9780.0,1.0823702073014125,0.6032719836400818
+UFPR,Nubank,58.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,9780.0,1.0640249495505412,0.5930470347648262
+FEI,Nubank,43.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,9780.0,0.7888460832874702,0.4396728016359918
+ITA,Nubank,41.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,9780.0,0.7521555677857273,0.41922290388548056
+UFSC,Nubank,41.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,9780.0,0.7521555677857273,0.41922290388548056
+UERJ,Nubank,37.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,9780.0,0.6787745367822418,0.3783231083844581
+MAUA,Nubank,28.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,9780.0,0.5136672170243992,0.28629856850715746
+UFC,Nubank,27.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,9780.0,0.4953219592735278,0.27607361963190186
+UFSCAR,Nubank,22.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,9780.0,0.4035956705191708,0.2249488752556237
+IME,Nubank,10.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,9780.0,0.183452577508714,0.10224948875255624
+FGV,Oracle,299.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,2585.0,20.521619766643788,11.566731141199226
+FIAP,Oracle,139.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,2585.0,9.540150995195608,5.3771760154738875
+UNIP,Oracle,127.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,2585.0,8.716540837336995,4.912959381044487
+USP,Oracle,124.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,2585.0,8.51063829787234,4.796905222437137
+MACKENZIE,Oracle,118.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,2585.0,8.098833218943033,4.564796905222437
+ESTACIO,Oracle,74.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,2585.0,5.078929306794784,2.862669245647969
+PUCSP,Oracle,66.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,2585.0,4.529855868222374,2.5531914893617023
+UNINOVE,Oracle,51.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,2585.0,3.5003431708991077,1.9729206963249517
+PUCRS,Oracle,47.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,2585.0,3.225806451612903,1.8181818181818181
+PUCRIO,Oracle,43.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,2585.0,2.9512697323266988,1.6634429400386848
+UNICAMP,Oracle,38.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,2585.0,2.608098833218943,1.4700193423597678
+INSPER,Oracle,36.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,2585.0,2.4708304735758406,1.3926499032882012
+PUCMINAS,Oracle,36.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,2585.0,2.4708304735758406,1.3926499032882012
+FEI,Oracle,29.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,2585.0,1.990391214824983,1.1218568665377175
+UNESP,Oracle,27.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,2585.0,1.8531228551818806,1.0444874274661509
+ANHANGUERA,Oracle,26.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,2585.0,1.7844886753603295,1.0058027079303675
+UFF,Oracle,24.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,2585.0,1.6472203157172272,0.9284332688588007
+UTFPR,Oracle,22.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,2585.0,1.509951956074125,0.851063829787234
+UNB,Oracle,17.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,2585.0,1.1667810569663692,0.6576402321083172
+UFMG,Oracle,15.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,2585.0,1.029512697323267,0.5802707930367504
+UERJ,Oracle,14.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,2585.0,0.9608785175017158,0.5415860735009671
+UFRJ,Oracle,13.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,2585.0,0.8922443376801648,0.5029013539651838
+FATEC,Oracle,11.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,2585.0,0.7549759780370625,0.425531914893617
+UFRGS,Oracle,11.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,2585.0,0.7549759780370625,0.425531914893617
+UFPR,Oracle,10.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,2585.0,0.6863417982155113,0.38684719535783363
+MAUA,Oracle,9.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,2585.0,0.6177076183939602,0.3481624758220503
+UNIFESP,Oracle,8.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,2585.0,0.5490734385724091,0.30947775628626695
+UFABC,Oracle,7.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,2585.0,0.4804392587508579,0.27079303675048355
+UFSC,Oracle,7.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,2585.0,0.4804392587508579,0.27079303675048355
+ITA,Oracle,3.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,2585.0,0.2059025394646534,0.11605415860735009
+IME,Oracle,2.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,2585.0,0.13726835964310227,0.07736943907156674
+UFBA,Oracle,2.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,2585.0,0.13726835964310227,0.07736943907156674
+UFSCAR,Oracle,1.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,2585.0,0.06863417982155114,0.03868471953578337
+UFPE,Oracle,1.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,2585.0,0.06863417982155114,0.03868471953578337
+UFC,Oracle,0.0,faceta,2026-12-30,página de instituição ufcinforma; zero mostrado explicitamente pelo LinkedIn,Universidade Federal do Ceará,publica,CE,big_tech,2585.0,0.0,0.0
+ESTACIO,PagBank,678.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,9170.0,18.108974358974358,7.393675027262813
+UNIP,PagBank,510.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,9170.0,13.621794871794872,5.561613958560524
+UNINOVE,PagBank,480.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,9170.0,12.820512820512821,5.2344601962922575
+ANHANGUERA,PagBank,447.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,9170.0,11.939102564102564,4.874591057797165
+FGV,PagBank,270.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,9170.0,7.211538461538462,2.9443838604143946
+FIAP,PagBank,227.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,9170.0,6.063034188034188,2.47546346782988
+PUCRS,PagBank,205.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,9170.0,5.47542735042735,2.2355507088331517
+MACKENZIE,PagBank,179.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,9170.0,4.780982905982906,1.9520174482006543
+USP,PagBank,155.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,9170.0,4.139957264957265,1.6902944383860414
+PUCMINAS,PagBank,92.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,9170.0,2.4572649572649574,1.0032715376226826
+PUCSP,PagBank,54.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,9170.0,1.4423076923076923,0.5888767720828789
+UNICAMP,PagBank,45.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,9170.0,1.2019230769230769,0.49073064340239914
+UFABC,PagBank,41.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,9170.0,1.0950854700854702,0.44711014176663033
+UNESP,PagBank,36.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,9170.0,0.9615384615384616,0.3925845147219193
+INSPER,PagBank,36.0,faceta,2026-12-30,,Insper,privada,SP,fintech,9170.0,0.9615384615384616,0.3925845147219193
+FATEC,PagBank,35.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,9170.0,0.9348290598290598,0.3816793893129771
+UTFPR,PagBank,35.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,9170.0,0.9348290598290598,0.3816793893129771
+FEI,PagBank,31.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,9170.0,0.8279914529914529,0.33805888767720826
+UFF,PagBank,26.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,9170.0,0.6944444444444444,0.2835332606324973
+UNIFESP,PagBank,20.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,9170.0,0.5341880341880342,0.21810250817884405
+UFPE,PagBank,18.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,9170.0,0.4807692307692308,0.19629225736095965
+UFC,PagBank,18.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,9170.0,0.4807692307692308,0.19629225736095965
+UFSCAR,PagBank,13.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,9170.0,0.3472222222222222,0.14176663031624864
+UFSC,PagBank,13.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,9170.0,0.3472222222222222,0.14176663031624864
+UFRJ,PagBank,10.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,9170.0,0.2670940170940171,0.10905125408942203
+UFMG,PagBank,10.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,9170.0,0.2670940170940171,0.10905125408942203
+UNB,PagBank,10.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,9170.0,0.2670940170940171,0.10905125408942203
+UFBA,PagBank,9.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,9170.0,0.2403846153846154,0.09814612868047982
+ITA,PagBank,8.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,9170.0,0.21367521367521367,0.08724100327153762
+PUCRIO,PagBank,8.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,9170.0,0.21367521367521367,0.08724100327153762
+UFRGS,PagBank,7.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,9170.0,0.18696581196581197,0.07633587786259542
+UFPR,PagBank,7.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,9170.0,0.18696581196581197,0.07633587786259542
+MAUA,PagBank,6.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,9170.0,0.16025641025641027,0.06543075245365322
+UERJ,PagBank,5.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,9170.0,0.13354700854700854,0.05452562704471101
+IME,PagBank,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Militar de Engenharia,publica,RJ,fintech,9170.0,0.0,0.0
+ESTACIO,PicPay,275.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,6542.0,10.831035840882237,4.20360745949251
+FGV,PicPay,248.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,6542.0,9.767625049231981,3.790889636196882
+UNIP,PicPay,248.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,6542.0,9.767625049231981,3.790889636196882
+FIAP,PicPay,247.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,6542.0,9.728239464356045,3.7756037908896363
+UNINOVE,PicPay,210.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,6542.0,8.270972823946435,3.210027514521553
+MACKENZIE,PicPay,177.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,6542.0,6.971248523040567,2.705594619382452
+USP,PicPay,151.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,6542.0,5.947223316266246,2.3081626413940692
+ANHANGUERA,PicPay,118.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,6542.0,4.647499015360378,1.803729746254968
+PUCMINAS,PicPay,113.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,6542.0,4.450571090980701,1.7273005197187405
+PUCRS,PicPay,101.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,6542.0,3.977944072469476,1.5438703760317947
+INSPER,PicPay,70.0,faceta,2026-12-30,,Insper,privada,SP,fintech,6542.0,2.7569909413154785,1.0700091715071844
+UNICAMP,PicPay,56.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,6542.0,2.205592753052383,0.8560073372057475
+PUCSP,PicPay,56.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,6542.0,2.205592753052383,0.8560073372057475
+UFABC,PicPay,50.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,6542.0,1.9692792437967703,0.7642922653622746
+UNESP,PicPay,41.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,6542.0,1.6148089799133518,0.6267196575970652
+FEI,PicPay,39.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,6542.0,1.5360378101614809,0.5961479669825741
+UTFPR,PicPay,35.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,6542.0,1.3784954706577393,0.5350045857535922
+FATEC,PicPay,32.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,6542.0,1.260338716029933,0.4891470498318557
+UFF,PicPay,28.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,6542.0,1.1027963765261914,0.42800366860287375
+MAUA,PicPay,28.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,6542.0,1.1027963765261914,0.42800366860287375
+PUCRIO,PicPay,27.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,6542.0,1.063410791650256,0.41271782329562823
+UFPE,PicPay,24.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,6542.0,0.9452540370224498,0.36686028737389176
+UNIFESP,PicPay,21.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,6542.0,0.8270972823946435,0.3210027514521553
+UFMG,PicPay,20.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,6542.0,0.7877116975187082,0.3057169061449098
+UFPR,PicPay,20.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,6542.0,0.7877116975187082,0.3057169061449098
+UNB,PicPay,19.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,6542.0,0.7483261126427727,0.29043106083766435
+UFRGS,PicPay,16.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,6542.0,0.6301693580149665,0.24457352491592785
+UFC,PicPay,15.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,6542.0,0.5907837731390311,0.22928767960868235
+UFRJ,PicPay,13.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,6542.0,0.5120126033871603,0.19871598899419138
+UFSC,PicPay,13.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,6542.0,0.5120126033871603,0.19871598899419138
+UFBA,PicPay,10.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,6542.0,0.3938558487593541,0.1528584530724549
+UFSCAR,PicPay,9.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,6542.0,0.3544702638834187,0.1375726077652094
+UERJ,PicPay,7.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,6542.0,0.27569909413154786,0.10700091715071844
+ITA,PicPay,1.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,6542.0,0.03938558487593541,0.01528584530724549
+IME,PicPay,1.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,6542.0,0.03938558487593541,0.01528584530724549
+ESTACIO,QuintoAndar,262.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,4634.0,13.172448466566113,5.653862753560639
+UNIP,QuintoAndar,242.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,4634.0,12.16691804927099,5.222270176952956
+UNINOVE,QuintoAndar,189.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,tech_br,4634.0,9.502262443438914,4.078549848942598
+FGV,QuintoAndar,177.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,4634.0,8.89894419306184,3.819594302977989
+USP,QuintoAndar,142.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,4634.0,7.139265962795375,3.0643072939145446
+ANHANGUERA,QuintoAndar,136.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,tech_br,4634.0,6.837606837606837,2.93482952093224
+PUCMINAS,QuintoAndar,91.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,4634.0,4.57516339869281,1.9637462235649548
+MACKENZIE,QuintoAndar,80.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,4634.0,4.022121669180493,1.7263703064307294
+PUCRS,QuintoAndar,72.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,4634.0,3.6199095022624435,1.5537332757876565
+UFMG,QuintoAndar,66.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,4634.0,3.3182503770739067,1.4242555028053518
+UNICAMP,QuintoAndar,57.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,4634.0,2.865761689291101,1.2300388433318947
+PUCSP,QuintoAndar,42.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,4634.0,2.1116138763197587,0.9063444108761329
+FIAP,QuintoAndar,40.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,4634.0,2.0110608345902463,0.8631851532153647
+UNB,QuintoAndar,34.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,4634.0,1.7094017094017093,0.73370738023306
+UNESP,QuintoAndar,30.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,4634.0,1.5082956259426847,0.6473888649115235
+INSPER,QuintoAndar,29.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,4634.0,1.4580191050779285,0.6258092360811394
+UFRJ,QuintoAndar,28.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,4634.0,1.4077425842131726,0.6042296072507553
+UFRGS,QuintoAndar,28.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,4634.0,1.4077425842131726,0.6042296072507553
+PUCRIO,QuintoAndar,28.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,4634.0,1.4077425842131726,0.6042296072507553
+UERJ,QuintoAndar,25.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,4634.0,1.256913021618904,0.5394907207596029
+UFF,QuintoAndar,24.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,4634.0,1.2066365007541477,0.5179110919292188
+UFSC,QuintoAndar,20.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,4634.0,1.0055304172951232,0.43159257660768235
+UFABC,QuintoAndar,19.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,4634.0,0.9552538964303671,0.41001294777729824
+UFPR,QuintoAndar,19.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,4634.0,0.9552538964303671,0.41001294777729824
+UNIFESP,QuintoAndar,13.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,4634.0,0.6535947712418301,0.2805351747949935
+FATEC,QuintoAndar,13.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,4634.0,0.6535947712418301,0.2805351747949935
+UTFPR,QuintoAndar,13.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,4634.0,0.6535947712418301,0.2805351747949935
+FEI,QuintoAndar,13.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,4634.0,0.6535947712418301,0.2805351747949935
+UFPE,QuintoAndar,11.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,4634.0,0.5530417295123178,0.2373759171342253
+UFC,QuintoAndar,11.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,4634.0,0.5530417295123178,0.2373759171342253
+ITA,QuintoAndar,10.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,4634.0,0.5027652086475616,0.21579628830384118
+UFBA,QuintoAndar,10.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,4634.0,0.5027652086475616,0.21579628830384118
+UFSCAR,QuintoAndar,8.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,tech_br,4634.0,0.4022121669180493,0.17263703064307295
+MAUA,QuintoAndar,4.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,tech_br,4634.0,0.20110608345902464,0.08631851532153648
+IME,QuintoAndar,3.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,4634.0,0.15082956259426847,0.06473888649115235
+UFRGS,SAP,462.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,5250.0,20.325560932688077,8.8
+PUCRS,SAP,405.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,5250.0,17.81786185657721,7.714285714285714
+FGV,SAP,325.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,5250.0,14.298284205895293,6.190476190476191
+USP,SAP,139.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,5250.0,6.115266168059833,2.6476190476190475
+MACKENZIE,SAP,130.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,5250.0,5.719313682358117,2.4761904761904763
+ESTACIO,SAP,125.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,5250.0,5.499340079190497,2.380952380952381
+UNIP,SAP,109.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,5250.0,4.795424549054114,2.0761904761904764
+FIAP,SAP,100.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,5250.0,4.399472063352397,1.9047619047619047
+ANHANGUERA,SAP,52.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,5250.0,2.287725472943247,0.9904761904761905
+PUCSP,SAP,50.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,5250.0,2.1997360316761987,0.9523809523809523
+PUCRIO,SAP,43.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,5250.0,1.891772987241531,0.819047619047619
+FEI,SAP,34.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,5250.0,1.4958205015398152,0.6476190476190476
+UNICAMP,SAP,32.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,5250.0,1.4078310602727673,0.6095238095238096
+UNINOVE,SAP,32.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,5250.0,1.4078310602727673,0.6095238095238096
+INSPER,SAP,29.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,5250.0,1.2758468983721953,0.5523809523809524
+PUCMINAS,SAP,24.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,5250.0,1.0558732952045755,0.45714285714285713
+UFF,SAP,22.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,5250.0,0.9678838539375275,0.41904761904761906
+FATEC,SAP,20.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,5250.0,0.8798944126704795,0.38095238095238093
+UNESP,SAP,19.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,5250.0,0.8358996920369556,0.3619047619047619
+MAUA,SAP,17.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,5250.0,0.7479102507699076,0.3238095238095238
+UFRJ,SAP,16.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,5250.0,0.7039155301363836,0.3047619047619048
+UERJ,SAP,13.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,5250.0,0.5719313682358117,0.24761904761904763
+UFABC,SAP,11.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,5250.0,0.48394192696876376,0.20952380952380953
+UTFPR,SAP,11.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,5250.0,0.48394192696876376,0.20952380952380953
+UFSC,SAP,10.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,5250.0,0.43994720633523976,0.19047619047619047
+UNB,SAP,9.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,5250.0,0.3959524857017158,0.17142857142857143
+UFPR,SAP,8.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,5250.0,0.3519577650681918,0.1523809523809524
+UFMG,SAP,7.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,5250.0,0.3079630444346678,0.13333333333333333
+UNIFESP,SAP,6.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,5250.0,0.2639683238011439,0.11428571428571428
+ITA,SAP,4.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,5250.0,0.1759788825340959,0.0761904761904762
+UFBA,SAP,4.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,big_tech,5250.0,0.1759788825340959,0.0761904761904762
+UFSCAR,SAP,2.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,5250.0,0.08798944126704795,0.0380952380952381
+UFPE,SAP,2.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,5250.0,0.08798944126704795,0.0380952380952381
+UFC,SAP,1.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,5250.0,0.04399472063352398,0.01904761904761905
+IME,SAP,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Instituto Militar de Engenharia,publica,RJ,big_tech,5250.0,0.0,0.0
+FGV,Salesforce,204.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,big_tech,1281.0,19.69111969111969,15.925058548009368
+FIAP,Salesforce,116.0,faceta,2026-12-30,,FIAP,privada,SP,big_tech,1281.0,11.196911196911197,9.055425448868071
+USP,Salesforce,103.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,big_tech,1281.0,9.942084942084943,8.040593286494925
+MACKENZIE,Salesforce,96.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,big_tech,1281.0,9.266409266409266,7.494145199063232
+UNIP,Salesforce,68.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,big_tech,1281.0,6.563706563706564,5.308352849336456
+PUCSP,Salesforce,41.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,big_tech,1281.0,3.9575289575289574,3.200624512099922
+INSPER,Salesforce,38.0,faceta,2026-12-30,,Insper,privada,SP,big_tech,1281.0,3.667953667953668,2.966432474629196
+PUCRS,Salesforce,36.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,big_tech,1281.0,3.474903474903475,2.810304449648712
+ESTACIO,Salesforce,32.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,big_tech,1281.0,3.088803088803089,2.498048399687744
+UNICAMP,Salesforce,30.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,big_tech,1281.0,2.8957528957528957,2.34192037470726
+UFABC,Salesforce,27.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,big_tech,1281.0,2.606177606177606,2.107728337236534
+FEI,Salesforce,24.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,big_tech,1281.0,2.3166023166023164,1.873536299765808
+PUCRIO,Salesforce,23.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,big_tech,1281.0,2.22007722007722,1.795472287275566
+UNESP,Salesforce,22.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,big_tech,1281.0,2.1235521235521237,1.7174082747853239
+PUCMINAS,Salesforce,19.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,big_tech,1281.0,1.833976833976834,1.483216237314598
+UNINOVE,Salesforce,19.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,big_tech,1281.0,1.833976833976834,1.483216237314598
+UNB,Salesforce,16.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,big_tech,1281.0,1.5444015444015444,1.249024199843872
+FATEC,Salesforce,15.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,big_tech,1281.0,1.4478764478764479,1.17096018735363
+UFF,Salesforce,15.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,big_tech,1281.0,1.4478764478764479,1.17096018735363
+MAUA,Salesforce,15.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,big_tech,1281.0,1.4478764478764479,1.17096018735363
+ANHANGUERA,Salesforce,14.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,big_tech,1281.0,1.3513513513513513,1.092896174863388
+UNIFESP,Salesforce,12.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,big_tech,1281.0,1.1583011583011582,0.936768149882904
+UFSC,Salesforce,9.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,big_tech,1281.0,0.8687258687258688,0.702576112412178
+UFRJ,Salesforce,8.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,big_tech,1281.0,0.7722007722007722,0.624512099921936
+UFRGS,Salesforce,6.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,big_tech,1281.0,0.5791505791505791,0.468384074941452
+ITA,Salesforce,5.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,big_tech,1281.0,0.4826254826254826,0.39032006245121
+UTFPR,Salesforce,5.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,big_tech,1281.0,0.4826254826254826,0.39032006245121
+UFPR,Salesforce,4.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,big_tech,1281.0,0.3861003861003861,0.312256049960968
+UERJ,Salesforce,3.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,big_tech,1281.0,0.28957528957528955,0.234192037470726
+UFMG,Salesforce,3.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,big_tech,1281.0,0.28957528957528955,0.234192037470726
+UFC,Salesforce,3.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,big_tech,1281.0,0.28957528957528955,0.234192037470726
+UFSCAR,Salesforce,2.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,big_tech,1281.0,0.19305019305019305,0.156128024980484
+UFPE,Salesforce,2.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,big_tech,1281.0,0.19305019305019305,0.156128024980484
+IME,Salesforce,1.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,big_tech,1281.0,0.09652509652509653,0.078064012490242
+UFBA,Salesforce,0.0,faceta,2026-12-30,zero mostrado explicitamente pelo LinkedIn,Universidade Federal da Bahia,publica,BA,big_tech,1281.0,0.0,0.0
+FGV,Santander Brasil,1817.0,faceta,2026-12-30,"total filtrado no topo 1817; barra geral só Brasil mostrava 1828 - divergência do LinkedIn, registrado o total filtrado",Fundação Getulio Vargas,privada,SP,banco_tradicional,28697.0,16.112441252106056,6.331672300240443
+ESTACIO,Santander Brasil,1527.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,banco_tradicional,28697.0,13.540835328544826,5.3211137052653585
+UNIP,Santander Brasil,1431.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,banco_tradicional,28697.0,12.68954509177973,4.986583963480503
+ANHANGUERA,Santander Brasil,1027.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,banco_tradicional,28697.0,9.107032012059944,3.5787713001359025
+UNINOVE,Santander Brasil,935.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,banco_tradicional,28697.0,8.291212201826728,3.258180297592083
+MACKENZIE,Santander Brasil,872.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,banco_tradicional,28697.0,7.732552983949632,3.0386451545457716
+PUCRS,Santander Brasil,504.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,banco_tradicional,28697.0,4.4692737430167595,1.7562811443704918
+USP,Santander Brasil,489.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,banco_tradicional,28697.0,4.336259643522213,1.704010872216608
+FIAP,Santander Brasil,336.0,faceta,2026-12-30,,FIAP,privada,SP,banco_tradicional,28697.0,2.97951582867784,1.1708540962469944
+PUCMINAS,Santander Brasil,325.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,banco_tradicional,28697.0,2.8819721557151725,1.1325225633341465
+INSPER,Santander Brasil,312.0,faceta,2026-12-30,,Insper,privada,SP,banco_tradicional,28697.0,2.7666932694865656,1.0872216608007805
+PUCSP,Santander Brasil,277.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,banco_tradicional,28697.0,2.456327037332624,0.9652576924417187
+UFABC,Santander Brasil,203.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,banco_tradicional,28697.0,1.8001241464928617,0.7073910164825592
+UNICAMP,Santander Brasil,127.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,banco_tradicional,28697.0,1.1261860423871597,0.4425549709028818
+UNESP,Santander Brasil,123.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,banco_tradicional,28697.0,1.0907156158552807,0.4286162316618462
+UFF,Santander Brasil,95.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,banco_tradicional,28697.0,0.8424226301321274,0.33104505697459663
+FEI,Santander Brasil,95.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,banco_tradicional,28697.0,0.8424226301321274,0.33104505697459663
+FATEC,Santander Brasil,89.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,banco_tradicional,28697.0,0.7892169903343088,0.31013694811304315
+UNIFESP,Santander Brasil,88.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,banco_tradicional,28697.0,0.780349383701339,0.3066522633027843
+UFPE,Santander Brasil,62.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,banco_tradicional,28697.0,0.5497916112441252,0.21605045823605254
+UFMG,Santander Brasil,61.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,banco_tradicional,28697.0,0.5409240046111554,0.21256577342579364
+MAUA,Santander Brasil,52.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,banco_tradicional,28697.0,0.4611155449144276,0.18120361013346342
+UFPR,Santander Brasil,47.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,banco_tradicional,28697.0,0.4167775117495788,0.16378018608216888
+UNB,Santander Brasil,47.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,banco_tradicional,28697.0,0.4167775117495788,0.16378018608216888
+UFC,Santander Brasil,47.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,banco_tradicional,28697.0,0.4167775117495788,0.16378018608216888
+UTFPR,Santander Brasil,43.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,banco_tradicional,28697.0,0.38130708521769974,0.1498414468411332
+UERJ,Santander Brasil,42.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,banco_tradicional,28697.0,0.37243947858473,0.1463567620308743
+PUCRIO,Santander Brasil,39.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,banco_tradicional,28697.0,0.3458366586858207,0.13590270760009757
+UFRJ,Santander Brasil,38.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,banco_tradicional,28697.0,0.33696905205285094,0.13241802278983866
+UFBA,Santander Brasil,34.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,banco_tradicional,28697.0,0.3014986255209719,0.11847928354880301
+UFRGS,Santander Brasil,33.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,banco_tradicional,28697.0,0.29263101888800214,0.1149945987385441
+UFSC,Santander Brasil,22.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,banco_tradicional,28697.0,0.19508734592533475,0.07666306582569607
+UFSCAR,Santander Brasil,18.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,banco_tradicional,28697.0,0.1596169193934557,0.06272432658466041
+ITA,Santander Brasil,16.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,banco_tradicional,28697.0,0.1418817061275162,0.055754956964142594
+IME,Santander Brasil,4.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,banco_tradicional,28697.0,0.03547042653187905,0.013938739241035648
+ESTACIO,Stone,1174.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,11627.0,25.87612960105797,10.097187580631289
+ANHANGUERA,Stone,417.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,11627.0,9.191095437513775,3.5864797454201427
+FGV,Stone,367.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,11627.0,8.089045624862244,3.1564462028038185
+UNIP,Stone,315.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,11627.0,6.942913819704651,2.7092113184828417
+UFF,Stone,276.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,11627.0,6.083314965836456,2.3737851552421088
+PUCRS,Stone,174.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,11627.0,3.835133348027331,1.4965167283048078
+USP,Stone,172.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,11627.0,3.7910513555212697,1.4793153866001547
+UNINOVE,Stone,161.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,11627.0,3.5486003967379327,1.3847080072245634
+PUCMINAS,Stone,158.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,11627.0,3.4824774079788408,1.358905994667584
+PUCRIO,Stone,146.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,11627.0,3.217985452942473,1.2556979444396663
+MACKENZIE,Stone,131.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,11627.0,2.8873705091470137,1.126687881654769
+FIAP,Stone,131.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,11627.0,2.8873705091470137,1.126687881654769
+UERJ,Stone,118.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,11627.0,2.600837557857615,1.0148791605745249
+UFRJ,Stone,115.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,11627.0,2.534714569098523,0.9890771480175453
+UNESP,Stone,74.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,11627.0,1.631033722724267,0.6364496430721597
+INSPER,Stone,65.0,faceta,2026-12-30,,Insper,privada,SP,fintech,11627.0,1.4326647564469914,0.5590436054012213
+UTFPR,Stone,58.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,11627.0,1.278377782675777,0.4988389094349359
+UNICAMP,Stone,55.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,11627.0,1.212254793916685,0.47303689687795647
+PUCSP,Stone,54.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,11627.0,1.1902137976636544,0.46443622602563
+UFSC,Stone,53.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,11627.0,1.1681728014106239,0.45583555517330354
+UNB,Stone,38.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,11627.0,0.8375578576151642,0.3268254923884063
+UFPE,Stone,37.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,11627.0,0.8155168613621335,0.31822482153607984
+FATEC,Stone,30.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,11627.0,0.6612298875909192,0.2580201255697944
+UFMG,Stone,30.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,11627.0,0.6612298875909192,0.2580201255697944
+UFPR,Stone,27.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,11627.0,0.5951068988318272,0.232218113012815
+UFBA,Stone,27.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,11627.0,0.5951068988318272,0.232218113012815
+UFABC,Stone,23.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,11627.0,0.5069429138197047,0.19781542960350906
+UFRGS,Stone,22.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,11627.0,0.484901917566674,0.1892147587511826
+FEI,Stone,21.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,11627.0,0.46286092131364337,0.1806140878988561
+UFC,Stone,19.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,11627.0,0.4187789288075821,0.16341274619420315
+UNIFESP,Stone,15.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,11627.0,0.3306149437954596,0.1290100627848972
+UFSCAR,Stone,14.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,11627.0,0.3085739475424289,0.12040939193257075
+ITA,Stone,10.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,11627.0,0.22040996253030637,0.08600670852326482
+MAUA,Stone,7.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,11627.0,0.15428697377121445,0.060204695966285374
+IME,Stone,3.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,11627.0,0.06612298875909191,0.025802012556979444
+ESTACIO,TOTVS,924.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,15859.0,14.074638233054074,5.826344662336844
+FGV,TOTVS,763.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,15859.0,11.622239146991623,4.811148243899363
+UNIP,TOTVS,758.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,15859.0,11.546077684691546,4.779620404817454
+ANHANGUERA,TOTVS,663.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,tech_br,15859.0,10.099009900990099,4.180591462261177
+UNINOVE,TOTVS,587.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,tech_br,15859.0,8.94135567402894,3.701368308216155
+PUCMINAS,TOTVS,458.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,15859.0,6.976389946686976,2.887950059902894
+FIAP,TOTVS,404.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,15859.0,6.153846153846154,2.5474493978182737
+MACKENZIE,TOTVS,335.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,15859.0,5.102817974105103,2.1123652184879247
+PUCRS,TOTVS,332.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,15859.0,5.057121096725057,2.093448515038779
+USP,TOTVS,202.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,15859.0,3.076923076923077,1.2737246989091369
+UFSC,TOTVS,166.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,15859.0,2.5285605483625284,1.0467242575193896
+UFMG,TOTVS,88.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,15859.0,1.3404417364813404,0.5548899678416042
+PUCSP,TOTVS,87.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,15859.0,1.3252094440213251,0.5485844000252222
+FATEC,TOTVS,82.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,15859.0,1.249047981721249,0.517056560943313
+UTFPR,TOTVS,82.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,15859.0,1.249047981721249,0.517056560943313
+UNICAMP,TOTVS,62.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,15859.0,0.9444021325209444,0.39094520461567567
+PUCRIO,TOTVS,57.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,15859.0,0.8682406702208683,0.3594173655337663
+UFRGS,TOTVS,54.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,15859.0,0.8225437928408226,0.3405006620846207
+UFF,TOTVS,53.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,15859.0,0.8073115003808073,0.33419509426823885
+UNESP,TOTVS,50.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,15859.0,0.7616146230007617,0.31527839081909326
+UFC,TOTVS,44.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,15859.0,0.6702208682406702,0.2774449839208021
+UNIFESP,TOTVS,43.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,15859.0,0.654988575780655,0.2711394161044202
+UFPR,TOTVS,43.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,15859.0,0.654988575780655,0.2711394161044202
+FEI,TOTVS,34.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,15859.0,0.5178979436405179,0.21438930575698342
+INSPER,TOTVS,30.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,15859.0,0.456968773800457,0.18916703449145594
+UERJ,TOTVS,28.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,15859.0,0.4265041888804265,0.17655589885869222
+UFRJ,TOTVS,26.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,15859.0,0.39603960396039606,0.1639447632259285
+UFPE,TOTVS,25.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,15859.0,0.38080731150038083,0.15763919540954663
+UNB,TOTVS,21.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,15859.0,0.31987814166031986,0.13241692414401918
+UFABC,TOTVS,20.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,15859.0,0.30464584920030463,0.12611135632763731
+UFBA,TOTVS,16.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,15859.0,0.24371667936024372,0.10088908506210985
+MAUA,TOTVS,12.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,tech_br,15859.0,0.1827875095201828,0.07566681379658238
+UFSCAR,TOTVS,9.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,tech_br,15859.0,0.1370906321401371,0.05675011034743679
+ITA,TOTVS,4.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,15859.0,0.06092916984006093,0.025222271265527462
+IME,TOTVS,3.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,15859.0,0.0456968773800457,0.018916703449145596
+PUCRIO,VTEX,66.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,1560.0,12.547528517110266,4.230769230769231
+FGV,VTEX,50.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,1560.0,9.505703422053232,3.2051282051282053
+ESTACIO,VTEX,42.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,1560.0,7.984790874524715,2.6923076923076925
+UFRJ,VTEX,41.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,1560.0,7.79467680608365,2.628205128205128
+USP,VTEX,38.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,1560.0,7.224334600760456,2.4358974358974357
+UFF,VTEX,35.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,1560.0,6.653992395437262,2.2435897435897436
+PUCRS,VTEX,22.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,1560.0,4.182509505703422,1.4102564102564104
+UFPE,VTEX,21.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,1560.0,3.9923954372623576,1.3461538461538463
+FIAP,VTEX,18.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,1560.0,3.4220532319391634,1.1538461538461537
+PUCMINAS,VTEX,18.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,1560.0,3.4220532319391634,1.1538461538461537
+MACKENZIE,VTEX,16.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,1560.0,3.041825095057034,1.0256410256410255
+UFPR,VTEX,15.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,1560.0,2.8517110266159698,0.9615384615384616
+UERJ,VTEX,14.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,1560.0,2.661596958174905,0.8974358974358975
+UNB,VTEX,13.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,1560.0,2.4714828897338403,0.8333333333333334
+UNICAMP,VTEX,11.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,1560.0,2.091254752851711,0.7051282051282052
+UNESP,VTEX,11.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,1560.0,2.091254752851711,0.7051282051282052
+UFMG,VTEX,10.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,1560.0,1.9011406844106464,0.6410256410256411
+UTFPR,VTEX,9.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,1560.0,1.7110266159695817,0.5769230769230769
+UFABC,VTEX,8.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,1560.0,1.520912547528517,0.5128205128205128
+UFRGS,VTEX,8.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,1560.0,1.520912547528517,0.5128205128205128
+UFC,VTEX,8.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,1560.0,1.520912547528517,0.5128205128205128
+UNIP,VTEX,8.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,1560.0,1.520912547528517,0.5128205128205128
+UFSC,VTEX,7.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,1560.0,1.3307984790874525,0.44871794871794873
+INSPER,VTEX,7.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,1560.0,1.3307984790874525,0.44871794871794873
+ANHANGUERA,VTEX,7.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,tech_br,1560.0,1.3307984790874525,0.44871794871794873
+ITA,VTEX,6.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,1560.0,1.1406844106463878,0.38461538461538464
+UNINOVE,VTEX,6.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,tech_br,1560.0,1.1406844106463878,0.38461538461538464
+PUCSP,VTEX,5.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,1560.0,0.9505703422053232,0.32051282051282054
+FEI,VTEX,3.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,1560.0,0.5703422053231939,0.19230769230769232
+UNIFESP,VTEX,1.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,1560.0,0.19011406844106463,0.0641025641025641
+IME,VTEX,1.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,1560.0,0.19011406844106463,0.0641025641025641
+UFBA,VTEX,1.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,1560.0,0.19011406844106463,0.0641025641025641
+UFSCAR,VTEX,0.0,faceta,2026-12-30,LinkedIn mostrou 0,Universidade Federal de São Carlos,publica,SP,tech_br,1560.0,0.0,0.0
+FATEC,VTEX,0.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede; LinkedIn mostrou 0",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,1560.0,0.0,0.0
+MAUA,VTEX,0.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia; zero mostrado explicitamente pelo LinkedIn,Instituto Mauá de Tecnologia,privada,SP,tech_br,1560.0,0.0,0.0
+FGV,XP Inc.,774.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,fintech,10358.0,13.4375,7.472485035721181
+MACKENZIE,XP Inc.,620.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,fintech,10358.0,10.76388888888889,5.985711527321877
+USP,XP Inc.,446.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,fintech,10358.0,7.743055555555555,4.305850550299286
+UNIP,XP Inc.,424.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,fintech,10358.0,7.361111111111111,4.0934543348136705
+FIAP,XP Inc.,364.0,faceta,2026-12-30,,FIAP,privada,SP,fintech,10358.0,6.319444444444445,3.5141919289438115
+UNINOVE,XP Inc.,331.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,fintech,10358.0,5.746527777777778,3.195597605715389
+INSPER,XP Inc.,325.0,faceta,2026-12-30,,Insper,privada,SP,fintech,10358.0,5.642361111111111,3.137671365128403
+ESTACIO,XP Inc.,299.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,fintech,10358.0,5.190972222222222,2.886657655918131
+PUCSP,XP Inc.,268.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,fintech,10358.0,4.652777777777778,2.587372079552037
+PUCRS,XP Inc.,200.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,fintech,10358.0,3.4722222222222223,1.9308746862328634
+ANHANGUERA,XP Inc.,166.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,fintech,10358.0,2.8819444444444446,1.6026259895732766
+PUCMINAS,XP Inc.,159.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,fintech,10358.0,2.7604166666666665,1.5350453755551265
+PUCRIO,XP Inc.,144.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,fintech,10358.0,2.5,1.3902297740876617
+UNICAMP,XP Inc.,132.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,fintech,10358.0,2.2916666666666665,1.2743772929136898
+UFABC,XP Inc.,119.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,fintech,10358.0,2.0659722222222223,1.1488704383085537
+UNESP,XP Inc.,107.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,fintech,10358.0,1.8576388888888888,1.0330179571345819
+UFF,XP Inc.,82.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,fintech,10358.0,1.4236111111111112,0.791658621355474
+FEI,XP Inc.,82.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,fintech,10358.0,1.4236111111111112,0.791658621355474
+MAUA,XP Inc.,72.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,fintech,10358.0,1.25,0.6951148870438308
+UFRJ,XP Inc.,69.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,fintech,10358.0,1.1979166666666667,0.6661517667503379
+UNB,XP Inc.,61.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,fintech,10358.0,1.0590277777777777,0.5889167793010234
+UFMG,XP Inc.,59.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,fintech,10358.0,1.0243055555555556,0.5696080324386947
+UERJ,XP Inc.,55.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,fintech,10358.0,0.9548611111111112,0.5309905387140375
+FATEC,XP Inc.,54.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,fintech,10358.0,0.9375,0.5213361652828732
+UFRGS,XP Inc.,51.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,fintech,10358.0,0.8854166666666666,0.49237304498938017
+UNIFESP,XP Inc.,50.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,fintech,10358.0,0.8680555555555556,0.48271867155821585
+UFSC,XP Inc.,46.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,fintech,10358.0,0.7986111111111112,0.4441011778335586
+UTFPR,XP Inc.,39.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,fintech,10358.0,0.6770833333333334,0.3765205638154084
+UFSCAR,XP Inc.,37.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,fintech,10358.0,0.6423611111111112,0.35721181695307974
+UFPR,XP Inc.,32.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,fintech,10358.0,0.5555555555555556,0.30893994979725814
+UFBA,XP Inc.,27.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,fintech,10358.0,0.46875,0.2606680826414366
+UFPE,XP Inc.,25.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,fintech,10358.0,0.4340277777777778,0.24135933577910793
+ITA,XP Inc.,20.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,fintech,10358.0,0.3472222222222222,0.19308746862328635
+UFC,XP Inc.,17.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,fintech,10358.0,0.2951388888888889,0.1641243483297934
+IME,XP Inc.,4.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,fintech,10358.0,0.06944444444444445,0.03861749372465727
+USP,iFood,503.0,faceta,2026-12-30,,Universidade de São Paulo,publica,SP,tech_br,14226.0,9.899626057862626,3.5357795585547587
+ESTACIO,iFood,456.0,faceta,2026-12-30,,Universidade Estácio de Sá,privada,RJ,tech_br,14226.0,8.974611296988781,3.2053985660059046
+FGV,iFood,451.0,faceta,2026-12-30,,Fundação Getulio Vargas,privada,SP,tech_br,14226.0,8.876205471363905,3.170251651904963
+FIAP,iFood,337.0,faceta,2026-12-30,,FIAP,privada,SP,tech_br,14226.0,6.632552647116709,2.3689020104034864
+UNIP,iFood,319.0,faceta,2026-12-30,,Universidade Paulista,privada,SP,tech_br,14226.0,6.278291674867152,2.242373119640096
+PUCRS,iFood,266.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio Grande do Sul,privada,RS,tech_br,14226.0,5.235189923243456,1.869815830170111
+UNICAMP,iFood,256.0,faceta,2026-12-30,,Universidade Estadual de Campinas,publica,SP,tech_br,14226.0,5.038378271993702,1.7995220019682272
+ANHANGUERA,iFood,245.0,faceta,2026-12-30,página de instituição anhanguera-educacional-sa,Anhanguera Educacional,privada,SP,tech_br,14226.0,4.821885455618973,1.722198790946155
+UNINOVE,iFood,239.0,faceta,2026-12-30,,Universidade Nove de Julho,privada,SP,tech_br,14226.0,4.70379846486912,1.6800224940250246
+MACKENZIE,iFood,223.0,faceta,2026-12-30,,Universidade Presbiteriana Mackenzie,privada,SP,tech_br,14226.0,4.388899822869514,1.5675523689020103
+PUCMINAS,iFood,216.0,faceta,2026-12-30,página de instituição pucminas,Pontifícia Universidade Católica de Minas Gerais,privada,MG,tech_br,14226.0,4.251131666994686,1.5183466891606916
+UNESP,iFood,154.0,faceta,2026-12-30,,Universidade Estadual Paulista,publica,SP,tech_br,14226.0,3.0308994292462113,1.0825249543090116
+UFMG,iFood,147.0,faceta,2026-12-30,,Universidade Federal de Minas Gerais,publica,MG,tech_br,14226.0,2.8931312733713836,1.033319274567693
+INSPER,iFood,104.0,faceta,2026-12-30,,Insper,privada,SP,tech_br,14226.0,2.0468411729974414,0.7310558132995923
+PUCSP,iFood,101.0,faceta,2026-12-30,página de instituição puc-sp,Pontifícia Universidade Católica de São Paulo,privada,SP,tech_br,14226.0,1.9877976776225152,0.7099676648390272
+UTFPR,iFood,97.0,faceta,2026-12-30,página de instituição utfpr-oficial,Universidade Tecnológica Federal do Paraná,publica,PR,tech_br,14226.0,1.9090730171226136,0.6818501335582736
+UFF,iFood,92.0,faceta,2026-12-30,,Universidade Federal Fluminense,publica,RJ,tech_br,14226.0,1.8106671914977366,0.6467032194573317
+PUCRIO,iFood,80.0,faceta,2026-12-30,,Pontifícia Universidade Católica do Rio de Janeiro,privada,RJ,tech_br,14226.0,1.5744932099980318,0.562350625615071
+UFABC,iFood,71.0,faceta,2026-12-30,,Universidade Federal do ABC,publica,SP,tech_br,14226.0,1.3973627238732533,0.49908618023337553
+UFRJ,iFood,69.0,faceta,2026-12-30,,Universidade Federal do Rio de Janeiro,publica,RJ,tech_br,14226.0,1.3580003936233025,0.48502741459299875
+UFSC,iFood,67.0,faceta,2026-12-30,,Universidade Federal de Santa Catarina,publica,SC,tech_br,14226.0,1.3186380633733517,0.47096864895262197
+UFPE,iFood,65.0,faceta,2026-12-30,,Universidade Federal de Pernambuco,publica,PE,tech_br,14226.0,1.2792757331234008,0.4569098833122452
+UFBA,iFood,65.0,faceta,2026-12-30,,Universidade Federal da Bahia,publica,BA,tech_br,14226.0,1.2792757331234008,0.4569098833122452
+UNB,iFood,58.0,faceta,2026-12-30,página de instituição universidade-de-bras-lia,Universidade de Brasília,publica,DF,tech_br,14226.0,1.1415075772485732,0.40770420357092646
+UFPR,iFood,54.0,faceta,2026-12-30,,Universidade Federal do Paraná,publica,PR,tech_br,14226.0,1.0627829167486715,0.3795866722901729
+FATEC,iFood,47.0,faceta,2026-12-30,"FATEC-SP, sem página única da rede",Faculdade de Tecnologia do Estado de São Paulo (Fatec),publica,SP,tech_br,14226.0,0.9250147608738437,0.3303809925488542
+FEI,iFood,47.0,faceta,2026-12-30,página de instituição fei-online,Centro Universitário FEI,privada,SP,tech_br,14226.0,0.9250147608738437,0.3303809925488542
+UERJ,iFood,46.0,faceta,2026-12-30,,Universidade do Estado do Rio de Janeiro,publica,RJ,tech_br,14226.0,0.9053335957488683,0.32335160972866583
+UFRGS,iFood,45.0,faceta,2026-12-30,,Universidade Federal do Rio Grande do Sul,publica,RS,tech_br,14226.0,0.885652430623893,0.31632222690847744
+UNIFESP,iFood,40.0,faceta,2026-12-30,,Universidade Federal de São Paulo,publica,SP,tech_br,14226.0,0.7872466049990159,0.2811753128075355
+UFSCAR,iFood,34.0,faceta,2026-12-30,,Universidade Federal de São Carlos,publica,SP,tech_br,14226.0,0.6691596142491636,0.23899901588640518
+UFC,iFood,33.0,faceta,2026-12-30,página de instituição ufcinforma,Universidade Federal do Ceará,publica,CE,tech_br,14226.0,0.6494784491241882,0.2319696330662168
+MAUA,iFood,25.0,faceta,2026-12-30,página de instituição instituto-maua-de-tecnologia,Instituto Mauá de Tecnologia,privada,SP,tech_br,14226.0,0.492029128124385,0.1757345705047097
+ITA,iFood,24.0,faceta,2026-12-30,,Instituto Tecnológico de Aeronáutica,publica,SP,tech_br,14226.0,0.47234796299940957,0.1687051876845213
+IME,iFood,5.0,faceta,2026-12-30,,Instituto Militar de Engenharia,publica,RJ,tech_br,14226.0,0.09840582562487699,0.03514691410094194

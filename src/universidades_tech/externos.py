@@ -80,7 +80,10 @@ def cobertura(empresas: pd.DataFrame, oficiais: pd.DataFrame) -> pd.DataFrame:
     if oficiais.empty:
         return pd.DataFrame()
     x = empresas[["empresa", "categoria", "funcionarios_brasil_linkedin"]].merge(oficiais, on="empresa", how="inner")
+    # Nome histórico mantido para compatibilidade. Não é cobertura quando os
+    # escopos diferem (ex.: LinkedIn Brasil x quadro global ou conglomerado).
     x["cobertura_pct"] = 100 * x["funcionarios_brasil_linkedin"] / x["funcionarios_oficial"]
+    x["razao_linkedin_referencia_pct"] = x["cobertura_pct"]
     return x.reset_index(drop=True)
 
 
@@ -102,7 +105,7 @@ def matriz_completa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame
     g = m.groupby("universidade", as_index=False).agg(profissionais=("ex_alunos_na_empresa", "sum"))
     for cat, sub in m.groupby("categoria"):
         g = g.merge(sub.groupby("universidade", as_index=False)["ex_alunos_na_empresa"].sum().rename(columns={"ex_alunos_na_empresa": f"em_{cat}"}), on="universidade", how="left")
-    g = g.rename(columns={"universidade": "sigla"}).merge(unis[["sigla", "nome", "tipo", "ex_alunos_linkedin"]], on="sigla", how="left")
+    g = g.rename(columns={"universidade": "sigla"}).merge(unis[["sigla", "nome", "tipo", "uf", "ex_alunos_linkedin"]], on="sigla", how="left")
     for col in ("em_big_tech", "em_tech_br", "em_fintech", "em_banco_tradicional"):
         if col not in g:
             g[col] = 0
@@ -110,18 +113,132 @@ def matriz_completa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame
     g["pct_em_bancos"] = 100 * g["em_banco_tradicional"].fillna(0) / g["profissionais"]
     g["por_mil_ex_alunos"] = 1000 * g["profissionais"] / g["ex_alunos_linkedin"]
     if not inep.empty:
-        g = g.merge(inep[["sigla", "formados_areas_alvo_2025"]], on="sigla", how="left")
+        g = g.merge(inep[["sigla", "formados_2025", "formados_areas_alvo_2025"]], on="sigla", how="left")
+        g["pct_formados_areas_alvo"] = 100 * g["formados_areas_alvo_2025"] / g["formados_2025"]
         g["por_100_formados_alvo"] = 100 * g["profissionais"] / g["formados_areas_alvo_2025"]
+        g["por_100_formados_todos"] = 100 * g["profissionais"] / g["formados_2025"]
         # Sem os bancos tradicionais: a pergunta do estudo é big tech e fintech.
         g["tech_fintech_por_100_formados"] = 100 * g["em_tech_e_fintech"] / g["formados_areas_alvo_2025"]
+        g["tech_fintech_por_100_formados_todos"] = 100 * g["em_tech_e_fintech"] / g["formados_2025"]
+        g["ex_alunos_por_formado_ano"] = g["ex_alunos_linkedin"] / g["formados_2025"]
+        # FGV é separada nas leituras ajustadas; outras páginas muito acima da
+        # mediana recebem alerta, sem exclusão silenciosa.
+        g["pagina_nao_comparavel"] = g["sigla"].eq("FGV")
+        g["alerta_pagina"] = g["ex_alunos_por_formado_ano"] >= 65
+        sem_fgv = ~g["pagina_nao_comparavel"]
+        for campo, rank in [
+            ("profissionais", "rank_volume"),
+            ("tech_fintech_por_100_formados", "rank_intensidade_alvo"),
+            ("tech_fintech_por_100_formados_todos", "rank_intensidade_todos"),
+        ]:
+            g[rank] = pd.NA
+            g.loc[sem_fgv, rank] = g.loc[sem_fgv, campo].rank(ascending=False, method="min")
+        g["rank_min_sensibilidade"] = g[["rank_intensidade_alvo", "rank_intensidade_todos"]].min(axis=1)
+        g["rank_max_sensibilidade"] = g[["rank_intensidade_alvo", "rank_intensidade_todos"]].max(axis=1)
     return g.sort_values("profissionais", ascending=False).reset_index(drop=True)
+
+
+def matriz_longa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame) -> pd.DataFrame:
+    """Matriz completa enriquecida para exploradores e downloads."""
+    if matriz.empty:
+        return pd.DataFrame()
+    m = matriz.rename(columns={"universidade": "sigla", "ex_alunos_na_empresa": "profissionais"}).copy()
+    m = m.merge(unis[["sigla", "nome", "tipo", "uf"]], on="sigla", how="left")
+    m = m.merge(emps[["empresa", "categoria", "funcionarios_brasil_linkedin"]], on="empresa", how="left")
+    totais = m.groupby("empresa")["profissionais"].transform("sum")
+    m["pct_das_mencoes_matriz_empresa"] = 100 * m["profissionais"] / totais
+    m["mencoes_por_100_funcionarios_linkedin"] = 100 * m["profissionais"] / m["funcionarios_brasil_linkedin"]
+    return m.sort_values(["empresa", "profissionais"], ascending=[True, False]).reset_index(drop=True)
+
+
+def resumo_matriz(longa: pd.DataFrame) -> dict:
+    """Cobertura, geografia, públicas/privadas e concentração da matriz."""
+    if longa.empty:
+        return {}
+    total = float(longa["profissionais"].sum())
+
+    def fatias(coluna: str) -> list[dict]:
+        x = longa.groupby(coluna, as_index=False)["profissionais"].sum()
+        x["pct_mencoes"] = 100 * x["profissionais"] / total
+        return x.sort_values("profissionais", ascending=False).to_dict("records")
+
+    publicas_categoria = []
+    for cat, g in longa.groupby("categoria"):
+        publicas_categoria.append({
+            "categoria": cat,
+            "profissionais": float(g["profissionais"].sum()),
+            "pct_publica": float(100 * g.loc[g["tipo"] == "publica", "profissionais"].sum() / g["profissionais"].sum()),
+            "pct_privada": float(100 * g.loc[g["tipo"] == "privada", "profissionais"].sum() / g["profissionais"].sum()),
+        })
+    concentracao = []
+    cobertura = []
+    for emp, g in longa.groupby("empresa"):
+        top5 = g.nlargest(5, "profissionais")
+        headcount = float(g["funcionarios_brasil_linkedin"].iloc[0])
+        concentracao.append({
+            "empresa": emp, "categoria": g["categoria"].iloc[0],
+            "top_universidades": ", ".join(top5["sigla"]),
+            "pct_top5_mencoes_matriz": float(100 * top5["profissionais"].sum() / g["profissionais"].sum()),
+            "pct_publica": float(100 * g.loc[g["tipo"] == "publica", "profissionais"].sum() / g["profissionais"].sum()),
+        })
+        cobertura.append({
+            "empresa": emp, "categoria": g["categoria"].iloc[0],
+            "mencoes_35_universidades": float(g["profissionais"].sum()),
+            "funcionarios_brasil_linkedin": headcount,
+            "mencoes_por_100_funcionarios_linkedin": float(100 * g["profissionais"].sum() / headcount),
+        })
+    return {
+        "celulas": int(len(longa)), "universidades": int(longa["sigla"].nunique()),
+        "empresas": int(longa["empresa"].nunique()), "mencoes": total,
+        "zeros_explicitos": int((longa["profissionais"] == 0).sum()),
+        "por_tipo": fatias("tipo"), "por_uf": fatias("uf"), "por_categoria": fatias("categoria"),
+        "publicas_por_categoria": publicas_categoria,
+        "concentracao": sorted(concentracao, key=lambda x: -x["pct_top5_mencoes_matriz"]),
+        "cobertura_matriz": sorted(cobertura, key=lambda x: x["mencoes_por_100_funcionarios_linkedin"]),
+    }
+
+
+def reconciliacao(base: pd.DataFrame, longa: pd.DataFrame) -> pd.DataFrame:
+    """Compara os pares da 1ª coleta (top 5) com os mesmos pares na matriz."""
+    if base.empty or longa.empty:
+        return pd.DataFrame()
+    antiga = base[~base["sigla"].str.startswith("OUTRA")][["empresa", "sigla", "funcionarios_formados"]]
+    nova = longa[["empresa", "sigla", "profissionais"]]
+    x = antiga.merge(nova, on=["empresa", "sigla"], how="inner")
+    x = x.rename(columns={"funcionarios_formados": "primeira_coleta", "profissionais": "matriz_completa"})
+    x["diferenca_matriz_menos_primeira"] = x["matriz_completa"] - x["primeira_coleta"]
+    return x.sort_values("diferenca_matriz_menos_primeira", key=lambda s: s.abs(), ascending=False).reset_index(drop=True)
+
+
+def contra_ruf_matriz(matriz: pd.DataFrame, ruf: pd.DataFrame) -> dict:
+    """RUF contra três leituras da matriz completa, sem reutilizar o top 5."""
+    if matriz.empty or ruf.empty:
+        return {"tabela": pd.DataFrame(), "spearman": {}, "n": 0}
+    campos = {
+        "por_mil_ex_alunos": "por_mil_ex_alunos",
+        "por_100_formados_alvo": "por_100_formados_alvo",
+        "sem_bancos_por_100_formados_alvo": "tech_fintech_por_100_formados",
+    }
+    x = matriz.merge(ruf[["sigla", "ruf_mercado_posicao"]], on="sigla", how="inner")
+    spearman = {}
+    for nome, campo in campos.items():
+        rho = x[campo].rank(ascending=False).corr(x["ruf_mercado_posicao"].rank(ascending=True))
+        spearman[nome] = round(float(rho), 2)
+    x["rank_estudo"] = x["tech_fintech_por_100_formados"].rank(ascending=False, method="min")
+    x["rank_ruf_mercado"] = x["ruf_mercado_posicao"].rank(ascending=True, method="min")
+    x["diferenca"] = x["rank_ruf_mercado"] - x["rank_estudo"]
+    cols = ["sigla", "nome", "tipo", "profissionais", "em_tech_e_fintech", "por_mil_ex_alunos",
+            "por_100_formados_alvo", "tech_fintech_por_100_formados", "rank_estudo",
+            "rank_ruf_mercado", "diferenca"]
+    return {"tabela": x[cols].sort_values("rank_estudo").reset_index(drop=True),
+            "spearman": spearman, "n": int(len(x))}
 
 
 # Agrupa os itens do LinkedIn ("O que estudaram") em grandes áreas.
 AREAS_ESTUDO = {
-    "tecnologia": ["computer", "information technology", "computational", "software", "data science", "information systems", "informática", "sistemas de informação", "ciência da computação"],
+    "tecnologia": ["artificial intelligence", "inteligência artificial", "computer science", "information technology", "computational", "software", "data science", "information systems", "informatics", "informática", "sistemas de informação", "ciência da computação"],
     "engenharia": ["engineering", "engenharia"],
-    "negocios": ["business", "administration", "management", "accounting", "finance", "marketing", "economics", "commerce", "logistics", "leadership", "human resources", "administração", "economia", "contabilidade"],
+    "negocios": ["banking", "financial support services", "investments", "securities", "business", "administration", "management", "accounting", "finance", "marketing", "economics", "commerce", "logistics", "leadership", "human resources", "administração", "economia", "contabilidade"],
     "direito": ["law", "direito"],
 }
 FUNCOES_TECNICAS = {"Engenharia", "Tecnologia da informação", "Engineering", "Information Technology"}
@@ -129,9 +246,9 @@ FUNCOES_TECNICAS = {"Engenharia", "Tecnologia da informação", "Engineering", "
 
 def area_estudo(item: str) -> str:
     i = str(item).lower()
-    if any(k in i for k in AREAS_ESTUDO["tecnologia"]):
-        return "tecnologia"
-    for area in ("engenharia", "direito", "negocios"):
+    # "Computer Engineering" é engenharia; sem esta ordem a fatia de
+    # engenharia ficava artificialmente perto de zero.
+    for area in ("engenharia", "tecnologia", "direito", "negocios"):
         if any(k in i for k in AREAS_ESTUDO[area]):
             return area
     return "outras"
@@ -148,14 +265,45 @@ def perfil_empresas(facetas: pd.DataFrame, emps: pd.DataFrame) -> pd.DataFrame:
     f = facetas.dropna(subset=["total"]).copy()
     est = f[f["faceta"] == "o_que_estudaram"].copy()
     est["area"] = est["item"].map(area_estudo)
-    a = est.pivot_table(index="empresa", columns="area", values="total", aggfunc="sum", fill_value=0)
-    a = 100 * a.div(a.sum(axis=1), axis=0)
+    contagens = est.pivot_table(index="empresa", columns="area", values="total", aggfunc="sum", fill_value=0)
+    for area in ("tecnologia", "engenharia", "negocios", "direito", "outras"):
+        if area not in contagens:
+            contagens[area] = 0
+    denominador_estudo = contagens.sum(axis=1).rename("denominador_15_itens_estudaram")
+    a = 100 * contagens.div(denominador_estudo, axis=0)
     a.columns = [f"pct_estudou_{c}" for c in a.columns]
+    contagens.columns = [f"n_estudou_{c}" for c in contagens.columns]
+    a = a.join(contagens).join(denominador_estudo)
     fz = f[f["faceta"] == "o_que_fazem"].copy()
     fz["tecnica"] = fz["item"].isin(FUNCOES_TECNICAS)
-    t = fz.groupby("empresa").apply(lambda g: 100 * g.loc[g["tecnica"], "total"].sum() / g["total"].sum(), include_groups=False).rename("pct_funcao_tecnica")
+    funcao = pd.DataFrame({
+        "n_funcao_tecnica": fz.loc[fz["tecnica"]].groupby("empresa")["total"].sum(),
+        "denominador_15_itens_fazem": fz.groupby("empresa")["total"].sum(),
+    }).fillna({"n_funcao_tecnica": 0})
+    funcao["pct_funcao_tecnica"] = 100 * funcao["n_funcao_tecnica"] / funcao["denominador_15_itens_fazem"]
+    t = funcao
     top_est = est.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("curso_mais_comum")
     top_fz = fz.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("funcao_mais_comum")
     out = emps[["empresa", "categoria"]].merge(a, left_on="empresa", right_index=True, how="inner")
     out = out.merge(t, left_on="empresa", right_index=True, how="left").merge(top_est, left_on="empresa", right_index=True, how="left").merge(top_fz, left_on="empresa", right_index=True, how="left")
+    # Contexto para não ler o índice dos 15 itens como fatia do quadro.
+    out = out.merge(emps[["empresa", "funcionarios_brasil_linkedin"]], on="empresa", how="left")
+    out["denominador_estudaram_por_100_funcionarios"] = 100 * out["denominador_15_itens_estudaram"] / out["funcionarios_brasil_linkedin"]
+    out["denominador_fazem_por_100_funcionarios"] = 100 * out["denominador_15_itens_fazem"] / out["funcionarios_brasil_linkedin"]
     return out.sort_values("pct_funcao_tecnica", ascending=False).reset_index(drop=True)
+
+
+def perfil_categorias_ponderado(perfil: pd.DataFrame) -> pd.DataFrame:
+    """Índices de categoria ponderados pelos denominadores, não média simples."""
+    if perfil.empty:
+        return pd.DataFrame()
+    linhas = []
+    for cat, g in perfil.groupby("categoria"):
+        linha = {"categoria": cat, "empresas": int(len(g))}
+        for area in ("tecnologia", "engenharia", "negocios", "direito", "outras"):
+            linha[f"pct_estudou_{area}"] = 100 * g[f"n_estudou_{area}"].sum() / g["denominador_15_itens_estudaram"].sum()
+        linha["pct_funcao_tecnica"] = 100 * g["n_funcao_tecnica"].sum() / g["denominador_15_itens_fazem"].sum()
+        linha["denominador_15_itens_estudaram"] = float(g["denominador_15_itens_estudaram"].sum())
+        linha["denominador_15_itens_fazem"] = float(g["denominador_15_itens_fazem"].sum())
+        linhas.append(linha)
+    return pd.DataFrame(linhas)

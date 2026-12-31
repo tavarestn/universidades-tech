@@ -5,6 +5,7 @@ Uso: python scripts/build.py [--data data] [--out docs/data]
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 from datetime import date
 from pathlib import Path
@@ -49,7 +50,8 @@ def main():
 
     dados = load(a.data)
     b = metrics.base(dados)
-    resultado = {"gerado_em": date.today().isoformat(), "linhas_coletadas": int(b["funcionarios_formados"].notna().sum())}
+    resultado = {"gerado_em": date.today().isoformat(), "linhas_coletadas": int(b["funcionarios_formados"].notna().sum()),
+                 "coleta_principal": "matriz_completa_35x28", "coleta_historica": "top5_por_empresa"}
 
     if resultado["linhas_coletadas"] == 0:
         resultado["status"] = "aguardando_coleta"
@@ -75,28 +77,64 @@ def main():
     ruf = externos.contra_ruf(geral, ext["ruf"])
     cob = externos.cobertura(dados["empresas"], ext["oficiais"])
     mat = externos.matriz_completa(ext["matriz"], dados["universidades"], dados["empresas"], ext["inep"])
+    longa = externos.matriz_longa(ext["matriz"], dados["universidades"], dados["empresas"])
+    resumo = externos.resumo_matriz(longa)
+    recon = externos.reconciliacao(b, longa)
+    ruf_matriz = externos.contra_ruf_matriz(mat, ext["ruf"])
     perf = externos.perfil_empresas(ext["facetas"], dados["empresas"])
-    perf_cat = perf.groupby("categoria")[[c for c in perf.columns if c.startswith("pct_")]].mean().reset_index() if not perf.empty else perf
+    perf_cat = externos.perfil_categorias_ponderado(perf)
+    datas = {}
+    coleta_raw = Path(a.data) / "coleta.csv"
+    if coleta_raw.exists():
+        with coleta_raw.open(encoding="utf-8") as fh:
+            valores = [r["data_coleta"] for r in csv.DictReader(fh) if r.get("data_coleta")]
+        if valores:
+            datas["primeira_coleta"] = {"inicio": min(valores), "fim": max(valores)}
+    for nome, df, coluna in [
+        ("matriz", ext["matriz"], "data_coleta"),
+        ("facetas", ext["facetas"], "data_coleta"),
+        ("universidades", dados["universidades"], "data_coleta"),
+        ("empresas", dados["empresas"], "data_coleta"),
+    ]:
+        if coluna in df and df[coluna].notna().any():
+            datas[nome] = {"inicio": str(df[coluna].min()), "fim": str(df[coluna].max())}
+    resultado["datas_coleta"] = datas
     resultado["externos"] = {
         "inflacao_linkedin": _records(inf),
         "por_formado": _records(pf),
+        # Histórico: RUF calculado só com o top 5. A leitura atual é ruf_matriz.
         "ruf": {"tabela": _records(ruf["tabela"]), "spearman": ruf["spearman"], "n": ruf["n"]},
+        "ruf_matriz": {"tabela": _records(ruf_matriz["tabela"]), "spearman": ruf_matriz["spearman"], "n": ruf_matriz["n"]},
         "cobertura": _records(cob),
         "matriz": _records(mat),
+        "matriz_longa": _records(longa),
+        "resumo_matriz": resumo,
+        "reconciliacao": {
+            "pares_comparados": int(len(recon)),
+            "pares_diferentes": int((recon["diferenca_matriz_menos_primeira"] != 0).sum()) if not recon.empty else 0,
+            "maiores_diferencas": _records(recon.head(10)),
+        },
         "matriz_status": "ok" if not mat.empty else "aguardando_coleta",
         "perfil_empresas": _records(perf),
         "perfil_categorias": _records(perf_cat),
     }
     (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
-    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]), ("cobertura_linkedin", cob), ("ranking_matriz", mat), ("perfil_empresas", perf)]:
+    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]),
+                     ("contra_ruf_matriz", ruf_matriz["tabela"]), ("cobertura_linkedin", cob),
+                     ("ranking_matriz", mat), ("matriz_universidade_empresa", longa),
+                     ("reconciliacao_coletas", recon), ("perfil_empresas", perf),
+                     ("perfil_categorias_ponderado", perf_cat), ("facetas_empresas", ext["facetas"])]:
         if not df.empty:
             df.to_csv(out / f"{nome}.csv", index=False)
 
     geral.to_csv(out / "ranking_geral.csv", index=False)
     metrics.concentracao(b).to_csv(out / "concentracao.csv", index=False)
-    grafico_ranking(geral, "profissionais", "Profissionais em big techs, fintechs e bancos (total)", out / "ranking_bruto.png")
-    grafico_ranking(geral, "por_mil_ex_alunos", "A cada mil ex-alunos no LinkedIn, quantos estão nessas empresas", out / "ranking_ajustado.png")
-    print(f"OK: {resultado['linhas_coletadas']} linhas, {len(geral)} universidades no ranking.")
+    # Gráficos de compartilhamento usam a matriz completa. O ajustado exclui
+    # bancos tradicionais e separa a FGV, como a história principal.
+    grafico_ranking(mat, "profissionais", "Matriz completa: profissionais nas 28 empresas (volume)", out / "ranking_bruto.png")
+    ajustado = mat[~mat["pagina_nao_comparavel"]] if "pagina_nao_comparavel" in mat else mat
+    grafico_ranking(ajustado, "tech_fintech_por_100_formados", "Sem bancos: profissionais por 100 formados/ano nas áreas-alvo (FGV separada)", out / "ranking_ajustado.png")
+    print(f"OK: matriz {len(longa)} células, {len(mat)} universidades; histórico top 5 com {resultado['linhas_coletadas']} linhas.")
 
 
 if __name__ == "__main__":

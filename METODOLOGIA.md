@@ -58,15 +58,29 @@ Para cada universidade da lista:
 - **Funcionários oficiais.** Bradesco e Santander Brasil em 31/12/2025, pelos balanços do 4T25; Nubank em 31/12/2025, pelo 20-F, que é global (Brasil, México e Colômbia). Há um ano de diferença para a coleta do LinkedIn.
 - **QS.** O site do QS bloqueia acesso automatizado (HTTP 403). Não contornamos o bloqueio.
 
-## Segunda coleta (em andamento)
+## Matriz completa, base principal
 
-`data/matriz_universidade_empresa.csv` tem uma linha para cada universidade e cada empresa (980). Na aba Ex-alunos de cada universidade, com o filtro Brasil, a empresa é adicionada em "Onde trabalham" e o total é anotado (`metodo = faceta`). Quando isso não é possível, usamos a busca por nome (`metodo = busca`), que também conta ex-funcionários. Uma universidade só entra no ranking da matriz quando todas as 28 empresas estão preenchidas. `data/facetas_empresas.csv` guarda os quadros "O que estudaram" e "O que fazem" de cada empresa.
+`data/matriz_universidade_empresa.csv` tem uma linha para cada universidade e cada empresa: 35 x 28 = 980 células, coletadas em 2026-12-30. Na aba Ex-alunos de cada universidade, com o filtro Brasil, a empresa é adicionada em "Onde trabalham" e o total é anotado (`metodo = faceta`). Quando isso não é possível, usamos a busca por nome (`metodo = busca`), que também pode contar ex-funcionários. Há 20 zeros explícitos. A soma é 166.627 menções, não pessoas únicas.
+
+`data/facetas_empresas.csv` guarda os quadros "O que estudaram" e "O que fazem" de cada empresa: 28 empresas x 2 quadros x 15 itens = 840 linhas, coletadas em 2026-12-30 e 2026-12-31. Percentuais de facetas são índices entre os 15 itens exibidos. O denominador não é o quadro inteiro, uma pessoa pode aparecer em mais de um item e médias de categoria são ponderadas pelos denominadores.
+
+A primeira coleta top 5 é auditoria histórica. Nos 118 pares comparáveis entre as coletas, 38 valores mudaram. As maiores diferenças estão nos bancos e são compatíveis com datas diferentes e divergências internas do LinkedIn. A reconciliação completa é publicada em `docs/data/reconciliacao_coletas.csv`.
+
+## Leitura principal
+
+- **Volume:** menções nas 28 empresas.
+- **Intensidade:** sem bancos tradicionais, estoque de profissionais dividido pelo fluxo anual de formados do INEP. Publicamos áreas-alvo e todos os formados como análise de sensibilidade.
+- **Destino:** parte das menções de cada universidade em Itaú, Bradesco e Santander Brasil.
+- **FGV:** separada nas leituras ajustadas por regra explícita, com botão para incluir. Outras páginas com pelo menos 65 ex-alunos por formado anual recebem alerta.
+- **RUF:** correlações atuais usam a matriz completa e 26 universidades. O Spearman antigo do top 5 é histórico.
+- **Referências oficiais:** razão entre LinkedIn Brasil e número público só é cobertura quando escopo e data coincidem.
 
 ## Limites
 
 - Mostra onde os ex-alunos trabalham hoje, não quem foi contratado nem quando.
 - Só conta quem tem LinkedIn e preencheu a formação.
-- O LinkedIn mostra só as escolas mais frequentes em cada empresa, então universidades menores tendem a ficar sem dado.
+- A matriz cobre só as 35 universidades selecionadas. Instituições fora da lista podem ter pipelines fortes e a lista tem viés paulista.
+- Fatec representa a Fatec São Paulo, Estácio e Anhanguera somam redes, FGV soma escolas e cursos, e Mackenzie usa uma instituição.
 - Uma pessoa com duas formações conta para as duas.
 - Os números do LinkedIn são aproximados e mudam com o tempo. Toda linha tem data de coleta.
 

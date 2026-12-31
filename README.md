@@ -2,97 +2,95 @@
 
 # Where Brazil's big tech, fintech and bank talent studied
 
-An open study of **which universities show up most among the workforce of 28 companies in Brazil** (big techs, Brazilian tech companies, fintechs and traditional banks), with raw rankings and rankings **adjusted for each university's size**. Aggregated public LinkedIn totals only. **No names, no profiles.**
+An open study built on a **complete matrix of 35 universities by 28 companies**: every university was counted at every company, with no top-5 cut. That is 980 cells and 166,627 aggregate LinkedIn mentions, Brazil filter, with no names or profiles.
+
+> **Main base:** complete matrix collected on 2026-12-30. The first collection, limited to each company's top 5, is kept as a historical audit and does not feed the main results.
 
 🇧🇷 **Português:** [README.pt-BR.md](README.pt-BR.md)
 
-📊 **Interactive page (EN/PT, explore by company or by university):** https://tavarestn.github.io/universidades-tech/
+📊 **Interactive page EN/PT:** https://tavarestn.github.io/universidades-tech/
 
-> **Read this first:** LinkedIn only shows totals for the **top 5 institutions** of each company. This study therefore shows each company's **top 5**, not the full ranking. A university outside a company's top 5 is **no data**, never zero. Collected on 2026-12-29.
+## Three questions, three elites
 
-## The question
+1. **Volume:** who appears most across the 28 companies? FGV 21,048, Estácio 17,852, then Unip, Uninove, Anhanguera, Mackenzie and USP 10,440.
+2. **Intensity:** without traditional banks and with FGV shown separately, who appears most per 100 yearly target-field graduates in INEP? Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214, ITA 177, FEI 158, Mauá 155, Unicamp 146, Mackenzie 135, FIAP 128 and USP 126, in 11th.
+3. **Destination:** UFABC has 67.1% of its mentions at traditional banks, Mackenzie 60.2% and FEI 59.6%. At the other end, IME has 12.0%, UFMG 14.9% and PUC-Rio 16.5%.
 
-Everyone "knows" USP and Unicamp dominate big tech. But USP also graduates far more people than most others. So the interesting question is twofold:
+## What the complete matrix corrects
 
-1. **In absolute numbers**, where do most people come from?
-2. **Proportionally**, out of every 1,000 alumni of a university, how many are at these companies?
+- Public universities account for **32.1%** of big-tech mentions, **27.8%** of fintech mentions, **24.0%** of Brazilian-tech mentions and **18.2%** of traditional-bank mentions. The old top 5 showed 17.4%, 14.9%, 6.6% and 0%.
+- Unicamp has 3,709 mentions and ITA has 389. They were not absent; they were outside the cut.
+- 18 of the 35 universities are in São Paulo state and hold 71.8% of mentions. List selection, company location and institutional strength are intertwined.
+- Mentions to the 35 range from 14.3 per 100 LinkedIn employees at Hotmart to 80.9 at Salesforce. A share inside the matrix is not a share of the whole workforce.
+- Banco Inter is the most concentrated company among the 35: five universities hold 81.3% of its matrix mentions.
 
-It also compares **public vs. private** universities and measures **how much each company relies on a few institutions**.
+## Sensitivity and comparability
 
-## A few findings (first collection)
+Intensity divides a stock of professionals from many generations by one year of graduates. It is not the share of a class employed. We therefore publish two denominators: target fields and all graduates. Without banks, the top changes from Insper, PUCRS, PUC-Rio, PUC-SP and ITA to Insper 275, ITA 177, FEI 158, PUCRS 141 and Mauá 137.
 
-- FGV is in the top 5 of **26 of 28 companies**. USP is in 12.
-- 16 of the 35 listed universities, including **Unicamp and ITA**, did not make any company's top 5 (that is "no data", not "zero").
-- Adjusting for size moves **Mackenzie** and **FIAP** up sharply; Estácio and Unip lead raw counts mostly because they are huge.
-- 11 of 28 companies have **no public university** in their top 5.
+FGV is separate in adjusted readings because its page counts MBAs, short courses and several schools: 447 LinkedIn alumni per yearly graduate. ITA 105, PUCRS 99, FEI 89, Insper 73 and PUC-Rio 71 carry a warning, with no silent exclusion. The median across the 35 is about 31.
 
-All numbers are recomputed from `data/` on every push; see the page for the live version.
+## External sources
 
-## Checked against official sources
-
-| Source | What we use | File |
+| Source | Use | File |
 |---|---|---|
-| INEP, Higher Education Census 2025 (microdata) | Undergraduate graduates per university in 2025, overall and in business, computing, engineering and natural sciences; share from distance learning | `data/inep_formados_2025.csv` (rebuilt by `scripts/inep_formados.py`) |
-| RUF 2026, Folha de S.Paulo | Overall rank and the **Market** indicator, built from Datafolha surveys of employers | `data/ruf_2026.csv` |
-| Company reports | Official headcount, to measure how much of each company LinkedIn covers | `data/funcionarios_oficiais.csv` |
+| INEP Higher Education Census 2025 | Total and target-field graduates | `data/inep_formados_2025.csv` |
+| RUF 2026 Market indicator | Employer-stated preference against the matrix | `data/ruf_2026.csv` |
+| Public company numbers | LinkedIn Brazil ratio to a reference, with scope and date | `data/funcionarios_oficiais.csv` |
+| LinkedIn facets | Index of the 15 displayed “What they studied” and “What they do” items | `data/facetas_empresas.csv` |
 
-What this shows (first collection):
+With the complete matrix, Spearman correlation between RUF Market and presence is -0.07 per 1,000 alumni, 0.13 per 100 target-field graduates and 0.19 without banks, across 26 universities. The old 0.34 came from the top 5 and should not be used as the current result.
 
-- **FGV's LinkedIn page is inflated.** It lists 447 alumni for every undergraduate FGV graduated in 2025; most universities sit between 20 and 50. The page mixes MBAs, short courses and several schools, so FGV's lead in the LinkedIn rankings should not be read as an undergraduate effect.
-- **With an official yardstick** (professionals per 100 graduates per year in the target fields), Mackenzie, Unip, Insper and USP lead.
-- **Employers' stated preferences and observed presence only partly agree:** Spearman 0.34 between the RUF Market rank and this study's rank (15 universities).
-- **LinkedIn coverage varies a lot by company:** about 98% of Nubank's official headcount, 108% of Bradesco's and 58% of Santander Brasil's. Compare shares within a company, not across companies.
-- **2nd collection, full count (all 35 universities, 980 rows)**: every university counted at every company, without the top-5 cut. ITA, IME and Unicamp now have data (389, 100 and 3,709 professionals). USP's total triples (10,440 against 3,569 in the top-5 view). Per 100 graduates per year in the target fields (INEP), Insper leads (699), then PUCRS (580), PUC-SP (425), FEI (392), Mackenzie (338), Mauá (294), PUC-Rio and FIAP (275), ITA (259), Unicamp (237) and USP (224).
-- **Without the traditional banks** (big tech, Brazilian tech and fintech only, per 100 graduates a year): Insper (369), PUCRS (273), PUC-Rio (229), PUC-SP (214) and ITA (177) lead. PUC-Rio jumps because only 17% of its people at these companies are in banks; at UFABC, Mackenzie and FEI it is 60% or more.
-- **Big techs in Brazil are not mostly engineers.** Across the "What they do" box, engineering and IT roles average 31% at big techs, 29% at Brazilian techs, 27% at fintechs and 12% at traditional banks. VTEX (64%), SAP (47%) and Microsoft (44%) are the most technical; Amazon and Meta in Brazil sit at 10%. Nubank is the most technical fintech (37%).
+Facet percentages use the sum of the 15 displayed items, not all employees. Category averages are denominator-weighted: technical function is 29.6% at big techs, 26.1% at fintechs, 22.2% at Brazilian techs and 13.5% at traditional banks, always as an index among displayed items.
 
-QS employer reputation was also considered, but QS blocks automated access, so it is not included.
+## Scope and ethics
 
-## Scope
+- **35 universities:** public, elite private and large private institutions.
+- **28 companies:** big techs, Brazilian techs, fintechs and traditional banks as a control group.
+- Aggregate totals from public LinkedIn pages only, Brazil filter. No names or profiles were collected.
+- Mentions are not unique people. Two degrees can count twice.
+- Institutions outside the list can have strong pipelines. In the first collection, Unisinos had 1,114 people at SAP, Una had 473 at Banco Inter and PUCPR had 101 at EBANX.
 
-- **35 universities**: federal, state, institutes (ITA, IME), Fatec, elite private (Insper, FGV) and large private ones (Unip, Uninove) for comparison.
-- **28 companies** in four groups: big techs, Brazilian techs, fintechs, and traditional banks as a control group.
+Full methodology: [METHODOLOGY.md](METHODOLOGY.md) and [METODOLOGIA.md](METODOLOGIA.md). Data dictionary: [docs/data/dicionario_dados.md](docs/data/dicionario_dados.md).
 
-## Data and ethics
+## Main downloads
 
-Aggregated totals from public LinkedIn pages (company *People* tab and university *Alumni* tab), always filtered to people living in Brazil. **No names or profiles collected**, collected manually with no bots. Details and limits in [METHODOLOGY.md](METHODOLOGY.md) (English) and [METODOLOGIA.md](METODOLOGIA.md) (Portuguese).
+- [Complete matrix](docs/data/matriz_universidade_empresa.csv)
+- [Facets](docs/data/facetas_empresas.csv)
+- [Matrix ranking](docs/data/ranking_matriz.csv)
+- [Collection reconciliation](docs/data/reconciliacao_coletas.csv)
+- [Page JSON](docs/data/resultados.json)
 
 ## Run it
 
 ```bash
 pip install -e ".[dev]"
-pytest -q                  # tests (synthetic fixtures + real-data checks)
-python scripts/build.py    # writes docs/data/ (JSON, CSVs, charts)
+pytest -q
+python scripts/build.py
 ```
 
-On every push to `main`, GitHub Actions runs the tests, rebuilds results and updates the page.
+On every push to `main`, GitHub Actions runs tests, rebuilds results and updates `docs/data`.
 
 ## Layout
 
+```text
+data/
+  matriz_universidade_empresa.csv  980 cells, main base
+  facetas_empresas.csv             840 rows, 15 items per box
+  universidades.csv                35 universities
+  empresas.csv                     28 companies
+  coleta.csv                       first top-5 collection, historical audit
+  inep_formados_2025.csv           official denominators
+  ruf_2026.csv                     RUF Market
+  funcionarios_oficiais.csv        public references with scope and date
+src/universidades_tech/            loading, metrics and external comparisons
+scripts/build.py                   published JSON, CSVs and charts
+docs/                              GitHub Pages site and downloads
+tests/                             fixtures and real-data validation
 ```
-data/                    inputs (CSV)
-  universidades.csv      35 universities, type, state, LinkedIn alumni total
-  empresas.csv           28 companies, category, LinkedIn Brazil headcount
-  coleta.csv             company x institution x professionals (top 5 per company)
-  aliases.csv            LinkedIn names -> university code
-  nao_universidades.csv  institutions LinkedIn lists that are not universities (e.g. ANBIMA)
-src/universidades_tech/  loading, validation, metrics
-scripts/build.py         builds results and charts
-docs/                    interactive page (GitHub Pages)
-tests/                   tests
-```
 
-## Limits
+## License and citation
 
-- Shows where alumni **work today**, not hiring or timing.
-- Only people with a LinkedIn profile and education filled in.
-- "No data" is never zero. A person with two degrees counts for both.
-- University size is measured only via LinkedIn alumni totals (which may include current students).
-- The per-1,000 rate sums only the companies where a university made the top 5, so it is a floor, not an exact rate.
-- Public/private for institutions outside the 35-university list is our own classification (`data/outras_instituicoes.csv`).
+MIT code. CC BY 4.0 data. See [CITATION.cff](CITATION.cff). Errors and suggestions: [issues](https://github.com/tavarestn/universidades-tech/issues).
 
-## Cite and contribute
-
-Data CC BY 4.0, code MIT. See [CITATION.cff](CITATION.cff). Found an error or want a university added? Open an [issue](https://github.com/tavarestn/universidades-tech/issues).
-
-**Topics:** universities, big tech, fintech, banks, LinkedIn, open data, Brazil, labor market, education, FGV, USP.
+Made by [Antonio Tavares](https://www.linkedin.com/in/antonio-tavares-7951061b2), Database undergraduate at Universidade Presbiteriana Mackenzie.

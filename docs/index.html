@@ -4,401 +4,284 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>De onde vêm os profissionais das big techs, fintechs e bancos no Brasil | Where Brazil's tech and finance talent studied</title>
-<meta name="description" content="Estudo aberto com dados públicos do LinkedIn: quais universidades mais aparecem em big techs, fintechs e bancos no Brasil. Open study: which universities show up most at big tech, fintechs and banks in Brazil.">
-<meta name="keywords" content="universidades, big techs, fintechs, bancos, LinkedIn, Brasil, FGV, USP, dados abertos, open data, universities, Brazil, tech talent, education">
+<meta name="description" content="Matriz completa de 35 universidades por 28 empresas no Brasil, com volume, intensidade, destino, metodologia e dados abertos. Full 35 by 28 university-company matrix for Brazil.">
 <meta property="og:title" content="De onde vêm os profissionais das big techs e fintechs no Brasil">
-<meta property="og:description" content="Dados abertos, ranking bruto e ajustado pelo tamanho, explorador interativo. PT / EN.">
+<meta property="og:description" content="Matriz completa 35 x 28: volume, intensidade, destino e limites, sem o corte do top 5. PT / EN.">
 <meta property="og:image" content="https://tavarestn.github.io/universidades-tech/data/ranking_ajustado.png">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Dataset","name":"Universities behind Brazil's big tech, fintech and bank workforce (LinkedIn aggregates)","alternateName":"De onde vêm os profissionais das big techs, fintechs e bancos no Brasil","description":"Aggregated public LinkedIn totals: top 5 education institutions per company (28 companies) and alumni totals for 35 universities in Brazil. No personal data.","url":"https://tavarestn.github.io/universidades-tech/","creator":{"@type":"Person","name":"Antonio Tavares"},"license":"https://creativecommons.org/licenses/by/4.0/","inLanguage":["pt-BR","en"],"keywords":["universities","big tech","fintech","banks","Brazil","LinkedIn","open data"]}
+{"@context":"https://schema.org","@type":"Dataset","name":"Universities behind Brazil's big tech, fintech and bank workforce (LinkedIn aggregates)","alternateName":"De onde vêm os profissionais das big techs, fintechs e bancos no Brasil","description":"Complete aggregated public LinkedIn matrix: 35 universities counted at each of 28 companies in Brazil, plus company study and function facets. No personal data.","url":"https://tavarestn.github.io/universidades-tech/","creator":{"@type":"Person","name":"Antonio Tavares"},"license":"https://creativecommons.org/licenses/by/4.0/","inLanguage":["pt-BR","en"],"keywords":["universities","big tech","fintech","banks","Brazil","LinkedIn","open data"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#0D2619; --card:#123222; --line:#1f4a33; --lime:#C5F03A; --txt:#E8F1EA; --mut:#9DB3A4; --warn:#F0B83A; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.55 Montserrat, system-ui, sans-serif; }
-  main { max-width:920px; margin:0 auto; padding:28px 18px 80px; }
-  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:13px; }
-  .lang button { background:transparent; color:var(--txt); border:1px solid var(--line); padding:5px 12px; font:inherit; font-size:12px; cursor:pointer; }
-  .lang button:first-child { border-radius:999px 0 0 999px; } .lang button:last-child { border-radius:0 999px 999px 0; }
-  .lang button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
-  h1 { font-size:clamp(26px,5vw,40px); line-height:1.1; margin:22px 0 12px; font-weight:800; }
-  h1 em { color:var(--lime); font-style:normal; }
-  h2 { font-size:19px; margin:44px 0 6px; }
-  p.sub { color:var(--mut); margin:0 0 12px; font-size:13.5px; max-width:680px; }
-  p.lead { color:var(--mut); max-width:680px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:14px 0; }
-  .warn { border-left:4px solid var(--warn); font-size:13.5px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; }
-  .fact { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
-  .fact b.big { display:block; font-size:30px; color:var(--lime); font-weight:800; line-height:1.1; margin-bottom:6px; }
-  .fact span { font-size:13.5px; color:var(--txt); }
-  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
-  .tabs button { background:transparent; color:var(--txt); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
-  .tabs button.bad { background:#6b2b2b; border-color:#b04a4a; }
-  .chipbtn { background:var(--lime); color:var(--bg); border:0; border-radius:999px; padding:8px 18px; font:inherit; font-weight:600; cursor:pointer; }
-  .tabs button.on { background:var(--lime); color:var(--bg); border-color:var(--lime); font-weight:600; }
-  select { background:var(--bg); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; font-size:14px; width:100%; max-width:420px; }
-  .row { display:grid; grid-template-columns:120px 1fr 78px; align-items:center; gap:10px; margin:6px 0; font-size:13px; }
-  .bar { height:16px; border-radius:4px; background:var(--lime); min-width:2px; }
-  .bar.priv { background:var(--mut); } .bar.out { background:transparent; border:1px dashed var(--mut); }
-  .num { text-align:right; font-variant-numeric:tabular-nums; }
-  table { width:100%; border-collapse:collapse; font-size:13px; }
-  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { color:var(--mut); font-weight:600; }
-  .tw { overflow-x:auto; }
-  .legend { font-size:12px; color:var(--mut); margin-top:8px; }
-  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 12px; vertical-align:middle; font-style:normal; }
-  .legend i:first-child { margin-left:0; }
-  svg text { fill:var(--mut); font:11px Montserrat,sans-serif; }
-  #tip { position:fixed; pointer-events:none; background:#06150d; border:1px solid var(--lime); border-radius:8px; padding:6px 10px; font-size:12px; display:none; z-index:5; }
-  details { margin:8px 0; } summary { cursor:pointer; font-weight:600; }
-  ul.lim li { margin:6px 0; color:var(--mut); }
-  a { color:var(--lime); }
-  h3 { font-size:15px; margin:22px 0 4px; }
-  footer { margin-top:48px; font-size:12px; color:var(--mut); }
-  .chip { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:11.5px; margin:2px 4px 2px 0; color:var(--mut); }
+:root{--bg:#0D2619;--card:#123222;--line:#1f4a33;--lime:#C5F03A;--txt:#E8F1EA;--mut:#9DB3A4;--warn:#F0B83A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 Montserrat,system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 18px 80px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}
+.lang button{background:transparent;color:var(--txt);border:1px solid var(--line);padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}
+.lang button.on,.tabs button.on,.chipbtn{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:600}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.1;margin:22px 0 12px;font-weight:800}h1 em{color:var(--lime);font-style:normal}
+h2{font-size:20px;margin:46px 0 6px}h3{font-size:15px;margin:24px 0 4px}p.sub{color:var(--mut);margin:0 0 12px;font-size:13.5px;max-width:720px}p.lead{color:var(--mut);max-width:720px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}.warn{border-left:4px solid var(--warn);font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.fact b.big{display:block;font-size:29px;color:var(--lime);font-weight:800;line-height:1.1;margin-bottom:6px}.fact span{font-size:13.5px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.tabs button{background:transparent;color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer}
+.tabs button.bad{background:#6b2b2b;border-color:#b04a4a}.chipbtn{border:0;border-radius:999px;padding:8px 18px;font:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible,circle:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+select{background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;width:100%;max-width:420px}
+.row{display:grid;grid-template-columns:112px 1fr 76px;align-items:center;gap:10px;margin:6px 0;font-size:13px}.row b{overflow-wrap:anywhere}.row small{display:block;color:var(--mut);font-weight:400}
+.bar{height:16px;border-radius:4px;background:var(--lime);min-width:2px}.bar.priv{background:var(--mut)}.bar.out{background:transparent;border:1px dashed var(--mut)}
+.num{text-align:right;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mut);font-weight:600}.tw{overflow-x:auto}
+.legend{font-size:12px;color:var(--mut);margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 12px;vertical-align:middle}.legend i:first-child{margin-left:0}
+svg text{fill:var(--mut);font:11px Montserrat,sans-serif}#tip{position:fixed;pointer-events:none;background:#06150d;border:1px solid var(--lime);border-radius:8px;padding:6px 10px;font-size:12px;display:none;z-index:5}
+details{margin:8px 0}summary{cursor:pointer;font-weight:600}ul.lim li{margin:6px 0;color:var(--mut)}a{color:var(--lime)}footer{margin-top:48px;font-size:12px;color:var(--mut)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11.5px;margin:2px 4px 2px 0;color:var(--mut)}
+.downloads a{display:inline-block;margin:4px 8px 4px 0}.static li{margin:6px 0}
+@media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}}
 </style>
 </head>
 <body>
 <main>
-  <div class="top"><a href="https://github.com/tavarestn/universidades-tech" id="gh">github.com/tavarestn/universidades-tech</a>
-    <div class="lang"><button data-l="pt">PT</button><button data-l="en">EN</button></div></div>
+<div class="top"><a href="https://github.com/tavarestn/universidades-tech">github.com/tavarestn/universidades-tech</a>
+<div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div></div>
+<h1 id="h1"></h1><p class="lead" id="lead"></p><div class="card warn" id="warn"></div>
 
-  <h1 id="h1"></h1>
-  <p class="lead" id="lead"></p>
-  <div class="card warn" id="warn"></div>
+<section class="card static" aria-labelledby="static-title">
+<h2 id="static-title" style="margin-top:0">Resumo verificável da matriz completa</h2>
+<ul>
+<li>35 universidades contadas em cada uma das 28 empresas: 980 células e 166.627 menções agregadas. Menção não é pessoa única.</li>
+<li>Volume nas 28 empresas: FGV 21.048, Estácio 17.852 e USP 10.440.</li>
+<li>Sem bancos tradicionais e com a FGV separada, a intensidade por 100 formados anuais nas áreas-alvo lidera com Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214 e ITA 177. A USP fica em 11º, com 126.</li>
+<li>Na matriz, universidades públicas somam 32,1% das menções em big techs, 27,8% em fintechs, 24,0% em techs brasileiras e 18,2% em bancos tradicionais.</li>
+<li>18 das 35 universidades são de São Paulo e concentram 71,8% das menções. A lista e a localização das empresas fazem parte do resultado.</li>
+</ul>
+<p class="sub">Full matrix summary: 35 universities at 28 companies, 980 cells and 166,627 aggregate mentions. Without traditional banks and with FGV shown separately, Insper, PUCRS, PUC-Rio, PUC-SP and ITA lead the target-field intensity ranking; USP is 11th.</p>
+</section>
 
-  <div id="app"><div class="card">…</div></div>
-
-  <footer id="foot"></footer>
-</main>
-<div id="tip"></div>
+<div id="app"><div class="card">Carregando dados…</div></div>
+<footer id="foot"></footer>
+</main><div id="tip"></div>
 <script>
-const T = {
-pt: {
-  h1: 'De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil',
-  lead: 'Quais universidades mais aparecem entre os profissionais de 28 empresas no Brasil? Só totais agregados das páginas públicas do LinkedIn, sem nenhum nome. Mostramos o número bruto e o número ajustado pelos formados de cada universidade.',
-  warn: '<b>Como ler.</b> Fizemos duas coletas. A <b>primeira</b> só tinha as 5 universidades com mais gente em cada empresa, e por isso favorece as grandes. A <b>segunda</b> contou cada universidade em cada empresa e é a base dos resultados principais, logo abaixo. Só usamos totais públicos do LinkedIn, nenhum nome.',
-  curTitle: 'Curiosidades', curSub: 'Todos os números abaixo são calculados a partir dos dados, não digitados à mão.',
-  rankTitle: 'Ranking', rankSub: 'Escolha o tipo de empresa e a medida. Barra verde = pública, cinza = privada.',
-  all: 'Todas', total: 'Número total', perK: 'A cada mil ex-alunos',
-  pub: 'pública', priv: 'privada', noData: 'sem dado',
-  expCoTitle: 'Explorador: por empresa', expCoSub: 'Escolha uma empresa e veja as 5 instituições com mais gente nela.',
-  expUniTitle: 'Explorador: por universidade', expUniSub: 'Escolha uma universidade e veja em quais empresas ela entrou no top 5.',
-  pickCo: 'Empresa', pickUni: 'Universidade', ofCo: 'da empresa',
-  appears: n => `Aparece no top 5 de <b>${n}</b> empresa(s):`,
-  notIn: (n, t) => `Em outras ${t - n} empresas não ficou no top 5 (<b>sem dado</b>, não é zero).`,
-  noneTop5: 'Esta universidade não entrou no top 5 de nenhuma das empresas coletadas. Isso não significa que ninguém de lá trabalhe nessas empresas.',
-  scatTitle: 'Tamanho x presença', scatSub: 'Cada ponto é uma universidade. Eixo horizontal: ex-alunos no LinkedIn (escala log). Vertical: profissionais somados no top 5 das empresas. Passe o mouse (ou toque) nos pontos.',
-  alumni: 'ex-alunos', pros: 'profissionais', companies: 'empresas',
-  concTitle: 'Quanto cada empresa depende de poucas instituições', concSub: 'Fatia dos funcionários da empresa no Brasil (no LinkedIn) que vem das 5 instituições mais citadas.',
-  cCo: 'Empresa', cTop: 'Top instituições', cPct: '% da empresa', cPub: '% públicas*', cNote: '* entre as instituições listadas da empresa.',
-  pvpTitle: 'Públicas x privadas', pvpSub: 'Fatia de universidade pública entre os profissionais listados.',
-  outTitle: 'Instituições fora da nossa lista', outSub: 'Apareceram no top 5 de alguma empresa mas não estavam entre as 35 universidades do estudo.',
-  quizTitle: 'Adivinhe', quizSub: '5 rodadas. Em qual destas universidades mais gente da empresa estudou? (Toda universidade fora do top 5 tem menos gente que a 5ª colocada.)',
-  quizQ: c => `Em <b>${c}</b>, qual destas universidades tem <b>mais</b> profissionais?`, quizRight: 'Acertou!', quizWrong: 'Não foi dessa vez.', quizTop: 'Top 5 da empresa:', quizNext: 'Próxima', quizEnd: (a, n) => `Você fez ${a} de ${n}.`, quizAgain: 'Jogar de novo', quizStart: 'Começar',
-  ext: {
-    title: 'Comparando com fontes oficiais',
-    sub: 'Cruzamos os números do LinkedIn com o Censo da Educação Superior 2025 (INEP), o indicador Mercado do RUF 2026 (Folha) e os relatórios das próprias empresas.',
-    infT: 'Ex-alunos no LinkedIn para cada formado por ano', infS: 'Página do LinkedIn dividida pelos formados de graduação de 2025 no INEP. Quanto mais alto, mais a página junta MBA, pós, cursos curtos ou outras unidades.',
-    pfT: 'Profissionais a cada 100 formados por ano', pfS: 'Soma do top 5 das empresas dividida pelos formados de 2025 em negócios, computação, engenharia e ciências exatas (INEP). Uma régua oficial, que não depende do LinkedIn.',
-    pfOut: (s, v) => `${s} fica fora da escala (${v}), porque a página dela no LinkedIn soma muito mais que a graduação.`,
-    rufT: 'O que o RH diz x onde o pessoal estudou', rufS: 'Posição no indicador Mercado do RUF 2026, que vem de pesquisas Datafolha com empregadores, contra a posição neste estudo (a cada mil ex-alunos).',
-    rufRho: (r, n) => `Correlação de Spearman entre as duas ordens: <b>${r}</b> (${n} universidades). Perto de 1 seria concordância total; perto de 0, nenhuma.`,
-    rU: 'Universidade', rE: 'Neste estudo', rR: 'RUF Mercado', rD: 'Diferença',
-    covT: 'Quanto o LinkedIn cobre de cada empresa', covS: 'Funcionários no LinkedIn com filtro Brasil divididos pelo número oficial publicado pela empresa.',
-    cE: 'Empresa', cL: 'LinkedIn', cO: 'Oficial', cP: 'Cobertura', cA: 'Abrangência do número oficial',
-    matT: 'Contagem completa (2ª coleta)', matN: n => `${n} universidades contadas em todas as 28 empresas, sem o corte do top 5.`, matTot: 'Número de profissionais', matPf: 'A cada 100 formados por ano (INEP)', matTech: 'Só big techs, techs brasileiras e fintechs', matTechS: 'Mesma régua, mas sem os três bancos tradicionais, que concentram boa parte dos ex-alunos de várias universidades.', matBank: 'Quanto de cada universidade vai para os bancos tradicionais', matBankS: 'Parte dos profissionais nas 28 empresas que está em Itaú, Bradesco ou Santander.', perfT: 'O que estudou e o que faz quem trabalha em cada empresa', perfS: 'Quadros "O que estudaram" e "O que fazem" da aba Pessoas, filtro Brasil.', pTec: 'Estudou tecnologia', pFun: 'Trabalha em engenharia ou TI', pCur: 'Curso mais comum', perfN: 'Fatias calculadas sobre os 15 itens mais comuns que o LinkedIn mostra em cada quadro, não sobre todos os funcionários.', matWait: 'Em andamento: a 2ª coleta conta cada universidade em cada empresa, sem o corte do top 5. Quando chegar, esta parte se atualiza sozinha.',
-  },
-  story: {
-    title: 'A história em 4 passos',
-    steps: [
-      ['A pergunta', 'De quais universidades vêm as pessoas que trabalham em big techs e fintechs no Brasil?'],
-      ['A contagem', 'Para 35 universidades e 28 empresas, contamos no LinkedIn quantos ex-alunos de cada universidade trabalham hoje em cada empresa. Só totais, nenhum nome.'],
-      ['O ajuste', 'Universidade grande sempre teria mais gente. Por isso dividimos pelo número de formados por ano em negócios, computação, engenharia e exatas, que vem do INEP, o censo oficial do ensino superior. Também tiramos os bancos tradicionais, que puxavam a conta.'],
-      ['O resultado', null],
-    ],
-    result: (top, usp) => `Lideram ${top}. A USP fica em ${usp}º. A FGV fica fora da conta, porque a página dela no LinkedIn soma MBA e cursos curtos, e não só a graduação.`,
-    jump: 'Ver a contagem completa',
-  },
-  oldNote: 'Primeira coleta: aqui o LinkedIn só mostrava as 5 universidades com mais gente em cada empresa, então as menores ficam de fora. A contagem completa está mais abaixo. ',
-  limTitle: 'Limites do estudo',
-  lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn e pode incluir alunos atuais. Por isso a taxa "a cada mil" é uma estimativa.','A taxa "a cada mil ex-alunos" soma só as empresas em que a universidade entrou no top 5. Quanto mais empresas fora do top 5, mais ela subestima. Trate como um piso.','Públicas x privadas: instituições fora da lista foram classificadas por nós em data/outras_instituicoes.csv (o "MBA USP/Esalq" conta como pública).','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
-  faqTitle: 'Perguntas rápidas',
-  faq: [['Por que a Estácio lidera no bruto e cai no ajustado?','Porque tem mais de 1,2 milhão de ex-alunos no LinkedIn. Ela aparece muito em números absolutos, mas proporcionalmente menos que Mackenzie ou FIAP.'],['Isso mostra quem "contrata" mais?','Não. Mostra onde as pessoas que hoje estão nessas empresas estudaram. Não diz nada sobre processo seletivo.'],['A Unicamp e o ITA não aparecem. Por quê?','Porque não ficaram no top 5 de nenhuma empresa. Como só o top 5 é exibido, isso é "sem dado", não "zero".'],['Posso usar os dados?','Sim. CC BY 4.0 para os dados, MIT para o código. Cite o repositório.']],
-  foot: d => `Dados coletados em ${d.gerado_em} · ${d.linhas_coletadas} combinações empresa e instituição · Código MIT, dados CC BY 4.0 · <a href="https://github.com/tavarestn/universidades-tech">repositório</a> · <a href="data/resultados.json">JSON</a> · <a href="data/ranking_geral.csv">CSV</a>`,
-  loading: 'Carregando…', error: 'Não foi possível carregar os dados.',
-  cur: {
-    fgv: (n, t, u) => [`${n}/${t}`, `empresas têm a <b>${u}</b> no top 5. É a instituição mais presente do estudo.`],
-    usp: (n, t) => [`${n}/${t}`, `empresas têm a <b>USP</b> no top 5. A USP tem muito menos ex-alunos no LinkedIn que a Estácio ou a Unip.`],
-    ausentes: (n, t, ex) => [`${n}`, `das ${t} universidades da lista não entraram no top 5 de nenhuma empresa. Entre as maiores: <b>${ex}</b> (isso é "sem dado", não zero).`],
-    dep: d => [`${d.pct.toFixed(0)}%`, `dos funcionários da <b>${d.empresa}</b> no Brasil estudaram na <b>${d.instituicao}</b>. É a maior dependência de uma única instituição que encontramos.`],
-    celula: c => [`${c.por_mil.toFixed(0)}‰`, `a cada mil ex-alunos da <b>${c.sigla}</b> no LinkedIn, ${c.por_mil.toFixed(0)} estão no <b>${c.empresa}</b>. É a maior taxa por tamanho do estudo.`],
-    sempub: (n, t) => [`${n}/${t}`, `empresas não têm nenhuma universidade pública no top 5.`],
-    tam: (a, b, r) => [`${r}x`, `é a diferença de tamanho no LinkedIn entre a maior (<b>${a}</b>) e a menor (<b>${b}</b>) universidade da lista. Por isso o ranking ajustado importa.`]
-  }
+const T={
+pt:{
+h1:'De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil',
+lead:'Contamos 35 universidades em cada uma das 28 empresas. A página separa três perguntas: volume, intensidade em relação ao tamanho e destino por tipo de empresa.',
+warn:'<b>Como ler.</b> A base principal é a <b>matriz completa 35 x 28</b>, sem o corte do top 5. Os números são menções agregadas do LinkedIn, não pessoas únicas. A primeira coleta top 5 aparece só no fim, como auditoria histórica.',
+pub:'pública',priv:'privada',other:'outra',loading:'Carregando…',error:'Não foi possível carregar os dados.',
+storyT:'Três perguntas, três elites diferentes',storyS:'Uma universidade pode liderar em volume, outra em intensidade e outra ter destino muito mais bancário. Misturar as três leituras produz a conclusão errada.',
+volume:'Volume',volumeS:'Quem aparece mais em números absolutos nas 28 empresas?',intensity:'Intensidade',intensityS:'Sem bancos tradicionais, quem aparece mais por 100 formados anuais nas áreas-alvo? FGV separada.',destination:'Destino',destinationS:'Que parte das menções de cada universidade está nos três bancos tradicionais?',
+curT:'O que a matriz completa muda',curS:'Todos os números são calculados da matriz, não digitados à mão.',
+rankT:'Ranking principal',rankS:'Alterne volume, intensidade nas duas réguas do INEP e destino bancário. Verde é pública; cinza é privada. O tipo também está escrito ao lado do nome.',
+measures:{profissionais:'Volume nas 28',tech_fintech_por_100_formados:'Intensidade: áreas-alvo',tech_fintech_por_100_formados_todos:'Intensidade: todos os formados',pct_em_bancos:'Destino: bancos'},
+fgvOff:'FGV separada',fgvOn:'Incluir FGV',topNote:'Mostrando as 15 primeiras. A tabela completa está logo abaixo e no CSV.',
+expCoT:'Explorador completo: por empresa',expCoS:'As 35 universidades selecionadas na empresa escolhida. A porcentagem é sobre as menções a essas 35, não sobre todo o quadro.',
+expUniT:'Explorador completo: por universidade',expUniS:'As 28 empresas para a universidade escolhida, incluindo zeros explícitos.',
+pickCo:'Empresa',pickUni:'Universidade',mentions:'menções',ofMatrix:'das menções às 35',
+geoT:'Geografia e viés da lista',geoS:'18 das 35 universidades são de São Paulo. Isso mistura força das instituições, localização das empresas e a nossa seleção. Pipelines regionais aparecem quando olhamos empresa por empresa.',
+concT:'Concentração dentro da matriz',concS:'Parte das menções às 35 universidades que vem das cinco maiores em cada empresa. Não é parte de todo o quadro.',
+pvpT:'Públicas x privadas na matriz',pvpS:'Parte pública das menções às 35 universidades, por categoria de empresa.',
+coverageT:'Quanto da empresa a lista de 35 alcança',coverageS:'Menções às 35 universidades por 100 funcionários da empresa no LinkedIn, filtro Brasil. Instituições fora da lista ficam de fora e dupla formação pode contar duas vezes.',
+scatT:'Tamanho x presença',scatS:'Cada ponto é uma universidade. Horizontal: ex-alunos no LinkedIn. Vertical: menções na matriz completa. Ambos em escala log. Pontos são focáveis por teclado.',
+alumni:'ex-alunos',pros:'menções',companies:'empresas',
+quizT:'Adivinhe com a matriz completa',quizS:'5 rodadas. Qual universidade tem mais menções na empresa?',quizQ:c=>`Em <b>${c}</b>, qual destas universidades tem <b>mais</b> menções?`,right:'Acertou!',wrong:'Não foi dessa vez.',top:'Cinco maiores na matriz:',next:'Próxima',end:(a,n)=>`Você fez ${a} de ${n}.`,again:'Jogar de novo',start:'Começar',
+extT:'Fontes oficiais e sensibilidade',extS:'INEP, RUF e números públicos das empresas ajudam, mas cada comparação tem escopo próprio.',
+infT:'Páginas do LinkedIn que não são comparáveis',infS:'Ex-alunos no LinkedIn por formado anual de graduação. FGV é separada nas leituras ajustadas. ITA, PUCRS, FEI, Insper e PUC-Rio recebem alerta, sem exclusão silenciosa.',
+sensT:'A régua muda o ranking',sensS:'Estoque de profissionais dividido pelo fluxo de formados de um ano. Não é percentual de uma turma empregada. Mostramos áreas-alvo e todos os formados lado a lado, com denominadores e faixa de posições.',
+rufT:'RUF Mercado contra a matriz completa',rufS:'Posição declarada por empregadores contra intensidade sem bancos. As três correlações usam as 26 universidades com RUF.',
+covT:'LinkedIn contra número público de referência',covS:'Isto só é cobertura quando escopo e data coincidem. Nubank compara LinkedIn Brasil com quadro global. Bradesco compara LinkedIn Brasil com conglomerado. Santander Brasil é a comparação mais próxima.',
+facetT:'Índice dos 15 itens exibidos por empresa',facetS:'Os quadros “O que estudaram” e “O que fazem” mostram só 15 itens. Os percentuais usam a soma desses itens como denominador, não todos os funcionários. Médias de categoria são ponderadas pelos denominadores.',
+histT:'Auditoria histórica: primeira coleta top 5',histS:'Esta parte não alimenta os resultados principais. Ela serve para reconciliar coletas e lembrar quais instituições fortes ficaram fora da lista de 35.',
+downT:'Baixar e reutilizar',downS:'Dados CC BY 4.0 e código MIT. Comece pela matriz, pelas facetas e pelo dicionário.',
+faqT:'Perguntas rápidas',limT:'Limites do estudo',
+faq:[['Por que a FGV lidera o volume e some da intensidade?','Ela não some: fica separada por regra explícita. A página do LinkedIn soma MBA, cursos curtos e várias escolas, então não é comparável à graduação das outras. Use o botão para incluí-la.'],['369 por 100 formados significa 369% de uma turma empregada?','Não. O numerador é um estoque de profissionais de várias gerações. O denominador é o fluxo de formados de um ano. É uma régua de intensidade, não uma taxa de emprego.'],['A Unicamp e o ITA aparecem agora?','Sim. Na matriz completa, Unicamp soma 3.709 menções e ITA soma 389. A ausência antiga era efeito do corte top 5.'],['Isso mostra quem contrata mais?','Não. Mostra onde pessoas que hoje estão nessas empresas estudaram. Não mede processo seletivo, contratação recente nem qualidade de ensino.'],['Posso usar os dados?','Sim. CC BY 4.0 para os dados e MIT para o código. Cite o repositório e preserve os limites de escopo.']],
+lim:['Mostra onde ex-alunos trabalham hoje, não quem foi contratado nem quando.','Só entra quem tem LinkedIn, mora no Brasil no filtro da plataforma e preencheu a formação.','Menções não são pessoas únicas. Duas formações podem contar duas vezes.','A lista tem 35 universidades e viés paulista. Instituições fora dela podem ter pipelines fortes, como Unisinos na SAP, Una no Banco Inter e PUCPR na EBANX na primeira coleta.','Fatec representa a Fatec São Paulo. Estácio e Anhanguera somam redes. FGV soma várias escolas e cursos. Mackenzie usa uma instituição.','Formados do INEP são fluxo de um ano. Profissionais no LinkedIn são estoque de várias gerações.','Facetas mostram só 15 itens por quadro e uma pessoa pode aparecer em mais de um item.','Números do LinkedIn mudam e podem divergir entre abas. Datas de cada bloco estão no rodapé e no JSON.','Só totais agregados. Nenhum nome ou perfil individual foi coletado.'],
+foot:d=>`Matriz coletada em ${d.datas_coleta.matriz.inicio} · facetas de ${d.datas_coleta.facetas.inicio} a ${d.datas_coleta.facetas.fim} · 980 células universidade x empresa · 840 linhas de facetas · <a href="https://github.com/tavarestn/universidades-tech">repositório</a>`,
+cats:{big_tech:'Big techs',tech_br:'Techs brasileiras',fintech:'Fintechs',banco_tradicional:'Bancos tradicionais'}
 },
-en: {
-  h1: "Where Brazil's <em>big tech</em>, <em>fintech</em> and bank talent studied",
-  lead: 'Which universities show up most among the workforce of 28 companies in Brazil? Only aggregated totals from public LinkedIn pages, no names. We show raw counts and counts adjusted for each university\'s graduates.',
-  warn: '<b>How to read this.</b> We ran two collections. The <b>first</b> only had the 5 universities with the most people at each company, so it favors large ones. The <b>second</b> counted every university at every company and drives the main results, just below. We only use public LinkedIn totals, no names.',
-  curTitle: 'Fun facts', curSub: 'Every number below is computed from the data, not typed by hand.',
-  rankTitle: 'Ranking', rankSub: 'Pick a company type and a measure. Green bar = public, grey = private.',
-  all: 'All', total: 'Raw total', perK: 'Per 1,000 alumni',
-  pub: 'public', priv: 'private', noData: 'no data',
-  expCoTitle: 'Explorer: by company', expCoSub: "Pick a company to see its 5 most common institutions.",
-  expUniTitle: 'Explorer: by university', expUniSub: 'Pick a university to see which companies have it in their top 5.',
-  pickCo: 'Company', pickUni: 'University', ofCo: 'of the company',
-  appears: n => `Shows up in the top 5 of <b>${n}</b> company(ies):`,
-  notIn: (n, t) => `For the other ${t - n} companies it was not in the top 5 (<b>no data</b>, not zero).`,
-  noneTop5: 'This university did not make the top 5 of any collected company. That does not mean nobody from there works at those companies.',
-  scatTitle: 'Size vs. presence', scatSub: 'Each dot is a university. Horizontal: LinkedIn alumni (log scale). Vertical: professionals summed across companies\' top 5. Hover or tap the dots.',
-  alumni: 'alumni', pros: 'professionals', companies: 'companies',
-  concTitle: 'How much each company relies on a few institutions', concSub: "Share of the company's Brazil headcount (on LinkedIn) coming from its 5 most common institutions.",
-  cCo: 'Company', cTop: 'Top institutions', cPct: '% of company', cPub: '% public*', cNote: '* among the institutions listed for the company.',
-  pvpTitle: 'Public vs. private', pvpSub: 'Share of public universities among listed professionals.',
-  outTitle: 'Institutions outside our list', outSub: 'Made some company\'s top 5 but were not among the 35 universities in the study.',
-  quizTitle: 'Guess', quizSub: '5 rounds. At which of these universities did the most people from the company study? (Any university outside the top 5 has fewer people than the 5th place.)',
-  quizQ: c => `At <b>${c}</b>, which of these universities has the <b>most</b> professionals?`, quizRight: 'Correct!', quizWrong: 'Not this time.', quizTop: "Company's top 5:", quizNext: 'Next', quizEnd: (a, n) => `You got ${a} of ${n}.`, quizAgain: 'Play again', quizStart: 'Start',
-  ext: {
-    title: 'Checking against official sources',
-    sub: 'We cross the LinkedIn numbers with Brazil\'s 2025 Higher Education Census (INEP), the Market indicator of RUF 2026 (Folha) and the companies\' own reports.',
-    infT: 'LinkedIn alumni per graduate per year', infS: 'LinkedIn page size divided by 2025 undergraduate graduates in INEP. The higher it is, the more the page also counts MBAs, graduate programs, short courses or other units.',
-    pfT: 'Professionals per 100 graduates per year', pfS: 'Sum of the companies\' top 5 divided by 2025 graduates in business, computing, engineering and natural sciences (INEP). An official yardstick that does not depend on LinkedIn.',
-    pfOut: (s, v) => `${s} is off the scale (${v}) because its LinkedIn page counts far more than its undergraduates.`,
-    rufT: 'What employers say vs. where people studied', rufS: 'Rank in the RUF 2026 Market indicator, built from Datafolha surveys of employers, against the rank in this study (per 1,000 alumni).',
-    rufRho: (r, n) => `Spearman correlation between the two orders: <b>${r}</b> (${n} universities). Near 1 means full agreement; near 0, none.`,
-    rU: 'University', rE: 'This study', rR: 'RUF Market', rD: 'Difference',
-    covT: 'How much of each company LinkedIn covers', covS: 'Employees on LinkedIn filtered to Brazil divided by the official number the company publishes.',
-    cE: 'Company', cL: 'LinkedIn', cO: 'Official', cP: 'Coverage', cA: 'Scope of the official number',
-    matT: 'Full count (2nd collection)', matN: n => `${n} universities counted at all 28 companies, with no top-5 cut.`, matTot: 'Number of professionals', matPf: 'Per 100 graduates per year (INEP)', matTech: 'Big tech, Brazilian tech and fintech only', matTechS: 'Same yardstick, without the three traditional banks, which absorb a large share of alumni from several universities.', matBank: 'How much of each university goes to traditional banks', matBankS: 'Share of professionals at the 28 companies who work at Itaú, Bradesco or Santander.', perfT: 'What people at each company studied and do', perfS: '"What they studied" and "What they do" boxes on the People tab, Brazil filter.', pTec: 'Studied technology', pFun: 'Works in engineering or IT', pCur: 'Most common field', perfN: 'Shares computed over the 15 most common items LinkedIn shows in each box, not over all employees.', matWait: 'In progress: the 2nd collection counts every university at every company, with no top-5 cut. This section updates by itself when it lands.',
-  },
-  story: {
-    title: 'The story in 4 steps',
-    steps: [
-      ['The question', 'Which universities do people working at big techs and fintechs in Brazil come from?'],
-      ['The count', 'For 35 universities and 28 companies, we counted on LinkedIn how many alumni of each university work at each company today. Totals only, no names.'],
-      ['The adjustment', 'Big universities would always have more people. So we divide by graduates per year in business, computing, engineering and natural sciences, from INEP, Brazil\'s official higher-education census. We also leave out the traditional banks, which skewed the count.'],
-      ['The result', null],
-    ],
-    result: (top, usp) => `${top} lead. USP is ${usp}th. FGV is left out because its LinkedIn page also counts MBAs and short courses, not just undergraduates.`,
-    jump: 'See the full count',
-  },
-  oldNote: 'First collection: here LinkedIn only showed the 5 universities with the most people at each company, so smaller ones are missing. The full count is further down. ',
-  limTitle: 'Study limits',
-  lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only and may include current students, so the per-1,000 rate is an estimate.','The per-1,000 rate sums only the companies where the university made the top 5. The more companies it missed, the more it underestimates. Treat it as a floor.','Public vs. private: institutions outside our list were classified by us in data/outras_instituicoes.csv ("MBA USP/Esalq" counts as public).','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
-  faqTitle: 'Quick questions',
-  faq: [['Why is Estácio first in raw counts but drops when adjusted?','It has over 1.2 million alumni on LinkedIn. It shows up a lot in absolute terms, but proportionally less than Mackenzie or FIAP.'],['Does this show who hires the most?','No. It shows where people currently at these companies studied. It says nothing about hiring processes.'],['Unicamp and ITA are missing. Why?','They did not make the top 5 of any company. Since only the top 5 is shown, that is "no data", not "zero".'],['Can I reuse the data?','Yes. CC BY 4.0 for data, MIT for code. Please cite the repository.']],
-  foot: d => `Data collected ${d.gerado_em} · ${d.linhas_coletadas} company-institution pairs · MIT code, CC BY 4.0 data · <a href="https://github.com/tavarestn/universidades-tech">repository</a> · <a href="data/resultados.json">JSON</a> · <a href="data/ranking_geral.csv">CSV</a>`,
-  loading: 'Loading…', error: 'Could not load the data.',
-  cur: {
-    fgv: (n, t, u) => [`${n}/${t}`, `companies have <b>${u}</b> in their top 5. It is the most widespread institution in the study.`],
-    usp: (n, t) => [`${n}/${t}`, `companies have <b>USP</b> in their top 5, despite far fewer LinkedIn alumni than Estácio or Unip.`],
-    ausentes: (n, t, ex) => [`${n}`, `of the ${t} universities on the list did not make any company's top 5. Among the largest: <b>${ex}</b> (that is "no data", not zero).`],
-    dep: d => [`${d.pct.toFixed(0)}%`, `of <b>${d.empresa}</b>'s Brazil workforce studied at <b>${d.instituicao}</b>. The strongest reliance on a single institution we found.`],
-    celula: c => [`${c.por_mil.toFixed(0)}‰`, `of every 1,000 <b>${c.sigla}</b> alumni on LinkedIn are at <b>${c.empresa}</b>. The highest size-adjusted rate in the study.`],
-    sempub: (n, t) => [`${n}/${t}`, `companies have no public university in their top 5.`],
-    tam: (a, b, r) => [`${r}x`, `is the size gap on LinkedIn between the largest (<b>${a}</b>) and smallest (<b>${b}</b>) university on the list. That is why the adjusted ranking matters.`]
-  }
+en:{
+h1:"Where Brazil's <em>big tech</em>, <em>fintech</em> and bank talent studied",
+lead:'We counted 35 universities at each of 28 companies. The page separates three questions: volume, intensity relative to size, and destination by company type.',
+warn:'<b>How to read this.</b> The main base is the <b>complete 35 x 28 matrix</b>, with no top-5 cut. Counts are aggregate LinkedIn mentions, not unique people. The first top-5 collection appears only at the end as a historical audit.',
+pub:'public',priv:'private',other:'other',loading:'Loading…',error:'Could not load the data.',
+storyT:'Three questions, three different elites',storyS:'A university can lead on volume, another on intensity, and another can be far more bank-oriented. Mixing the three readings gives the wrong conclusion.',
+volume:'Volume',volumeS:'Who appears most in absolute numbers across the 28 companies?',intensity:'Intensity',intensityS:'Without traditional banks, who appears most per 100 yearly target-field graduates? FGV shown separately.',destination:'Destination',destinationS:'What share of each university mentions sits at the three traditional banks?',
+curT:'What the complete matrix changes',curS:'Every number is computed from the matrix, not typed by hand.',
+rankT:'Main ranking',rankS:'Switch between volume, intensity under both INEP denominators, and bank destination. Green is public; grey is private. Type is also written beside each name.',
+measures:{profissionais:'Volume across 28',tech_fintech_por_100_formados:'Intensity: target fields',tech_fintech_por_100_formados_todos:'Intensity: all graduates',pct_em_bancos:'Destination: banks'},
+fgvOff:'FGV separate',fgvOn:'Include FGV',topNote:'Showing the first 15. The full table is below and in the CSV.',
+expCoT:'Complete explorer: by company',expCoS:'The 35 selected universities at the chosen company. Percentages use mentions to those 35, not the whole workforce.',
+expUniT:'Complete explorer: by university',expUniS:'All 28 companies for the chosen university, including explicit zeros.',
+pickCo:'Company',pickUni:'University',mentions:'mentions',ofMatrix:'of mentions to the 35',
+geoT:'Geography and list bias',geoS:'18 of the 35 universities are in São Paulo state. That mixes institutional strength, company location and our selection. Regional pipelines appear company by company.',
+concT:'Concentration within the matrix',concS:'Share of mentions to the 35 universities coming from the five largest at each company. It is not a share of the whole workforce.',
+pvpT:'Public vs. private in the matrix',pvpS:'Public share of mentions to the 35 universities, by company category.',
+coverageT:'How much of each company the list of 35 reaches',coverageS:'Mentions to the 35 universities per 100 company employees on LinkedIn, Brazil filter. Institutions outside the list are excluded and two degrees can count twice.',
+scatT:'Size vs. presence',scatS:'Each dot is a university. Horizontal: LinkedIn alumni. Vertical: mentions in the complete matrix. Both log scale. Dots are keyboard focusable.',
+alumni:'alumni',pros:'mentions',companies:'companies',
+quizT:'Guess with the complete matrix',quizS:'5 rounds. Which university has the most mentions at the company?',quizQ:c=>`At <b>${c}</b>, which of these universities has the <b>most</b> mentions?`,right:'Correct!',wrong:'Not this time.',top:'Five largest in the matrix:',next:'Next',end:(a,n)=>`You got ${a} of ${n}.`,again:'Play again',start:'Start',
+extT:'Official sources and sensitivity',extS:'INEP, RUF and public company numbers help, but each comparison has its own scope.',
+infT:'LinkedIn pages that are not comparable',infS:'LinkedIn alumni per yearly undergraduate graduate. FGV is separate in adjusted readings. ITA, PUCRS, FEI, Insper and PUC-Rio carry a warning, with no silent exclusion.',
+sensT:'The denominator changes the ranking',sensS:'A stock of professionals divided by one year of graduates. It is not the share of a class employed. We show target fields and all graduates side by side, with denominators and rank ranges.',
+rufT:'RUF Market against the complete matrix',rufS:'Employer-stated rank against intensity without banks. The three correlations use the 26 universities with RUF.',
+covT:'LinkedIn against a public reference number',covS:'This is coverage only when scope and date match. Nubank compares LinkedIn Brazil with a global workforce. Bradesco compares LinkedIn Brazil with a conglomerate. Santander Brasil is the closest comparison.',
+facetT:'Index of the 15 displayed items by company',facetS:'The “What they studied” and “What they do” boxes show only 15 items. Percentages use the sum of those items as denominator, not all employees. Category averages are denominator-weighted.',
+histT:'Historical audit: first top-5 collection',histS:'This section does not feed the main results. It reconciles collections and records strong institutions outside the list of 35.',
+downT:'Download and reuse',downS:'CC BY 4.0 data and MIT code. Start with the matrix, facets and data dictionary.',
+faqT:'Quick questions',limT:'Study limits',
+faq:[['Why does FGV lead volume and disappear from intensity?','It does not disappear: it is separate by an explicit rule. Its LinkedIn page counts MBAs, short courses and several schools, so it is not comparable with other undergraduate pages. Use the toggle to include it.'],['Does 369 per 100 graduates mean 369% of a class is employed?','No. The numerator is a stock of professionals from many generations. The denominator is one year of graduates. It is an intensity yardstick, not an employment rate.'],['Do Unicamp and ITA appear now?','Yes. In the complete matrix, Unicamp has 3,709 mentions and ITA has 389. Their earlier absence was an artifact of the top-5 cut.'],['Does this show who hires most?','No. It shows where people currently at these companies studied. It does not measure hiring processes, recent hiring or teaching quality.'],['Can I reuse the data?','Yes. CC BY 4.0 for data and MIT for code. Cite the repository and preserve the scope limits.']],
+lim:['Shows where alumni work today, not who was hired or when.','Only people with LinkedIn, living in Brazil under the platform filter, and with education filled in are counted.','Mentions are not unique people. Two degrees can count twice.','The list has 35 universities and a São Paulo bias. Institutions outside it can have strong pipelines, such as Unisinos at SAP, Una at Banco Inter and PUCPR at EBANX in the first collection.','Fatec means Fatec São Paulo. Estácio and Anhanguera sum networks. FGV sums several schools and courses. Mackenzie is one institution.','INEP graduates are a one-year flow. LinkedIn professionals are a stock from many generations.','Facets show only 15 items per box and one person can appear in more than one item.','LinkedIn numbers change and can disagree across tabs. Block dates are in the footer and JSON.','Aggregate totals only. No names or individual profiles were collected.'],
+foot:d=>`Matrix collected ${d.datas_coleta.matriz.inicio} · facets ${d.datas_coleta.facetas.inicio} to ${d.datas_coleta.facetas.fim} · 980 university-company cells · 840 facet rows · <a href="https://github.com/tavarestn/universidades-tech">repository</a>`,
+cats:{big_tech:'Big techs',tech_br:'Brazilian techs',fintech:'Fintechs',banco_tradicional:'Traditional banks'}
 }};
-
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-let L = (localStorage.getItem("lang") || (navigator.language || "pt").slice(0, 2)) === "en" ? "en" : "pt";
-let D = null;
-const t = () => T[L];
-const fmt = (n, d = 0) => n == null || isNaN(n) ? t().noData : Number(n).toLocaleString(L === "en" ? "en-US" : "pt-BR", { maximumFractionDigits: d, minimumFractionDigits: d });
-const clean = s => String(s).replace("OUTRA: ", "");
-const state = { visao: "geral", campo: "profissionais", co: null, uni: null };
-
-function bars(rows, campo, dec) {
-  const r = rows.filter(x => x[campo] != null).sort((a, b) => b[campo] - a[campo]).slice(0, 15);
-  if (!r.length) return "<p>–</p>";
-  const max = r[0][campo];
-  return r.map(x => `<div class="row"><b>${esc(x.sigla)}</b><div class="bar ${x.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(1.5, 100 * x[campo] / max)}%"></div><div class="num">${fmt(x[campo], dec)}</div></div>`).join("") + legend();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const NAMES={PUCRIO:'PUC-Rio',PUCSP:'PUC-SP',PUCMINAS:'PUC Minas',ESTACIO:'Estácio',MACKENZIE:'Mackenzie',INSPER:'Insper',ANHANGUERA:'Anhanguera',UNICAMP:'Unicamp'};
+const name=s=>NAMES[s]||s;
+const COURSES={'Computer Science':'Ciência da Computação','Business Administration and Management, General':'Administração de Empresas','Marketing':'Marketing','Finance, General':'Finanças','Accounting':'Contabilidade','Economics':'Economia','Law':'Direito','Information Technology':'Tecnologia da Informação','Computer Engineering':'Engenharia de Computação','Electrical and Electronics Engineering':'Engenharia Elétrica e Eletrônica','Mechanical Engineering':'Engenharia Mecânica','Civil Engineering':'Engenharia Civil','Psychology':'Psicologia','Communication, General':'Comunicação','Advertising':'Publicidade','Human Resources Management':'Gestão de Recursos Humanos','Logistics, Materials, and Supply Chain Management':'Logística e Cadeia de Suprimentos','Banking and Financial Support Services':'Serviços Bancários e Financeiros','Investments and Securities':'Investimentos e Valores Mobiliários','Artificial Intelligence':'Inteligência Artificial','Informatics':'Informática'};
+const course=s=>L==='pt'?(COURSES[s]||s):s;
+let L=(localStorage.getItem('lang')||(navigator.language||'pt').slice(0,2))==='en'?'en':'pt';
+let D=null;const t=()=>T[L];
+const fmt=(n,d=0)=>n==null||isNaN(n)?'–':Number(n).toLocaleString(L==='en'?'en-US':'pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
+const state={measure:'tech_fintech_por_100_formados',fgv:false,co:null,uni:null};
+const legend=()=>`<div class="legend"><i style="background:var(--lime)"></i>${t().pub}<i style="background:var(--mut)"></i>${t().priv}</div>`;
+function barRows(rows){const max=Math.max(...rows.map(r=>r.value),1);return rows.map(r=>`<div class="row"><b>${esc(r.label)}${r.note?`<small>${esc(r.note)}</small>`:''}</b><div class="bar ${r.tipo==='privada'?'priv':r.tipo==='outra'?'out':''}" style="width:${Math.max(1.5,100*r.value/max)}%"></div><div class="num">${r.display}</div></div>`).join('')+legend()}
+const typeNote=r=>r.tipo==='publica'?t().pub:r.tipo==='privada'?t().priv:t().other;
+function matrix(){return D.externos.matriz}function longa(){return D.externos.matriz_longa}
+function story(){
+ const m=matrix(),sem=m.filter(r=>!r.pagina_nao_comparavel);
+ const vol=[...m].sort((a,b)=>b.profissionais-a.profissionais).slice(0,5);
+ const inten=[...sem].sort((a,b)=>b.tech_fintech_por_100_formados-a.tech_fintech_por_100_formados).slice(0,5);
+ const dest=[...m].sort((a,b)=>b.pct_em_bancos-a.pct_em_bancos).slice(0,5);
+ const destLow=[...m].sort((a,b)=>a.pct_em_bancos-b.pct_em_bancos).slice(0,4);
+ const list=(rows,f)=>rows.map(r=>`${name(r.sigla)} ${f(r)}`).join(' · ');
+ return `<h2>${t().storyT}</h2><p class="sub">${t().storyS}</p><div class="grid">
+ <div class="fact"><b class="big">${t().volume}</b><span>${t().volumeS}<br><b>${list(vol,r=>fmt(r.profissionais))}</b></span></div>
+ <div class="fact"><b class="big">${t().intensity}</b><span>${t().intensityS}<br><b>${list(inten,r=>fmt(r.tech_fintech_por_100_formados))}</b></span></div>
+ <div class="fact"><b class="big">${t().destination}</b><span>${t().destinationS}<br><b>${list(dest,r=>fmt(r.pct_em_bancos)+'%')}</b><br>${L==='pt'?'Menos bancárias':'Least bank-oriented'}: ${list(destLow,r=>fmt(r.pct_em_bancos)+'%')}</span></div></div>`;
 }
-const legend = () => `<div class="legend"><i style="background:var(--lime)"></i>${t().pub}<i style="background:var(--mut)"></i>${t().priv}<i style="border:1px dashed var(--mut)"></i>${L === "en" ? "other" : "outra"}</div>`;
-
-function ausentesMaiores() {
-  const tam = Object.fromEntries(D.universidades.map(u => [u.sigla, u.ex_alunos_linkedin || 0]));
-  return D.curiosidades.sem_top5.slice().sort((a, b) => tam[b] - tam[a]).slice(0, 5).join(", ");
+function curiosidades(){
+ const R=D.externos.resumo_matriz,m=matrix(),pub=Object.fromEntries(R.publicas_por_categoria.map(x=>[x.categoria,x.pct_publica]));
+ const sp=R.por_uf.find(x=>x.uf==='SP'),inter=R.concentracao[0],hot=R.cobertura_matriz[0],sales=R.cobertura_matriz.at(-1);
+ const unicamp=m.find(r=>r.sigla==='UNICAMP'),ita=m.find(r=>r.sigla==='ITA');
+ const items=L==='pt'?[
+ [`${fmt(pub.big_tech,1)}%`,`das menções em <b>big techs</b> são de universidades públicas na matriz. No top 5 antigo eram 17,4%.`],
+ [`${fmt(pub.banco_tradicional,1)}%`,`das menções em <b>bancos tradicionais</b> são públicas. O retrato antigo mostrava 0%.`],
+ [`${fmt(sp.pct_mencoes,1)}%`,`das menções vêm de universidades de <b>São Paulo</b>, que são 18 das 35 da lista.`],
+ [`${fmt(inter.pct_top5_mencoes_matriz,1)}%`,`das menções às 35 no <b>${inter.empresa}</b> vêm de cinco universidades: ${inter.top_universidades.split(', ').map(name).join(', ')}.`],
+ [`${fmt(unicamp.profissionais)}`,`menções da <b>Unicamp</b> e ${fmt(ita.profissionais)} do <b>ITA</b>. Eles não estavam ausentes. Estavam fora do corte.`],
+ [`${fmt(hot.mencoes_por_100_funcionarios_linkedin,1)} a ${fmt(sales.mencoes_por_100_funcionarios_linkedin,1)}`,`menções às 35 por 100 funcionários no LinkedIn, de <b>${hot.empresa}</b> a <b>${sales.empresa}</b>. A lista alcança empresas de formas muito diferentes.`]
+ ]:[
+ [`${fmt(pub.big_tech,1)}%`,`of <b>big-tech</b> mentions are from public universities in the matrix. The old top 5 showed 17.4%.`],
+ [`${fmt(pub.banco_tradicional,1)}%`,`of <b>traditional-bank</b> mentions are public. The old view showed 0%.`],
+ [`${fmt(sp.pct_mencoes,1)}%`,`of mentions come from <b>São Paulo state</b> universities, 18 of the 35 on the list.`],
+ [`${fmt(inter.pct_top5_mencoes_matriz,1)}%`,`of mentions to the 35 at <b>${inter.empresa}</b> come from five universities: ${inter.top_universidades.split(', ').map(name).join(', ')}.`],
+ [`${fmt(unicamp.profissionais)}`,`mentions for <b>Unicamp</b> and ${fmt(ita.profissionais)} for <b>ITA</b>. They were not absent. They were outside the cut.`],
+ [`${fmt(hot.mencoes_por_100_funcionarios_linkedin,1)} to ${fmt(sales.mencoes_por_100_funcionarios_linkedin,1)}`,`mentions to the 35 per 100 LinkedIn employees, from <b>${hot.empresa}</b> to <b>${sales.empresa}</b>. The list reaches companies very unevenly.`]
+ ];
+ return items.map(([b,s])=>`<div class="fact"><b class="big">${b}</b><span>${s}</span></div>`).join('');
 }
-
-function curiosidades() {
-  const c = D.curiosidades, f = t().cur, e = c.empresas_por_universidade;
-  const top = Object.keys(e)[0];
-  const razao = Math.round(c.maior_universidade.ex_alunos / c.menor_universidade.ex_alunos);
-  const items = [
-    f.fgv(e[top], c.n_empresas, top), f.usp(e.USP || 0, c.n_empresas),
-    f.ausentes(c.sem_top5.length, c.n_universidades_estudo, ausentesMaiores()), f.dep(c.dependencia_maxima),
-    f.celula(c.celula_maior_taxa), f.sempub(c.empresas_sem_publica_no_top5.length, c.n_empresas),
-    f.tam(c.maior_universidade.sigla, c.menor_universidade.sigla, razao)
-  ];
-  return items.map(([b, s]) => `<div class="fact"><b class="big">${b}</b><span>${s}</span></div>`).join("");
+function ranking(){
+ let rows=matrix().filter(r=>state.fgv||!r.pagina_nao_comparavel||state.measure==='profissionais'||state.measure==='pct_em_bancos');
+ rows=[...rows].sort((a,b)=>b[state.measure]-a[state.measure]);
+ const dec=state.measure==='pct_em_bancos'?1:0,suffix=state.measure==='pct_em_bancos'?'%':'';
+ const bars=barRows(rows.slice(0,15).map(r=>({label:name(r.sigla),note:typeNote(r)+(r.alerta_pagina&&!r.pagina_nao_comparavel?' · ⚠':''),tipo:r.tipo,value:r[state.measure],display:fmt(r[state.measure],dec)+suffix})));
+ const table=`<details><summary>${L==='pt'?'Tabela completa':'Full table'} (${rows.length})</summary><div class="tw"><table><thead><tr><th>#</th><th>${t().pickUni}</th><th>${L==='pt'?'Tipo':'Type'}</th><th class="num">${t().measures[state.measure]}</th><th class="num">${L==='pt'?'Formados áreas-alvo':'Target graduates'}</th><th class="num">${L==='pt'?'Todos os formados':'All graduates'}</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(name(r.sigla))}</td><td>${typeNote(r)}</td><td class="num">${fmt(r[state.measure],dec)}${suffix}</td><td class="num">${fmt(r.formados_areas_alvo_2025)}</td><td class="num">${fmt(r.formados_2025)}</td></tr>`).join('')}</tbody></table></div></details>`;
+ return `<div class="tabs" id="measures">${Object.entries(t().measures).map(([k,v])=>`<button data-m="${k}" class="${k===state.measure?'on':''}" aria-pressed="${k===state.measure}">${v}</button>`).join('')}<button id="fgv" class="${state.fgv?'on':''}" aria-pressed="${state.fgv}">${state.fgv?t().fgvOn:t().fgvOff}</button></div>${bars}<p class="legend">${t().topNote} ⚠ = ${L==='pt'?'página do LinkedIn muito acima da mediana por formado anual':'LinkedIn page far above the median per yearly graduate'}.</p>${table}`;
 }
-
-function expCo() {
-  const rows = D.base.filter(r => r.empresa === state.co).sort((a, b) => b.funcionarios_formados - a.funcionarios_formados);
-  const max = rows[0] ? rows[0].funcionarios_formados : 1;
-  return rows.map(r => `<div class="row"><b>${esc(clean(r.sigla))}</b><div class="bar ${r.tipo === "publica" ? "" : r.tipo === "privada" ? "priv" : "out"}" style="width:${Math.max(1.5, 100 * r.funcionarios_formados / max)}%"></div><div class="num">${fmt(r.pct_da_empresa, 1)}%</div></div>`).join("") +
-    legend() + `<div class="legend">% ${t().ofCo}</div>`;
+function expCo(){
+ const rows=longa().filter(r=>r.empresa===state.co).sort((a,b)=>b.profissionais-a.profissionais);
+ return barRows(rows.map(r=>({label:name(r.sigla),note:typeNote(r),tipo:r.tipo,value:r.profissionais,display:fmt(r.pct_das_mencoes_matriz_empresa,1)+'%'})))+`<p class="legend">% ${t().ofMatrix}. ${rows.reduce((s,r)=>s+r.profissionais,0).toLocaleString(L==='en'?'en-US':'pt-BR')} ${t().mentions}.</p>`;
 }
-
-function expUni() {
-  const rows = D.base.filter(r => r.sigla === state.uni).sort((a, b) => b.pct_da_empresa - a.pct_da_empresa);
-  if (!rows.length) return `<p class="sub">${t().noneTop5}</p>`;
-  const max = rows[0].pct_da_empresa;
-  return `<p>${t().appears(rows.length)}</p>` + rows.map(r => `<div class="row"><b>${esc(r.empresa)}</b><div class="bar ${r.tipo === "publica" ? "" : r.tipo === "privada" ? "priv" : "out"}" style="width:${Math.max(1.5, 100 * r.pct_da_empresa / max)}%"></div><div class="num">${fmt(r.pct_da_empresa, 1)}%</div></div>`).join("") +
-    `<p class="legend">${t().notIn(rows.length, D.curiosidades.n_empresas)}</p>`;
+function expUni(){
+ const rows=longa().filter(r=>r.sigla===state.uni).sort((a,b)=>b.profissionais-a.profissionais);
+ return barRows(rows.map(r=>({label:r.empresa,note:t().cats[r.categoria],tipo:r.tipo,value:r.profissionais,display:fmt(r.profissionais)})))+`<p class="legend">${fmt(rows.reduce((s,r)=>s+r.profissionais,0))} ${t().mentions} · ${rows.filter(r=>r.profissionais===0).length} ${L==='pt'?'zeros explícitos':'explicit zeros'}.</p>`;
 }
-
-function scatter() {
-  const rows = D.ranking_geral.filter(r => r.ex_alunos_linkedin && r.profissionais);
-  const W = 640, H = 340, m = { l: 56, r: 16, t: 14, b: 40 };
-  const xs = rows.map(r => Math.log10(r.ex_alunos_linkedin)), ys = rows.map(r => Math.log10(r.profissionais));
-  const x0 = Math.floor(Math.min(...xs) * 2) / 2 - 0.1, x1 = Math.ceil(Math.max(...xs) * 2) / 2 + 0.1;
-  const y0 = Math.floor(Math.min(...ys)) - 0.1, y1 = Math.ceil(Math.max(...ys)) + 0.1;
-  const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b);
-  let g = "";
-  for (let v = Math.ceil(x0); v <= x1; v++) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="#1f4a33"/><text x="${X(v)}" y="${H - m.b + 16}" text-anchor="middle">${fmt(10 ** v)}</text>`;
-  for (let v = Math.ceil(y0); v <= y1; v++) g += `<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W - m.r}" stroke="#1f4a33"/><text y="${Y(v) + 4}" x="${m.l - 6}" text-anchor="end">${fmt(10 ** v)}</text>`;
-  g += `<text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle">${t().alumni} (log)</text><text transform="translate(12 ${H / 2}) rotate(-90)" text-anchor="middle">${t().pros} (log)</text>`;
-  const dots = rows.map(r => {
-    const tip = `<b>${esc(r.sigla)}</b> · ${fmt(r.ex_alunos_linkedin)} ${t().alumni}<br>${fmt(r.profissionais)} ${t().pros} · ${r.empresas_com_dado} ${t().companies}`;
-    return `<circle cx="${X(Math.log10(r.ex_alunos_linkedin))}" cy="${Y(Math.log10(r.profissionais))}" r="${5 + r.empresas_com_dado * 0.45}" fill="${r.tipo === "publica" ? "#C5F03A" : "#9DB3A4"}" fill-opacity=".8" stroke="#0D2619" data-tip='${tip.replace(/'/g, "&#39;")}'/><text x="${X(Math.log10(r.ex_alunos_linkedin)) + 8}" y="${Y(Math.log10(r.profissionais)) - 7}" style="font-size:10px">${esc(r.sigla)}</text>`;
-  }).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t().scatTitle}">${g}${dots}</svg>` + legend();
+function scatter(){
+ const rows=matrix().filter(r=>r.ex_alunos_linkedin&&r.profissionais),W=640,H=340,m={l:56,r:16,t:14,b:42};
+ const xs=rows.map(r=>Math.log10(r.ex_alunos_linkedin)),ys=rows.map(r=>Math.log10(r.profissionais));
+ const x0=Math.floor(Math.min(...xs)*2)/2-.1,x1=Math.ceil(Math.max(...xs)*2)/2+.1,y0=Math.floor(Math.min(...ys))-.1,y1=Math.ceil(Math.max(...ys))+.1;
+ const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);let g='';
+ for(let v=Math.ceil(x0);v<=x1;v++)g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="#1f4a33"/><text x="${X(v)}" y="${H-m.b+16}" text-anchor="middle">${fmt(10**v)}</text>`;
+ for(let v=Math.ceil(y0);v<=y1;v++)g+=`<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W-m.r}" stroke="#1f4a33"/><text y="${Y(v)+4}" x="${m.l-6}" text-anchor="end">${fmt(10**v)}</text>`;
+ g+=`<text x="${(W+m.l)/2}" y="${H-4}" text-anchor="middle">${t().alumni} (log)</text><text transform="translate(12 ${H/2}) rotate(-90)" text-anchor="middle">${t().pros} (log)</text>`;
+ const dots=rows.map(r=>{const tip=`<b>${esc(name(r.sigla))}</b> · ${fmt(r.ex_alunos_linkedin)} ${t().alumni}<br>${fmt(r.profissionais)} ${t().pros} · ${typeNote(r)}`;return `<circle tabindex="0" role="img" aria-label="${esc(name(r.sigla))}: ${fmt(r.ex_alunos_linkedin)} ${t().alumni}, ${fmt(r.profissionais)} ${t().pros}" cx="${X(Math.log10(r.ex_alunos_linkedin))}" cy="${Y(Math.log10(r.profissionais))}" r="7" fill="${r.tipo==='publica'?'#C5F03A':'#9DB3A4'}" fill-opacity=".85" stroke="#0D2619" data-tip='${tip.replace(/'/g,'&#39;')}'/><text x="${X(Math.log10(r.ex_alunos_linkedin))+8}" y="${Y(Math.log10(r.profissionais))-7}" style="font-size:10px">${esc(name(r.sigla))}</text>`}).join('');
+ const table=`<details><summary>${L==='pt'?'Tabela equivalente do gráfico':'Chart data table'}</summary><div class="tw"><table><thead><tr><th>${t().pickUni}</th><th class="num">${t().alumni}</th><th class="num">${t().pros}</th></tr></thead><tbody>${[...rows].sort((a,b)=>b.profissionais-a.profissionais).map(r=>`<tr><td>${esc(name(r.sigla))}</td><td class="num">${fmt(r.ex_alunos_linkedin)}</td><td class="num">${fmt(r.profissionais)}</td></tr>`).join('')}</tbody></table></div></details>`;
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t().scatT}">${g}${dots}</svg>${legend()}${table}`;
 }
-
-function conc() {
-  return `<div class="tw"><table><thead><tr><th>${t().cCo}</th><th>${t().cTop}</th><th class="num">${t().cPct}</th><th class="num">${t().cPub}</th></tr></thead><tbody>` +
-    D.concentracao.map(c => `<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades)}</td><td class="num">${fmt(c.pct_top5, 1)}</td><td class="num">${fmt(c.pct_publicas_listadas, 0)}</td></tr>`).join("") +
-    `</tbody></table></div><div class="legend">${t().cNote}</div>`;
+const Q={n:0,score:0,round:null,done:false,started:false};
+const shuf=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+function newRound(){const companies=[...new Set(longa().map(r=>r.empresa))],e=shuf(companies)[0],rows=longa().filter(r=>r.empresa===e).sort((a,b)=>b.profissionais-a.profissionais);return{e,rows,correct:rows[0].sigla,opts:shuf([rows[0].sigla,...shuf(rows.slice(1)).slice(0,3).map(r=>r.sigla)]),picked:null}}
+function quizStart(){const el=document.getElementById('quiz');if(!el)return;if(!Q.started){el.innerHTML=`<button class="chipbtn" id="qgo">${t().start}</button>`;document.getElementById('qgo').onclick=()=>{Object.assign(Q,{n:0,score:0,started:true,done:false,round:newRound()});quizDraw()}}else quizDraw()}
+function quizDraw(){const el=document.getElementById('quiz'),r=Q.round;if(Q.done){el.innerHTML=`<p><b>${t().end(Q.score,5)}</b></p><button class="chipbtn" id="qagain">${t().again}</button>`;document.getElementById('qagain').onclick=()=>{Object.assign(Q,{n:0,score:0,done:false,round:newRound()});quizDraw()};return}
+ const ans=r.picked!=null;el.innerHTML=`<p class="legend">${Q.n+1}/5</p><p>${t().quizQ(esc(r.e))}</p><div class="tabs">${r.opts.map(o=>`<button data-o="${esc(o)}" aria-pressed="${r.picked===o}" class="${ans?(o===r.correct?'on':o===r.picked?'bad':''):''}">${esc(name(o))}</button>`).join('')}</div>`+(ans?`<p><b>${r.picked===r.correct?t().right:t().wrong}</b> ${t().top} ${r.rows.slice(0,5).map(x=>esc(name(x.sigla))+' ('+fmt(x.profissionais)+')').join(', ')}</p><button class="chipbtn" id="qnext">${t().next}</button>`:'');
+ el.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(ans)return;r.picked=b.dataset.o;if(r.picked===r.correct)Q.score++;quizDraw()});
+ const nx=document.getElementById('qnext');if(nx)nx.onclick=()=>{Q.n++;if(Q.n>=5)Q.done=true;else Q.round=newRound();quizDraw()}}
+function externos(){
+ const E=D.externos,inf=E.inflacao_linkedin.slice(0,12);
+ const med=[...E.inflacao_linkedin].sort((a,b)=>a.ex_alunos_por_formado_ano-b.ex_alunos_por_formado_ano)[17].ex_alunos_por_formado_ano;
+ const sens=matrix().filter(r=>!r.pagina_nao_comparavel).sort((a,b)=>b.tech_fintech_por_100_formados-a.tech_fintech_por_100_formados).slice(0,12);
+ const ruf=E.ruf_matriz,s=ruf.spearman;
+ const facetCats=E.perfil_categorias,perf=E.perfil_empresas;
+ return `<h2>${t().extT}</h2><p class="sub">${t().extS}</p>
+ <h3>${t().infT}</h3><p class="sub">${t().infS} ${L==='pt'?'Mediana das 35':'Median of the 35'}: ${fmt(med)}.</p><div class="card">${barRows(inf.map(r=>({label:name(r.sigla),note:typeNote(r),tipo:r.tipo,value:r.ex_alunos_por_formado_ano,display:fmt(r.ex_alunos_por_formado_ano)})))}</div>
+ <h3>${t().sensT}</h3><p class="sub">${t().sensS}</p><div class="card tw"><table><thead><tr><th>${t().pickUni}</th><th class="num">${L==='pt'?'Áreas-alvo':'Target fields'}</th><th class="num">${L==='pt'?'Todos':'All'}</th><th class="num">${L==='pt'?'Posições':'Ranks'}</th><th class="num">${L==='pt'?'Denominadores':'Denominators'}</th><th class="num">% ${L==='pt'?'áreas-alvo':'target'}</th></tr></thead><tbody>
+ ${sens.map(r=>`<tr><td>${esc(name(r.sigla))}</td><td class="num"><b>${fmt(r.tech_fintech_por_100_formados)}</b></td><td class="num">${fmt(r.tech_fintech_por_100_formados_todos)}</td><td class="num">${r.rank_min_sensibilidade}º a ${r.rank_max_sensibilidade}º</td><td class="num">${fmt(r.formados_areas_alvo_2025)} / ${fmt(r.formados_2025)}</td><td class="num">${fmt(r.pct_formados_areas_alvo)}%</td></tr>`).join('')}</tbody></table></div>
+ <h3>${t().rufT}</h3><p class="sub">${t().rufS}</p><div class="card"><p>Spearman: ${L==='pt'?'por mil ex-alunos':'per 1,000 alumni'} <b>${fmt(s.por_mil_ex_alunos,2)}</b> · ${L==='pt'?'por 100 formados nas áreas-alvo':'per 100 target-field graduates'} <b>${fmt(s.por_100_formados_alvo,2)}</b> · ${L==='pt'?'sem bancos':'without banks'} <b>${fmt(s.sem_bancos_por_100_formados_alvo,2)}</b> (${ruf.n} ${L==='pt'?'universidades':'universities'}).</p>
+ <details><summary>${L==='pt'?'Tabela RUF x matriz':'RUF x matrix table'}</summary><div class="tw"><table><thead><tr><th>${t().pickUni}</th><th class="num">${L==='pt'?'Neste estudo':'This study'}</th><th class="num">RUF Mercado</th><th class="num">${L==='pt'?'Diferença':'Difference'}</th></tr></thead><tbody>${ruf.tabela.map(r=>`<tr><td>${esc(name(r.sigla))}</td><td class="num">${r.rank_estudo}º</td><td class="num">${r.rank_ruf_mercado}º</td><td class="num">${r.diferenca>0?'+':''}${r.diferenca}</td></tr>`).join('')}</tbody></table></div></details></div>
+ <h3>${t().covT}</h3><p class="sub">${t().covS}</p><div class="card tw"><table><thead><tr><th>${t().pickCo}</th><th class="num">LinkedIn Brasil</th><th class="num">${L==='pt'?'Referência':'Reference'}</th><th class="num">${L==='pt'?'Razão':'Ratio'}</th><th>${L==='pt'?'Escopo e data':'Scope and date'}</th></tr></thead><tbody>
+ ${E.cobertura.map(r=>`<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.funcionarios_brasil_linkedin)}</td><td class="num">${fmt(r.funcionarios_oficial)}</td><td class="num"><b>${fmt(r.razao_linkedin_referencia_pct)}%</b></td><td>${esc(r.abrangencia)} · ${esc(r.data_referencia)}</td></tr>`).join('')}</tbody></table></div>
+ <h3>${t().facetT}</h3><p class="sub">${t().facetS}</p>
+ <div class="card tw"><table><thead><tr><th>${L==='pt'?'Categoria':'Category'}</th><th class="num">${L==='pt'?'Estudou tecnologia':'Studied technology'}</th><th class="num">${L==='pt'?'Estudou engenharia':'Studied engineering'}</th><th class="num">${L==='pt'?'Função técnica':'Technical function'}</th><th class="num">${L==='pt'?'Denominadores':'Denominators'}</th></tr></thead><tbody>
+ ${facetCats.map(r=>`<tr><td>${t().cats[r.categoria]}</td><td class="num">${fmt(r.pct_estudou_tecnologia,1)}%</td><td class="num">${fmt(r.pct_estudou_engenharia,1)}%</td><td class="num"><b>${fmt(r.pct_funcao_tecnica,1)}%</b></td><td class="num">${fmt(r.denominador_15_itens_estudaram)} / ${fmt(r.denominador_15_itens_fazem)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card tw"><table><thead><tr><th>${t().pickCo}</th><th class="num">${L==='pt'?'Estudou tecnologia':'Studied technology'}</th><th class="num">${L==='pt'?'Função técnica':'Technical function'}</th><th>${L==='pt'?'Curso mais comum entre os 15':'Most common field among the 15'}</th><th class="num">${L==='pt'?'Numerador / denominador função':'Function numerator / denominator'}</th></tr></thead><tbody>
+ ${perf.map(r=>`<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.pct_estudou_tecnologia)}%</td><td class="num"><b>${fmt(r.pct_funcao_tecnica)}%</b></td><td>${esc(course(r.curso_mais_comum))}</td><td class="num">${fmt(r.n_funcao_tecnica)} / ${fmt(r.denominador_15_itens_fazem)}</td></tr>`).join('')}</tbody></table></div>`;
 }
-
-const Q = { n: 0, score: 0, round: null, done: false, started: false };
-const shuf = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
-function newRound() {
-  const base = D.base, emp = [...new Set(base.map(r => r.empresa))];
-  for (let k = 0; k < 50; k++) {
-    const e = shuf(emp)[0], rows = base.filter(r => r.empresa === e).sort((a, b) => b.funcionarios_formados - a.funcionarios_formados);
-    const top = rows[0], inTop = new Set(rows.map(r => r.sigla));
-    const outs = shuf(D.universidades.map(u => u.sigla).filter(x => !inTop.has(x))).slice(0, 3);
-    if (outs.length === 3) return { e, rows, correct: top.sigla, opts: shuf([top.sigla, ...outs]), picked: null };
-  }
+function render(){
+ document.documentElement.lang=L==='en'?'en':'pt-BR';
+ document.querySelectorAll('.lang button').forEach(b=>{b.classList.toggle('on',b.dataset.l===L);b.setAttribute('aria-pressed',b.dataset.l===L)});
+ document.getElementById('h1').innerHTML=t().h1;document.getElementById('lead').textContent=t().lead;document.getElementById('warn').innerHTML=t().warn;
+ const app=document.getElementById('app');if(!D){app.innerHTML=`<div class="card">${t().loading}</div>`;return}
+ const R=D.externos.resumo_matriz,companies=[...new Set(longa().map(r=>r.empresa))].sort(),unis=matrix().map(r=>r.sigla).sort((a,b)=>name(a).localeCompare(name(b)));
+ state.co=state.co||companies[0];state.uni=state.uni||'USP';
+ const geo=barRows(R.por_uf.map(r=>({label:r.uf,note:'',tipo:'publica',value:r.profissionais,display:fmt(r.pct_mencoes,1)+'%'})));
+ const pvp=barRows(R.publicas_por_categoria.map(r=>({label:t().cats[r.categoria],note:'',tipo:'publica',value:r.pct_publica,display:fmt(r.pct_publica,1)+'%'})));
+ const conc=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th>${L==='pt'?'Cinco maiores entre as 35':'Five largest among the 35'}</th><th class="num">% ${L==='pt'?'das menções':'of mentions'}</th><th class="num">% ${t().pub}</th></tr></thead><tbody>${R.concentracao.map(c=>`<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades.split(', ').map(name).join(', '))}</td><td class="num">${fmt(c.pct_top5_mencoes_matriz,1)}</td><td class="num">${fmt(c.pct_publica,1)}</td></tr>`).join('')}</tbody></table></div>`;
+ const cov=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th class="num">${L==='pt'?'Menções às 35':'Mentions to the 35'}</th><th class="num">${L==='pt'?'Funcionários LinkedIn Brasil':'LinkedIn Brazil employees'}</th><th class="num">${L==='pt'?'Por 100 funcionários':'Per 100 employees'}</th></tr></thead><tbody>${R.cobertura_matriz.map(c=>`<tr><td>${esc(c.empresa)}</td><td class="num">${fmt(c.mencoes_35_universidades)}</td><td class="num">${fmt(c.funcionarios_brasil_linkedin)}</td><td class="num"><b>${fmt(c.mencoes_por_100_funcionarios_linkedin,1)}</b></td></tr>`).join('')}</tbody></table></div>`;
+ const recon=D.externos.reconciliacao,out=D.curiosidades.outras_top.map(o=>`<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join('');
+ app.innerHTML=`${story()}
+ <h2>${t().curT}</h2><p class="sub">${t().curS}</p><div class="grid">${curiosidades()}</div>
+ <h2 id="completa">${t().rankT}</h2><p class="sub">${t().rankS}</p><div class="card" id="ranking">${ranking()}</div>
+ <h2>${t().expCoT}</h2><p class="sub">${t().expCoS}</p><div class="card"><select id="selco" aria-label="${t().pickCo}">${companies.map(e=>`<option ${e===state.co?'selected':''}>${esc(e)}</option>`).join('')}</select><div id="outco" style="margin-top:12px">${expCo()}</div></div>
+ <h2>${t().expUniT}</h2><p class="sub">${t().expUniS}</p><div class="card"><select id="seluni" aria-label="${t().pickUni}">${unis.map(u=>`<option value="${esc(u)}" ${u===state.uni?'selected':''}>${esc(name(u))}</option>`).join('')}</select><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
+ <h2>${t().geoT}</h2><p class="sub">${t().geoS}</p><div class="card">${geo}</div>
+ <h2>${t().pvpT}</h2><p class="sub">${t().pvpS}</p><div class="card">${pvp}</div>
+ <h2>${t().concT}</h2><p class="sub">${t().concS}</p><div class="card">${conc}</div>
+ <h2>${t().coverageT}</h2><p class="sub">${t().coverageS}</p><div class="card">${cov}</div>
+ <h2>${t().scatT}</h2><p class="sub">${t().scatS}</p><div class="card">${scatter()}</div>
+ <h2>${t().quizT}</h2><p class="sub">${t().quizS}</p><div class="card" id="quiz"></div>
+ ${externos()}
+ <h2>${t().histT}</h2><p class="sub">${t().histS}</p><div class="card"><p>${L==='pt'?`Comparamos ${recon.pares_comparados} pares presentes nas duas coletas. ${recon.pares_diferentes} mudaram, a maioria por poucos profissionais. As maiores diferenças estão nos bancos e são compatíveis com datas e divergências internas do LinkedIn.`:`We compared ${recon.pares_comparados} pairs present in both collections. ${recon.pares_diferentes} changed, most by a few professionals. The largest differences are at banks and fit different dates and internal LinkedIn disagreements.`}</p>
+ <div class="tw"><table><thead><tr><th>${t().pickCo}</th><th>${t().pickUni}</th><th class="num">Top 5</th><th class="num">${L==='pt'?'Matriz':'Matrix'}</th><th class="num">${L==='pt'?'Diferença':'Difference'}</th></tr></thead><tbody>${recon.maiores_diferencas.map(r=>`<tr><td>${esc(r.empresa)}</td><td>${esc(name(r.sigla))}</td><td class="num">${fmt(r.primeira_coleta)}</td><td class="num">${fmt(r.matriz_completa)}</td><td class="num">${fmt(r.diferenca_matriz_menos_primeira)}</td></tr>`).join('')}</tbody></table></div>
+ <h3>${L==='pt'?'Instituições fortes fora da lista de 35':'Strong institutions outside the list of 35'}</h3><p>${out}</p></div>
+ <h2>${t().downT}</h2><p class="sub">${t().downS}</p><div class="card downloads">
+ <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a><a href="data/facetas_empresas.csv">facetas_empresas.csv</a><a href="data/ranking_matriz.csv">ranking_matriz.csv</a><a href="data/perfil_categorias_ponderado.csv">perfil_categorias_ponderado.csv</a><a href="data/reconciliacao_coletas.csv">reconciliacao_coletas.csv</a><a href="data/contra_ruf_matriz.csv">contra_ruf_matriz.csv</a><a href="data/dicionario_dados.md">dicionario_dados.md</a><a href="data/resultados.json">resultados.json</a></div>
+ <h2>${t().faqT}</h2>${t().faq.map(([q,a])=>`<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join('')}
+ <h2>${t().limT}</h2><ul class="lim">${t().lim.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ document.getElementById('foot').innerHTML=t().foot(D);
+ document.getElementById('measures').onclick=e=>{if(e.target.dataset.m){state.measure=e.target.dataset.m;render()}else if(e.target.id==='fgv'){state.fgv=!state.fgv;render()}};
+ document.getElementById('selco').onchange=e=>{state.co=e.target.value;document.getElementById('outco').innerHTML=expCo()};
+ document.getElementById('seluni').onchange=e=>{state.uni=e.target.value;document.getElementById('outuni').innerHTML=expUni()};
+ quizStart();
 }
-function quizStart() { const el = document.getElementById("quiz"); if (!el) return; if (!Q.started) { el.innerHTML = `<button class="chipbtn" id="qgo">${t().quizStart}</button>`; document.getElementById("qgo").onclick = () => { Object.assign(Q, { n: 0, score: 0, started: true, done: false, round: newRound() }); quizDraw(); }; } else quizDraw(); }
-function quizDraw() {
-  const el = document.getElementById("quiz"), r = Q.round;
-  if (Q.done) { el.innerHTML = `<p><b>${t().quizEnd(Q.score, 5)}</b></p><button class="chipbtn" id="qagain">${t().quizAgain}</button>`; document.getElementById("qagain").onclick = () => { Object.assign(Q, { n: 0, score: 0, done: false, round: newRound() }); quizDraw(); }; return; }
-  const ans = r.picked != null;
-  el.innerHTML = `<p class="legend">${Q.n + 1}/5</p><p>${t().quizQ(esc(r.e))}</p><div class="tabs">${r.opts.map(o => `<button data-o="${esc(o)}" class="${ans ? (o === r.correct ? "on" : o === r.picked ? "bad" : "") : ""}">${esc(clean(o))}</button>`).join("")}</div>` +
-    (ans ? `<p><b>${r.picked === r.correct ? t().quizRight : t().quizWrong}</b> ${t().quizTop} ${r.rows.map(x => esc(clean(x.sigla)) + " (" + fmt(x.funcionarios_formados) + ")").join(", ")}</p><button class="chipbtn" id="qnext">${t().quizNext}</button>` : "");
-  el.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { if (ans) return; r.picked = b.dataset.o; if (r.picked === r.correct) Q.score++; quizDraw(); });
-  const nx = document.getElementById("qnext"); if (nx) nx.onclick = () => { Q.n++; if (Q.n >= 5) Q.done = true; else Q.round = newRound(); quizDraw(); };
-}
-
-
-function externosHtml() {
-  const E = D.externos, x = t().ext;
-  if (!E) return "";
-  const barsGen = (rows, campo, dec, lab = r => r.sigla) => { const m = Math.max(...rows.map(r => r[campo])); return rows.map(r => `<div class="row"><b>${esc(lab(r))}</b><div class="bar ${r.tipo === "privada" ? "priv" : ""}" style="width:${Math.max(1.5, 100 * r[campo] / m)}%"></div><div class="num">${fmt(r[campo], dec)}</div></div>`).join(""); };
-  const inf = E.inflacao_linkedin.slice(0, 12);
-  const pfAll = E.por_formado.filter(r => r.por_100_formados_alvo != null);
-  const lim = pfAll.length > 1 ? pfAll[1].por_100_formados_alvo * 1.6 : Infinity;
-  const fora = pfAll.filter(r => r.por_100_formados_alvo > lim), pf = pfAll.filter(r => r.por_100_formados_alvo <= lim).slice(0, 12);
-  const ruf = E.ruf.tabela.map(r => `<tr><td>${esc(r.sigla)}</td><td class="num">${r.rank_estudo}º</td><td class="num">${r.rank_ruf_mercado}º</td><td class="num">${r.diferenca > 0 ? "+" : ""}${r.diferenca}</td></tr>`).join("");
-  const cov = E.cobertura.map(r => `<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.funcionarios_brasil_linkedin)}</td><td class="num">${fmt(r.funcionarios_oficial)}</td><td class="num"><b>${fmt(r.cobertura_pct, 0)}%</b></td><td>${esc(r.abrangencia)}</td></tr>`).join("");
-  let mat = `<p class="sub">${x.matWait}</p>`;
-  if (E.matriz_status === "ok") {
-    const mp = E.matriz.filter(r => r.por_100_formados_alvo != null).sort((a, b) => b.por_100_formados_alvo - a.por_100_formados_alvo);
-    const mlim = mp.length > 1 ? mp[1].por_100_formados_alvo * 1.6 : Infinity;
-    const mfora = mp.filter(r => r.por_100_formados_alvo > mlim);
-    mat = `<p class="sub">${x.matN(E.matriz.length)}</p><h3>${x.matTot}</h3>${barsGen(E.matriz.slice(0, 19), "profissionais", 0)}<h3>${x.matPf}</h3>${barsGen(mp.filter(r => r.por_100_formados_alvo <= mlim), "por_100_formados_alvo", 0)}${mfora.map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.por_100_formados_alvo, 0))}</p>`).join("")}`;
-    const mt = E.matriz.filter(r => r.tech_fintech_por_100_formados != null).sort((a, b) => b.tech_fintech_por_100_formados - a.tech_fintech_por_100_formados);
-    const tlim = mt.length > 1 ? mt[1].tech_fintech_por_100_formados * 1.6 : Infinity;
-    mat += `<h3>${x.matTech}</h3><p class="sub">${x.matTechS}</p>${barsGen(mt.filter(r => r.tech_fintech_por_100_formados <= tlim), "tech_fintech_por_100_formados", 0)}${mt.filter(r => r.tech_fintech_por_100_formados > tlim).map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.tech_fintech_por_100_formados, 0))}</p>`).join("")}`;
-    const mb = [...E.matriz].sort((a, b) => b.pct_em_bancos - a.pct_em_bancos).slice(0, 10);
-    mat += `<h3>${x.matBank}</h3><p class="sub">${x.matBankS}</p>${barsGen(mb, "pct_em_bancos", 0)}`;
-  }
-  const P = E.perfil_empresas || [];
-  if (P.length) {
-    mat += `</div><h3>${x.perfT}</h3><p class="sub">${x.perfS}</p><div class="card tw"><table><thead><tr><th>${x.cE}</th><th class="num">${x.pTec}</th><th class="num">${x.pFun}</th><th>${x.pCur}</th></tr></thead><tbody>${P.map(r => `<tr><td>${esc(r.empresa)}</td><td class="num">${fmt(r.pct_estudou_tecnologia, 0)}%</td><td class="num"><b>${fmt(r.pct_funcao_tecnica, 0)}%</b></td><td>${esc(r.curso_mais_comum)}</td></tr>`).join("")}</tbody></table><p class="legend">${x.perfN}</p>`;
-  }
-  return `<h2>${x.title}</h2><p class="sub">${x.sub}</p>
-    <h3>${x.infT}</h3><p class="sub">${x.infS}</p><div class="card">${barsGen(inf, "ex_alunos_por_formado_ano", 0)}</div>
-    <h3>${x.pfT}</h3><p class="sub">${x.pfS}</p><div class="card">${barsGen(pf, "por_100_formados_alvo", 1)}${fora.map(r => `<p class="legend">${x.pfOut(esc(r.sigla), fmt(r.por_100_formados_alvo, 0))}</p>`).join("")}</div>
-    <h3>${x.rufT}</h3><p class="sub">${x.rufS}</p><div class="card"><table><thead><tr><th>${x.rU}</th><th class="num">${x.rE}</th><th class="num">${x.rR}</th><th class="num">${x.rD}</th></tr></thead><tbody>${ruf}</tbody></table><p class="legend">${x.rufRho(E.ruf.spearman, E.ruf.n)}</p></div>
-    <h3>${x.covT}</h3><p class="sub">${x.covS}</p><div class="card tw"><table><thead><tr><th>${x.cE}</th><th class="num">${x.cL}</th><th class="num">${x.cO}</th><th class="num">${x.cP}</th><th>${x.cA}</th></tr></thead><tbody>${cov}</tbody></table></div>
-    <h3>${x.matT}</h3><div class="card">${mat}</div>`;
-}
-
-
-function storyHtml() {
-  const x = t().story, M = (D.externos && D.externos.matriz) || [];
-  const nome = { PUCRS: 'PUCRS', PUCRIO: 'PUC-Rio', PUCSP: 'PUC-SP', INSPER: 'Insper', ITA: 'ITA' };
-  const r = M.filter(z => z.sigla !== 'FGV' && z.tech_fintech_por_100_formados != null).sort((a, b) => b.tech_fintech_por_100_formados - a.tech_fintech_por_100_formados);
-  if (!r.length) return '';
-  const top = r.slice(0, 5).map(z => `${esc(nome[z.sigla] || z.sigla)} (${fmt(z.tech_fintech_por_100_formados, 0)})`).join(', ');
-  const usp = r.findIndex(z => z.sigla === 'USP') + 1;
-  const steps = x.steps.map(([h, b], i) => `<div class="row" style="grid-template-columns:34px 1fr;align-items:start"><b style="color:var(--lime);font-size:20px">${i + 1}</b><div><b>${h}</b><br>${b === null ? x.result(top, usp) : b}</div></div>`).join('');
-  return `<h2>${x.title}</h2><div class="card">${steps}<p class="legend"><a href="#completa">${x.jump}</a></p></div>`;
-}
-
-function render() {
-  document.documentElement.lang = L === "en" ? "en" : "pt-BR";
-  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
-  document.getElementById("h1").innerHTML = t().h1;
-  document.getElementById("lead").textContent = t().lead;
-  document.getElementById("warn").innerHTML = t().warn;
-  const app = document.getElementById("app");
-  if (!D) { app.innerHTML = `<div class="card">${t().loading}</div>`; return; }
-  if (D.status !== "ok") { app.innerHTML = `<div class="card">…</div>`; return; }
-  const nomes = { geral: t().all, ...D.categorias };
-  const catNames = L === "en" ? { big_tech: "Big techs", tech_br: "Brazilian techs", fintech: "Fintechs", banco_tradicional: "Traditional banks" } : D.categorias;
-  const label = k => k === "geral" ? t().all : catNames[k];
-  const empresas = [...new Set(D.base.map(r => r.empresa))].sort();
-  const unis = [...D.universidades.map(u => u.sigla), ...[...new Set(D.base.map(r => r.sigla))].filter(s => s.startsWith("OUTRA"))].filter((v, i, a) => a.indexOf(v) === i);
-  state.co = state.co || empresas[0]; state.uni = state.uni || "UNICAMP";
-  const cats = ["geral", ...Object.keys(D.categorias)];
-  const pvp = D.publica_vs_privada.map(p => `<div class="row"><b>${esc(catNames[p.categoria] || p.categoria)}</b><div class="bar" style="width:${Math.max(1, p.pct_publica)}%"></div><div class="num">${fmt(p.pct_publica, 0)}%</div></div>`).join("");
-  const out = D.curiosidades.outras_top.map(o => `<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join("");
-  app.innerHTML = `
-    ${storyHtml()}
-    <div id="completa"></div>${externosHtml()}
-    <h2>${t().curTitle}</h2><p class="sub">${t().curSub}</p><div class="grid">${curiosidades()}</div>
-    <h2>${t().rankTitle}</h2><p class="sub"><b>${t().oldNote}</b>${t().rankSub}</p>
-    <div class="card"><div class="tabs" id="cats">${cats.map(k => `<button data-k="${k}" class="${k === state.visao ? "on" : ""}">${esc(label(k))}</button>`).join("")}</div>
-      <div class="tabs" id="campos"><button data-c="profissionais" class="${state.campo === "profissionais" ? "on" : ""}">${t().total}</button><button data-c="por_mil_ex_alunos" class="${state.campo === "por_mil_ex_alunos" ? "on" : ""}">${t().perK}</button></div>
-      <div id="chart">${bars(state.visao === "geral" ? D.ranking_geral : D.ranking_por_categoria[state.visao], state.campo, state.campo === "profissionais" ? 0 : 1)}</div></div>
-    <h2>${t().expCoTitle}</h2><p class="sub">${t().expCoSub}</p>
-    <div class="card"><select id="selco" aria-label="${t().pickCo}">${empresas.map(e => `<option ${e === state.co ? "selected" : ""}>${esc(e)}</option>`).join("")}</select><div id="outco" style="margin-top:12px">${expCo()}</div></div>
-    <h2>${t().expUniTitle}</h2><p class="sub">${t().expUniSub}</p>
-    <div class="card"><select id="seluni" aria-label="${t().pickUni}">${unis.map(u => `<option value="${esc(u)}" ${u === state.uni ? "selected" : ""}>${esc(clean(u))}</option>`).join("")}</select><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
-    <h2>${t().quizTitle}</h2><p class="sub">${t().quizSub}</p><div class="card" id="quiz"></div>
-    <h2>${t().scatTitle}</h2><p class="sub">${t().scatSub}</p><div class="card">${scatter()}</div>
-    <h2>${t().concTitle}</h2><p class="sub">${t().concSub}</p><div class="card">${conc()}</div>
-    <h2>${t().pvpTitle}</h2><p class="sub">${t().pvpSub}</p><div class="card">${pvp}</div>
-    <h2>${t().outTitle}</h2><p class="sub">${t().outSub}</p><div class="card">${out}</div>
-    <h2>${t().faqTitle}</h2>${t().faq.map(([q, a]) => `<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join("")}
-    <h2>${t().limTitle}</h2><ul class="lim">${t().lim.map(x => `<li>${x}</li>`).join("")}</ul>`;
-  document.getElementById("foot").innerHTML = t().foot(D);
-  document.getElementById("cats").onclick = e => { if (e.target.dataset.k) { state.visao = e.target.dataset.k; render(); } };
-  document.getElementById("campos").onclick = e => { if (e.target.dataset.c) { state.campo = e.target.dataset.c; render(); } };
-  document.getElementById("selco").onchange = e => { state.co = e.target.value; document.getElementById("outco").innerHTML = expCo(); };
-  quizStart();
-  document.getElementById("seluni").onchange = e => { state.uni = e.target.value; document.getElementById("outuni").innerHTML = expUni(); };
-}
-
-document.querySelector(".lang").onclick = e => { if (e.target.dataset.l) { L = e.target.dataset.l; localStorage.setItem("lang", L); render(); } };
-const tip = document.getElementById("tip");
-document.addEventListener("pointerover", e => { const c = e.target.closest && e.target.closest("circle[data-tip]"); if (c) { tip.innerHTML = c.dataset.tip; tip.style.display = "block"; } else tip.style.display = "none"; });
-document.addEventListener("pointermove", e => { tip.style.left = Math.min(e.clientX + 12, innerWidth - 220) + "px"; tip.style.top = (e.clientY + 12) + "px"; });
+document.querySelector('.lang').onclick=e=>{if(e.target.dataset.l){L=e.target.dataset.l;localStorage.setItem('lang',L);render()}};
+const tip=document.getElementById('tip');
+function showTip(c,x,y){tip.innerHTML=c.dataset.tip;tip.style.display='block';tip.style.left=Math.min(x+12,innerWidth-220)+'px';tip.style.top=(y+12)+'px'}
+document.addEventListener('pointerover',e=>{const c=e.target.closest&&e.target.closest('circle[data-tip]');if(c)showTip(c,e.clientX,e.clientY);else tip.style.display='none'});
+document.addEventListener('pointermove',e=>{if(tip.style.display==='block'){tip.style.left=Math.min(e.clientX+12,innerWidth-220)+'px';tip.style.top=(e.clientY+12)+'px'}});
+document.addEventListener('focusin',e=>{const c=e.target.closest&&e.target.closest('circle[data-tip]');if(c){const r=c.getBoundingClientRect();showTip(c,r.left,r.bottom)}});
+document.addEventListener('focusout',()=>tip.style.display='none');
 render();
-fetch("data/resultados.json", { cache: "no-store" }).then(r => r.json()).then(d => { D = d; render(); })
-  .catch(() => { document.getElementById("app").innerHTML = `<div class="card">${t().error}</div>`; });
+fetch('data/resultados.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{document.getElementById('app').innerHTML=`<div class="card">${t().error}</div>`});
 </script>
 </body>
 </html>

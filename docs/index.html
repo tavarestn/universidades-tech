@@ -80,8 +80,8 @@
 const T = {
 pt: {
   h1: 'De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil',
-  lead: 'Quais universidades mais aparecem entre os profissionais de 28 empresas no Brasil? Só totais agregados das páginas públicas do LinkedIn, sem nenhum nome. Mostramos o número bruto e o ajustado pelo tamanho de cada universidade.',
-  warn: '<b>Leia isto antes dos números.</b> O LinkedIn só exibe totais para as <b>5 primeiras instituições</b> de cada empresa. Então este estudo mostra o <b>top 5 de cada empresa</b>, não o ranking completo. Universidade fora do top 5 é <b>sem dado</b>, nunca zero. Os rankings gerais tendem a favorecer universidades grandes.',
+  lead: 'Quais universidades mais aparecem entre os profissionais de 28 empresas no Brasil? Só totais agregados das páginas públicas do LinkedIn, sem nenhum nome. Mostramos o número bruto e o número ajustado pelos formados de cada universidade.',
+  warn: '<b>Como ler.</b> Fizemos duas coletas. A <b>primeira</b> só tinha as 5 universidades com mais gente em cada empresa, e por isso favorece as grandes. A <b>segunda</b> contou cada universidade em cada empresa e é a base dos resultados principais, logo abaixo. Só usamos totais públicos do LinkedIn, nenhum nome.',
   curTitle: 'Curiosidades', curSub: 'Todos os números abaixo são calculados a partir dos dados, não digitados à mão.',
   rankTitle: 'Ranking', rankSub: 'Escolha o tipo de empresa e a medida. Barra verde = pública, cinza = privada.',
   all: 'Todas', total: 'Número total', perK: 'A cada mil ex-alunos',
@@ -113,6 +113,18 @@ pt: {
     cE: 'Empresa', cL: 'LinkedIn', cO: 'Oficial', cP: 'Cobertura', cA: 'Abrangência do número oficial',
     matT: 'Contagem completa (2ª coleta)', matN: n => `${n} universidades contadas em todas as 28 empresas, sem o corte do top 5.`, matTot: 'Número de profissionais', matPf: 'A cada 100 formados por ano (INEP)', matTech: 'Só big techs, techs brasileiras e fintechs', matTechS: 'Mesma régua, mas sem os três bancos tradicionais, que concentram boa parte dos ex-alunos de várias universidades.', matBank: 'Quanto de cada universidade vai para os bancos tradicionais', matBankS: 'Parte dos profissionais nas 28 empresas que está em Itaú, Bradesco ou Santander.', perfT: 'O que estudou e o que faz quem trabalha em cada empresa', perfS: 'Quadros "O que estudaram" e "O que fazem" da aba Pessoas, filtro Brasil.', pTec: 'Estudou tecnologia', pFun: 'Trabalha em engenharia ou TI', pCur: 'Curso mais comum', perfN: 'Fatias calculadas sobre os 15 itens mais comuns que o LinkedIn mostra em cada quadro, não sobre todos os funcionários.', matWait: 'Em andamento: a 2ª coleta conta cada universidade em cada empresa, sem o corte do top 5. Quando chegar, esta parte se atualiza sozinha.',
   },
+  story: {
+    title: 'A história em 4 passos',
+    steps: [
+      ['A pergunta', 'De quais universidades vêm as pessoas que trabalham em big techs e fintechs no Brasil?'],
+      ['A contagem', 'Para 35 universidades e 28 empresas, contamos no LinkedIn quantos ex-alunos de cada universidade trabalham hoje em cada empresa. Só totais, nenhum nome.'],
+      ['O ajuste', 'Universidade grande sempre teria mais gente. Por isso dividimos pelo número de formados por ano em negócios, computação, engenharia e exatas, que vem do INEP, o censo oficial do ensino superior. Também tiramos os bancos tradicionais, que puxavam a conta.'],
+      ['O resultado', null],
+    ],
+    result: (top, usp) => `Lideram ${top}. A USP fica em ${usp}º. A FGV fica fora da conta, porque a página dela no LinkedIn soma MBA e cursos curtos, e não só a graduação.`,
+    jump: 'Ver a contagem completa',
+  },
+  oldNote: 'Primeira coleta: aqui o LinkedIn só mostrava as 5 universidades com mais gente em cada empresa, então as menores ficam de fora. A contagem completa está mais abaixo. ',
   limTitle: 'Limites do estudo',
   lim: ['Mostra onde os ex-alunos trabalham hoje, não quem a empresa contratou nem quando.','Só entra quem tem LinkedIn e preencheu a formação. Isso favorece cursos e regiões onde o LinkedIn é mais usado.','O LinkedIn mostra números só para as 5 primeiras instituições por empresa. O resto é "sem dado".','Uma pessoa com duas formações conta nas duas.','"Ex-alunos no LinkedIn" mede o tamanho da universidade só pelo LinkedIn e pode incluir alunos atuais. Por isso a taxa "a cada mil" é uma estimativa.','A taxa "a cada mil ex-alunos" soma só as empresas em que a universidade entrou no top 5. Quanto mais empresas fora do top 5, mais ela subestima. Trate como um piso.','Públicas x privadas: instituições fora da lista foram classificadas por nós em data/outras_instituicoes.csv (o "MBA USP/Esalq" conta como pública).','Instituições que não são universidades (como a ANBIMA) foram retiradas do cálculo.','Só totais. Nenhum nome ou perfil individual foi coletado.'],
   faqTitle: 'Perguntas rápidas',
@@ -131,8 +143,8 @@ pt: {
 },
 en: {
   h1: "Where Brazil's <em>big tech</em>, <em>fintech</em> and bank talent studied",
-  lead: 'Which universities show up most among the workforce of 28 companies in Brazil? Only aggregated totals from public LinkedIn pages, no names. We show raw counts and counts adjusted for each university\'s size.',
-  warn: '<b>Read this before the numbers.</b> LinkedIn only shows totals for the <b>top 5 institutions</b> of each company. So this study shows each company\'s <b>top 5</b>, not the full ranking. A university outside a company\'s top 5 is <b>no data</b>, never zero. Overall rankings tend to favor large universities.',
+  lead: 'Which universities show up most among the workforce of 28 companies in Brazil? Only aggregated totals from public LinkedIn pages, no names. We show raw counts and counts adjusted for each university\'s graduates.',
+  warn: '<b>How to read this.</b> We ran two collections. The <b>first</b> only had the 5 universities with the most people at each company, so it favors large ones. The <b>second</b> counted every university at every company and drives the main results, just below. We only use public LinkedIn totals, no names.',
   curTitle: 'Fun facts', curSub: 'Every number below is computed from the data, not typed by hand.',
   rankTitle: 'Ranking', rankSub: 'Pick a company type and a measure. Green bar = public, grey = private.',
   all: 'All', total: 'Raw total', perK: 'Per 1,000 alumni',
@@ -164,6 +176,18 @@ en: {
     cE: 'Company', cL: 'LinkedIn', cO: 'Official', cP: 'Coverage', cA: 'Scope of the official number',
     matT: 'Full count (2nd collection)', matN: n => `${n} universities counted at all 28 companies, with no top-5 cut.`, matTot: 'Number of professionals', matPf: 'Per 100 graduates per year (INEP)', matTech: 'Big tech, Brazilian tech and fintech only', matTechS: 'Same yardstick, without the three traditional banks, which absorb a large share of alumni from several universities.', matBank: 'How much of each university goes to traditional banks', matBankS: 'Share of professionals at the 28 companies who work at Itaú, Bradesco or Santander.', perfT: 'What people at each company studied and do', perfS: '"What they studied" and "What they do" boxes on the People tab, Brazil filter.', pTec: 'Studied technology', pFun: 'Works in engineering or IT', pCur: 'Most common field', perfN: 'Shares computed over the 15 most common items LinkedIn shows in each box, not over all employees.', matWait: 'In progress: the 2nd collection counts every university at every company, with no top-5 cut. This section updates by itself when it lands.',
   },
+  story: {
+    title: 'The story in 4 steps',
+    steps: [
+      ['The question', 'Which universities do people working at big techs and fintechs in Brazil come from?'],
+      ['The count', 'For 35 universities and 28 companies, we counted on LinkedIn how many alumni of each university work at each company today. Totals only, no names.'],
+      ['The adjustment', 'Big universities would always have more people. So we divide by graduates per year in business, computing, engineering and natural sciences, from INEP, Brazil\'s official higher-education census. We also leave out the traditional banks, which skewed the count.'],
+      ['The result', null],
+    ],
+    result: (top, usp) => `${top} lead. USP is ${usp}th. FGV is left out because its LinkedIn page also counts MBAs and short courses, not just undergraduates.`,
+    jump: 'See the full count',
+  },
+  oldNote: 'First collection: here LinkedIn only showed the 5 universities with the most people at each company, so smaller ones are missing. The full count is further down. ',
   limTitle: 'Study limits',
   lim: ['Shows where alumni work today, not who the company hired or when.','Only people with a LinkedIn profile and filled-in education are counted. This favors fields and regions where LinkedIn is popular.','LinkedIn shows numbers only for the top 5 institutions per company. Everything else is "no data".','A person with two degrees counts for both.','"LinkedIn alumni" measures university size through LinkedIn only and may include current students, so the per-1,000 rate is an estimate.','The per-1,000 rate sums only the companies where the university made the top 5. The more companies it missed, the more it underestimates. Treat it as a floor.','Public vs. private: institutions outside our list were classified by us in data/outras_instituicoes.csv ("MBA USP/Esalq" counts as public).','Institutions that are not universities (such as ANBIMA) were removed from the calculation.','Totals only. No names or individual profiles were collected.'],
   faqTitle: 'Quick questions',
@@ -311,6 +335,18 @@ function externosHtml() {
     <h3>${x.matT}</h3><div class="card">${mat}</div>`;
 }
 
+
+function storyHtml() {
+  const x = t().story, M = (D.externos && D.externos.matriz) || [];
+  const nome = { PUCRS: 'PUCRS', PUCRIO: 'PUC-Rio', PUCSP: 'PUC-SP', INSPER: 'Insper', ITA: 'ITA' };
+  const r = M.filter(z => z.sigla !== 'FGV' && z.tech_fintech_por_100_formados != null).sort((a, b) => b.tech_fintech_por_100_formados - a.tech_fintech_por_100_formados);
+  if (!r.length) return '';
+  const top = r.slice(0, 5).map(z => `${esc(nome[z.sigla] || z.sigla)} (${fmt(z.tech_fintech_por_100_formados, 0)})`).join(', ');
+  const usp = r.findIndex(z => z.sigla === 'USP') + 1;
+  const steps = x.steps.map(([h, b], i) => `<div class="row" style="grid-template-columns:34px 1fr;align-items:start"><b style="color:var(--lime);font-size:20px">${i + 1}</b><div><b>${h}</b><br>${b === null ? x.result(top, usp) : b}</div></div>`).join('');
+  return `<h2>${x.title}</h2><div class="card">${steps}<p class="legend"><a href="#completa">${x.jump}</a></p></div>`;
+}
+
 function render() {
   document.documentElement.lang = L === "en" ? "en" : "pt-BR";
   document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === L));
@@ -330,8 +366,10 @@ function render() {
   const pvp = D.publica_vs_privada.map(p => `<div class="row"><b>${esc(catNames[p.categoria] || p.categoria)}</b><div class="bar" style="width:${Math.max(1, p.pct_publica)}%"></div><div class="num">${fmt(p.pct_publica, 0)}%</div></div>`).join("");
   const out = D.curiosidades.outras_top.map(o => `<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join("");
   app.innerHTML = `
+    ${storyHtml()}
+    <div id="completa"></div>${externosHtml()}
     <h2>${t().curTitle}</h2><p class="sub">${t().curSub}</p><div class="grid">${curiosidades()}</div>
-    <h2>${t().rankTitle}</h2><p class="sub">${t().rankSub}</p>
+    <h2>${t().rankTitle}</h2><p class="sub"><b>${t().oldNote}</b>${t().rankSub}</p>
     <div class="card"><div class="tabs" id="cats">${cats.map(k => `<button data-k="${k}" class="${k === state.visao ? "on" : ""}">${esc(label(k))}</button>`).join("")}</div>
       <div class="tabs" id="campos"><button data-c="profissionais" class="${state.campo === "profissionais" ? "on" : ""}">${t().total}</button><button data-c="por_mil_ex_alunos" class="${state.campo === "por_mil_ex_alunos" ? "on" : ""}">${t().perK}</button></div>
       <div id="chart">${bars(state.visao === "geral" ? D.ranking_geral : D.ranking_por_categoria[state.visao], state.campo, state.campo === "profissionais" ? 0 : 1)}</div></div>
@@ -343,7 +381,6 @@ function render() {
     <h2>${t().scatTitle}</h2><p class="sub">${t().scatSub}</p><div class="card">${scatter()}</div>
     <h2>${t().concTitle}</h2><p class="sub">${t().concSub}</p><div class="card">${conc()}</div>
     <h2>${t().pvpTitle}</h2><p class="sub">${t().pvpSub}</p><div class="card">${pvp}</div>
-    ${externosHtml()}
     <h2>${t().outTitle}</h2><p class="sub">${t().outSub}</p><div class="card">${out}</div>
     <h2>${t().faqTitle}</h2>${t().faq.map(([q, a]) => `<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join("")}
     <h2>${t().limTitle}</h2><ul class="lim">${t().lim.map(x => `<li>${x}</li>`).join("")}</ul>`;

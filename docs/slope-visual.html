@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slope visual: volume contra intensidade</title>
+<meta name="description" content="Slope de posição entre volume nas 28 empresas e intensidade sem os 3 bancos, com FGV separada.">
+<style>
+:root{--bg:#0D2619;--card:#123222;--line:#1f4a33;--lime:#C5F03A;--txt:#E8F1EA;--mut:#9DB3A4;--warn:#F0B83A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 18px 64px}a{color:var(--lime)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:18px 0 10px}h1 em{color:var(--lime);font-style:normal}
+.lead,.sub{color:var(--mut);max-width:780px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+.warn{border-left:4px solid var(--warn)}
+.slope{display:grid;gap:14px;margin:18px 0}.row{display:grid;grid-template-columns:118px 1fr 150px;gap:12px;align-items:center}
+.row b{overflow-wrap:anywhere}.track{position:relative;height:34px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.line{position:absolute;left:0;right:0;height:3px;background:var(--lime);transform-origin:left center;border-radius:99px}
+.line.down{background:var(--warn)}.dot{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--lime);top:50%;transform:translate(-50%,-50%)}
+.dot.right{left:100%}.dot.left{left:0}.down .dot{background:var(--warn)}
+.pos{font-variant-numeric:tabular-nums}.pos span{color:var(--mut);display:block;font-size:12.5px}
+.head{display:grid;grid-template-columns:118px 1fr 150px;gap:12px;color:var(--mut);font-size:12.5px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mut)}.tw{overflow-x:auto}
+footer{margin-top:36px;color:var(--mut);font-size:13px}
+@media(max-width:620px){.row,.head{grid-template-columns:82px 1fr 104px;gap:8px;font-size:12.5px}}
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">Voltar ao site completo</a>
+<h1>O ranking muda conforme <em>a pergunta</em></h1>
+<p class="lead">Slope de posição dentro da amostra: volume nas 28 empresas, entre as 35 universidades, contra intensidade sem os 3 bancos e com FGV separada, entre as 34 restantes. Menor número é melhor nesta ordenação.</p>
+
+<div class="card warn">
+<b>Antes de ler a seta.</b> Intensidade é menções sem bancos por 100 formados anuais nas áreas-alvo. O numerador é estoque de várias gerações e o denominador é fluxo de um ano. Não é taxa de emprego de turma, qualidade de ensino nem empregabilidade. As menções são autorrelato agregado do LinkedIn, não pessoas únicas.
+</div>
+
+<div class="card" aria-label="Slope visual de posição">
+<div class="head"><span>Universidade</span><span>Volume nas 28 para intensidade sem bancos</span><span>Posições</span></div>
+<div class="slope">
+<div class="row"><b>ITA</b><div class="track"><div class="line" style="top:88%;transform:rotate(-3.4deg)"></div><span class="dot left" style="top:88%"></span><span class="dot right" style="top:15%"></span></div><div class="pos">34º para 5º<span>sobe 29, 177 por 100</span></div></div>
+<div class="row"><b>PUC-Rio</b><div class="track"><div class="line" style="top:52%;transform:rotate(-2deg)"></div><span class="dot left" style="top:52%"></span><span class="dot right" style="top:9%"></span></div><div class="pos">19º para 3º<span>sobe 16, 229 por 100</span></div></div>
+<div class="row"><b>Insper</b><div class="track"><div class="line" style="top:34%;transform:rotate(-1.6deg)"></div><span class="dot left" style="top:34%"></span><span class="dot right" style="top:3%"></span></div><div class="pos">13º para 1º<span>sobe 12, 369 por 100</span></div></div>
+<div class="row"><b>PUCRS</b><div class="track"><div class="line" style="top:24%;transform:rotate(-1deg)"></div><span class="dot left" style="top:24%"></span><span class="dot right" style="top:6%"></span></div><div class="pos">9º para 2º<span>sobe 7, 273 por 100</span></div></div>
+<div class="row"><b>PUC-SP</b><div class="track"><div class="line" style="top:29%;transform:rotate(-1deg)"></div><span class="dot left" style="top:29%"></span><span class="dot right" style="top:12%"></span></div><div class="pos">11º para 4º<span>sobe 7, 214 por 100</span></div></div>
+<div class="row"><b>USP</b><div class="track"><div class="line down" style="top:18%;transform:rotate(.6deg)"></div><span class="dot left" style="top:18%"></span><span class="dot right" style="top:32%"></span></div><div class="pos">7º para 11º<span>desce 4, 126 por 100</span></div></div>
+<div class="row"><b>Anhanguera</b><div class="track"><div class="line down" style="top:12%;transform:rotate(4deg)"></div><span class="dot left" style="top:12%"></span><span class="dot right" style="top:97%"></span></div><div class="pos">5º para 34º<span>desce 29, 11 por 100</span></div></div>
+<div class="row"><b>Estácio</b><div class="track"><div class="line down" style="top:5%;transform:rotate(4.2deg)"></div><span class="dot left" style="top:5%"></span><span class="dot right" style="top:94%"></span></div><div class="pos">2º para 33º<span>desce 31, 13 por 100</span></div></div>
+</div>
+<p class="sub">Linha verde sobe na intensidade. Linha amarela desce. A inclinação é visual e aproximada. Os números exatos estão na tabela abaixo e nos CSVs.</p>
+</div>
+
+<div class="card tw">
+<table>
+<thead><tr><th>Universidade</th><th>Volume nas 28</th><th>Intensidade sem bancos</th><th>Menções por 100 formados</th><th>Movimento</th></tr></thead>
+<tbody>
+<tr><td>Insper</td><td>13º</td><td>1º</td><td>369</td><td>sobe 12</td></tr>
+<tr><td>PUCRS</td><td>9º</td><td>2º</td><td>273</td><td>sobe 7</td></tr>
+<tr><td>PUC-Rio</td><td>19º</td><td>3º</td><td>229</td><td>sobe 16</td></tr>
+<tr><td>PUC-SP</td><td>11º</td><td>4º</td><td>214</td><td>sobe 7</td></tr>
+<tr><td>ITA</td><td>34º</td><td>5º</td><td>177</td><td>sobe 29</td></tr>
+<tr><td>USP</td><td>7º</td><td>11º</td><td>126</td><td>desce 4</td></tr>
+<tr><td>Estácio</td><td>2º</td><td>33º</td><td>13</td><td>desce 31</td></tr>
+<tr><td>Anhanguera</td><td>5º</td><td>34º</td><td>11</td><td>desce 29</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Contexto que não pode sair do quadro: 166.627 menções nas 28 empresas, 50,6% vindas dos 3 bancos tradicionais, 82.336 menções nas outras 25 empresas e 71,8% das menções nas 18 universidades de São Paulo da amostra.</p>
+<p>Dados completos: <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> e <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>. Veja também o <a href="relatorio-1pagina.html">relatório de 1 página</a> e os <a href="nao-e-o-que-parece.html">4 cards de limites</a>.</p>
+<footer>Fonte: agregados públicos do LinkedIn, filtro Brasil, coleta de dezembro de 2026. Autorrelato, sem dados pessoais.</footer>
+</main>
+</body>
+</html>

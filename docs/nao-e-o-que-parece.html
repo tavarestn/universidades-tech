@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Não é o que parece: 4 leituras que os números não sustentam</title>
+<meta name="description" content="Quatro cards sobre os limites da matriz 35 universidades por 28 empresas.">
+<style>
+:root{--bg:#0D2619;--card:#123222;--line:#1f4a33;--lime:#C5F03A;--txt:#E8F1EA;--mut:#9DB3A4;--warn:#F0B83A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 64px}a{color:var(--lime)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:18px 0 10px}h1 em{color:var(--lime);font-style:normal}
+.lead{color:var(--mut);max-width:760px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.card b.big{display:block;font-size:34px;color:var(--lime);line-height:1.05;margin:8px 0}
+.eyebrow{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.card p{color:var(--mut)}.card strong{color:var(--txt)}footer{margin-top:36px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">Voltar ao site completo</a>
+<h1>Não é <em>o que parece</em></h1>
+<p class="lead">A matriz soma 166.627 menções autorrelatadas no LinkedIn, em 35 universidades selecionadas e 28 empresas. Menção não é pessoa única. Estes 4 cards mostram onde a leitura rápida quebra.</p>
+
+<div class="grid">
+<section class="card">
+<span class="eyebrow">Card 1</span>
+<b class="big">50,6%</b>
+<p><strong>Metade do total veio de só 3 bancos tradicionais.</strong> Sem Itaú Unibanco, Bradesco e Santander Brasil, restam 82.336 menções nas outras 25 empresas. Volume geral sem esse aviso vira leitura de banco disfarçada de leitura de tech.</p>
+</section>
+
+<section class="card">
+<span class="eyebrow">Card 2</span>
+<b class="big">369</b>
+<p><strong>Insper tem 369 menções sem bancos por 100 formados anuais nas áreas-alvo.</strong> Isso não quer dizer que 369% de uma turma foi contratada. O numerador é estoque de várias gerações. O denominador é fluxo de um ano.</p>
+</section>
+
+<section class="card">
+<span class="eyebrow">Card 3</span>
+<b class="big">71,8%</b>
+<p><strong>São Paulo concentra 71,8% das menções da matriz.</strong> Dezoito das 35 universidades selecionadas ficam em São Paulo. A amostra é intencional e não representa o Brasil. Instituição fora da lista pode ter pipeline regional forte e ficar invisível aqui.</p>
+</section>
+
+<section class="card">
+<span class="eyebrow">Card 4</span>
+<b class="big">447</b>
+<p><strong>FGV tem 447 ex-alunos no LinkedIn por formado anual de graduação.</strong> A mediana das 35 fica perto de 31. A página da FGV soma MBA, cursos curtos e várias escolas, então ela fica separada nas leituras ajustadas. ITA, PUCRS, FEI, Insper, PUC-Rio e PUC-SP também carregam alerta de página.</p>
+</section>
+</div>
+
+<div class="card">
+<h2>O que estes números não significam</h2>
+<ul>
+<li>Não medem qualidade de ensino.</li>
+<li>Não medem empregabilidade nem contratação de uma turma.</li>
+<li>Não são censo de universidades, empresas ou profissionais.</li>
+<li>Não são participação em todo o quadro da empresa. São participação dentro das 35 universidades selecionadas.</li>
+</ul>
+<p>Veja volume, intensidade e destino com método e dados abertos no <a href="index.html">site completo</a>, no <a href="relatorio-1pagina.html">relatório de 1 página</a> e no <a href="slope-visual.html">slope visual</a>.</p>
+<p>Dados: <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> e <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
+</div>
+<footer>Fonte: agregados públicos do LinkedIn, filtro Brasil, coleta de dezembro de 2026. Autorrelato, sem dados pessoais.</footer>
+</main>
+</body>
+</html>

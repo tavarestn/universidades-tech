@@ -38,7 +38,7 @@ svg text{fill:var(--mut);font:11px Montserrat,sans-serif}#tip{position:fixed;poi
 details{margin:8px 0}summary{cursor:pointer;font-weight:600}ul.lim li{margin:6px 0;color:var(--mut)}a{color:var(--lime)}footer{margin-top:48px;font-size:12px;color:var(--mut)}
 .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11.5px;margin:2px 4px 2px 0;color:var(--mut)}
 .downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.downloads a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px;text-decoration:none}.downloads small{display:block;color:var(--mut);margin-top:3px}
-.toc{position:sticky;top:0;z-index:4;background:rgba(13,38,25,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.verdict{border-left:4px solid var(--lime)}.verdict li{margin:7px 0}section{scroll-margin-top:76px}h2{scroll-margin-top:76px}label.field{display:block;font-weight:600;margin:0 0 6px}.search{width:100%;max-width:520px;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;margin:0 0 8px}
+.toc{position:sticky;top:0;z-index:4;background:rgba(13,38,25,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.verdict{border-left:4px solid var(--lime)}.verdict li{margin:7px 0}section{scroll-margin-top:76px}h2{scroll-margin-top:76px}label.field{display:block;font-weight:600;margin:0 0 6px}.combo{position:relative;max-width:520px;margin:0 0 8px}.search{width:100%;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 44px 9px 12px;font:inherit}.combo-btn{position:absolute;right:4px;top:4px;height:calc(100% - 8px);width:36px;border:0;border-radius:8px;background:transparent;color:var(--lime);font:inherit;font-size:16px;cursor:pointer}.combo-btn:hover{background:var(--card)}.combo-list{position:absolute;z-index:6;left:0;right:0;top:calc(100% + 4px);max-height:280px;overflow:auto;margin:0;padding:4px;list-style:none;background:#0a1f14;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.45)}.combo-list[hidden]{display:none}.combo-list li{padding:8px 10px;border-radius:7px;cursor:pointer}.combo-list li:hover,.combo-list li.active{background:var(--card);color:var(--lime)}.combo-list li[aria-selected="true"]{font-weight:700}.combo-empty{color:var(--mut);cursor:default!important}
 caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:center}.heat th:first-child,.heat td:first-child{text-align:left}.slope{display:grid;gap:7px}.slope div{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center}.slope i{display:block;height:2px;background:var(--lime);position:relative}.slope i:after{content:"";position:absolute;right:0;top:-4px;border-left:8px solid var(--lime);border-top:5px solid transparent;border-bottom:5px solid transparent}.static li{margin:6px 0}
 @media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}svg text.dotlabel{display:none}.slope div{grid-template-columns:82px 1fr 82px;font-size:12px}}
 </style>
@@ -82,7 +82,7 @@ measures:{profissionais:'Volume nas 28',tech_fintech_por_100_formados:'Intensida
 fgvOff:'FGV separada',fgvOn:'Incluir FGV',topNote:'Mostrando as 15 primeiras. A tabela completa está logo abaixo e no CSV.',
 expCoT:'Explorador completo: por empresa',expCoS:'As 35 universidades selecionadas na empresa escolhida. A porcentagem é sobre as menções a essas 35, não sobre todo o quadro.',
 expUniT:'Explorador completo: por universidade',expUniS:'As 28 empresas para a universidade escolhida, incluindo zeros explícitos.',
-pickCo:'Empresa',pickUni:'Universidade',search:'Buscar',heatT:'Destino por categoria',heatS:'Parte das menções de cada universidade em cada categoria. Linhas somam 100%.',slopeT:'Volume contra intensidade',slopeS:'Posição no volume nas 28 empresas, sem a FGV, contra posição na intensidade sem bancos, áreas-alvo, FGV separada. No volume bruto com a FGV, cada posição abaixo cai uma casa. Menor número é melhor.',mentions:'menções',ofMatrix:'das menções às 35',
+pickCo:'Empresa',pickUni:'Universidade',search:'Buscar',showOptions:'Mostrar opções',noResults:'Nenhuma opção encontrada',heatT:'Destino por categoria',heatS:'Parte das menções de cada universidade em cada categoria. Linhas somam 100%.',slopeT:'Volume contra intensidade',slopeS:'Posição no volume nas 28 empresas, sem a FGV, contra posição na intensidade sem bancos, áreas-alvo, FGV separada. No volume bruto com a FGV, cada posição abaixo cai uma casa. Menor número é melhor.',mentions:'menções',ofMatrix:'das menções às 35',
 geoT:'Geografia e viés da lista',geoS:'18 das 35 universidades são de São Paulo. Isso mistura força das instituições, localização das empresas e a nossa seleção. Pipelines regionais aparecem quando olhamos empresa por empresa.',
 concT:'Concentração dentro da matriz',concS:'Parte das menções às 35 universidades que vem das cinco maiores em cada empresa. Não é parte de todo o quadro.',
 pvpT:'Públicas x privadas na matriz',pvpS:'Parte pública das menções às 35 universidades, por categoria de empresa.',
@@ -117,7 +117,7 @@ measures:{profissionais:'Volume across 28',tech_fintech_por_100_formados:'Intens
 fgvOff:'FGV separate',fgvOn:'Include FGV',topNote:'Showing the first 15. The full table is below and in the CSV.',
 expCoT:'Complete explorer: by company',expCoS:'The 35 selected universities at the chosen company. Percentages use mentions to those 35, not the whole workforce.',
 expUniT:'Complete explorer: by university',expUniS:'All 28 companies for the chosen university, including explicit zeros.',
-pickCo:'Company',pickUni:'University',search:'Search',heatT:'Destination by category',heatS:'Share of each university mentions in each category. Rows sum to 100%.',slopeT:'Volume against intensity',slopeS:'Volume rank across the 28 companies, without FGV, against intensity rank without banks, target fields, FGV separate. In gross volume with FGV, each rank below drops one place. Lower is better.',mentions:'mentions',ofMatrix:'of mentions to the 35',
+pickCo:'Company',pickUni:'University',search:'Search',showOptions:'Show options',noResults:'No options found',heatT:'Destination by category',heatS:'Share of each university mentions in each category. Rows sum to 100%.',slopeT:'Volume against intensity',slopeS:'Volume rank across the 28 companies, without FGV, against intensity rank without banks, target fields, FGV separate. In gross volume with FGV, each rank below drops one place. Lower is better.',mentions:'mentions',ofMatrix:'of mentions to the 35',
 geoT:'Geography and list bias',geoS:'18 of the 35 universities are in São Paulo state. That mixes institutional strength, company location and our selection. Regional pipelines appear company by company.',
 concT:'Concentration within the matrix',concS:'Share of mentions to the 35 universities coming from the five largest at each company. It is not a share of the whole workforce.',
 pvpT:'Public vs. private in the matrix',pvpS:'Public share of mentions to the 35 universities, by company category.',
@@ -277,6 +277,41 @@ function enhanceTables(root=document){
   table.querySelectorAll('tbody tr').forEach(tr=>{const first=tr.querySelector('td');if(first)first.scope='row'});
  });
 }
+const fold=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();
+function setupCombo(inputId,btnId,listId,options,current,onPick){
+ const input=document.getElementById(inputId),btn=document.getElementById(btnId),list=document.getElementById(listId);
+ let items=options,active=-1;
+ const close=()=>{list.hidden=true;input.setAttribute('aria-expanded','false');btn.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant')};
+ const draw=()=>{
+  list.innerHTML=items.length?items.map((o,i)=>`<li id="${listId}-${i}" role="option" aria-selected="${o.value===current()}" data-i="${i}" class="${i===active?'active':''}">${esc(o.label)}</li>`).join(''):`<li class="combo-empty" aria-disabled="true">${t().noResults}</li>`;
+  list.hidden=false;input.setAttribute('aria-expanded','true');btn.setAttribute('aria-expanded','true');
+  if(active>=0&&items[active]){input.setAttribute('aria-activedescendant',`${listId}-${active}`);const el=list.children[active];if(el)el.scrollIntoView({block:'nearest'})}
+ };
+ // Opening always lists every option, even when the field already holds a value.
+ // Native datalist filtered by the current value, so other options stayed hidden until cleared.
+ const openAll=()=>{items=options;active=items.findIndex(o=>o.value===current());draw()};
+ const pick=o=>{if(!o)return;input.value=o.label;close();onPick(o.value)};
+ btn.addEventListener('pointerdown',e=>{e.preventDefault();if(list.hidden){input.focus();openAll()}else close()});
+ input.addEventListener('focus',openAll);
+ input.addEventListener('click',openAll);
+ input.addEventListener('input',()=>{
+  const q=fold(input.value.trim());
+  items=q?options.filter(o=>fold(o.label).includes(q)||fold(o.value).includes(q)):options;
+  active=items.length?0:-1;draw();
+ });
+ input.addEventListener('keydown',e=>{
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(list.hidden)openAll();active=Math.min(items.length-1,Math.max(0,active+(e.key==='ArrowDown'?1:-1)));draw()}
+  else if(e.key==='Enter'){if(!list.hidden&&items[active]){e.preventDefault();pick(items[active])}}
+  else if(e.key==='Escape'){close()}
+ });
+ input.addEventListener('change',()=>{
+  const q=fold(input.value.trim()),o=options.find(x=>fold(x.label)===q||fold(x.value)===q);
+  if(o)pick(o);else input.value=options.find(x=>x.value===current())?.label||input.value;
+ });
+ list.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-i]');if(li){e.preventDefault();pick(items[Number(li.dataset.i)])}});
+ input.addEventListener('blur',()=>setTimeout(close,120));
+}
+
 function render(){
  document.documentElement.lang=L==='en'?'en':'pt-BR';
  document.querySelectorAll('.lang button').forEach(b=>{b.classList.toggle('on',b.dataset.l===L);b.setAttribute('aria-pressed',b.dataset.l===L)});
@@ -294,8 +329,8 @@ function render(){
  <h2 id="ranking-sec">${t().rankT}</h2><p class="sub">${t().rankS}</p><div class="card" id="ranking">${ranking()}</div>
  <h2 id="destino">${t().heatT}</h2><p class="sub">${t().heatS}</p><div class="card">${heatmap()}</div>
  <h2>${t().slopeT}</h2><p class="sub">${t().slopeS}</p><div class="card">${slope()}</div>
- <h2 id="exploradores">${t().expCoT}</h2><p class="sub">${t().expCoS}</p><div class="card"><label class="field" for="selco">${t().pickCo}</label><input class="search" id="selco" list="companies-list" value="${esc(state.co)}" placeholder="${t().search} ${t().pickCo}" aria-label="${t().pickCo}" autocomplete="off"><datalist id="companies-list">${companies.map(e=>`<option value="${esc(e)}"></option>`).join('')}</datalist><div id="outco" style="margin-top:12px">${expCo()}</div></div>
- <h2>${t().expUniT}</h2><p class="sub">${t().expUniS}</p><div class="card"><label class="field" for="seluni">${t().pickUni}</label><input class="search" id="seluni" list="unis-list" value="${esc(name(state.uni))}" placeholder="${t().search} ${t().pickUni}" aria-label="${t().pickUni}" autocomplete="off"><datalist id="unis-list">${unis.map(u=>`<option value="${esc(name(u))}"></option>`).join('')}</datalist><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
+ <h2 id="exploradores">${t().expCoT}</h2><p class="sub">${t().expCoS}</p><div class="card"><label class="field" for="selco">${t().pickCo}</label><div class="combo"><input class="search" id="selco" role="combobox" aria-expanded="false" aria-controls="companies-list" aria-autocomplete="list" value="${esc(state.co)}" placeholder="${t().search} ${t().pickCo}" aria-label="${t().pickCo}" autocomplete="off"><button type="button" class="combo-btn" id="selco-btn" aria-label="${t().showOptions}: ${t().pickCo}" aria-haspopup="listbox" aria-expanded="false" tabindex="-1">▾</button><ul class="combo-list" id="companies-list" role="listbox" hidden></ul></div><div id="outco" style="margin-top:12px">${expCo()}</div></div>
+ <h2>${t().expUniT}</h2><p class="sub">${t().expUniS}</p><div class="card"><label class="field" for="seluni">${t().pickUni}</label><div class="combo"><input class="search" id="seluni" role="combobox" aria-expanded="false" aria-controls="unis-list" aria-autocomplete="list" value="${esc(name(state.uni))}" placeholder="${t().search} ${t().pickUni}" aria-label="${t().pickUni}" autocomplete="off"><button type="button" class="combo-btn" id="seluni-btn" aria-label="${t().showOptions}: ${t().pickUni}" aria-haspopup="listbox" aria-expanded="false" tabindex="-1">▾</button><ul class="combo-list" id="unis-list" role="listbox" hidden></ul></div><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
  <h2 id="geografia">${t().geoT}</h2><p class="sub">${t().geoS}</p><div class="card">${geo}</div>
  <h2>${t().pvpT}</h2><p class="sub">${t().pvpS}</p><div class="card">${pvp}</div>
  <h2>${t().concT}</h2><p class="sub">${t().concS}</p><div class="card">${conc}</div>
@@ -329,8 +364,8 @@ function render(){
  <h2 id="metodo">${t().limT}</h2><ul class="lim">${t().lim.map(x=>`<li>${x}</li>`).join('')}</ul>`;
  document.getElementById('foot').innerHTML=t().foot(D);
  document.getElementById('measures').onclick=e=>{if(e.target.dataset.m){state.measure=e.target.dataset.m;render()}else if(e.target.id==='fgv'){state.fgv=!state.fgv;render()}};
- document.getElementById('selco').onchange=e=>{const v=companies.find(x=>x.toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase());if(v){state.co=v;e.target.value=v;document.getElementById('outco').innerHTML=expCo();enhanceTables(app)}};
- document.getElementById('seluni').onchange=e=>{const v=unis.find(x=>name(x).toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase()||x.toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase());if(v){state.uni=v;e.target.value=name(v);document.getElementById('outuni').innerHTML=expUni();enhanceTables(app)}};
+ setupCombo('selco','selco-btn','companies-list',companies.map(e=>({value:e,label:e})),()=>state.co,v=>{state.co=v;document.getElementById('outco').innerHTML=expCo();enhanceTables(app)});
+ setupCombo('seluni','seluni-btn','unis-list',unis.map(u=>({value:u,label:name(u)})),()=>state.uni,v=>{state.uni=v;document.getElementById('outuni').innerHTML=expUni();enhanceTables(app)});
  enhanceTables(app);quizStart();
 }
 document.querySelector('.lang').onclick=e=>{if(e.target.dataset.l){L=e.target.dataset.l;localStorage.setItem('lang',L);render()}};

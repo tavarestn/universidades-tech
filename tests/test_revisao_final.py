@@ -89,3 +89,19 @@ def test_render_usa_chaves_publicadas_no_json():
     # Erro de rede e erro de renderizacao nao podem cair no mesmo catch silencioso.
     assert "console.error('Erro ao carregar os dados'" in html
     assert "console.error('Erro ao renderizar os dados'" in html
+
+
+def test_explorador_mostra_todas_opcoes_com_campo_preenchido():
+    """Regressao: datalist nativo escondia as outras opcoes ate limpar o campo."""
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    assert "<datalist" not in html
+    assert 'role="combobox"' in html and 'role="listbox"' in html
+    assert "const openAll=()=>{items=options;" in html
+    assert "btn.addEventListener('pointerdown'" in html
+    assert "input.addEventListener('focus',openAll)" in html
+    assert "input.addEventListener('click',openAll)" in html
+    # digitar filtra; selecionar pelo clique e pelo teclado
+    assert "options.filter(o=>fold(o.label).includes(q)" in html
+    assert "list.addEventListener('pointerdown'" in html
+    assert "e.key==='Enter'" in html
+    assert "Mostrar opções" in html and "Show options" in html

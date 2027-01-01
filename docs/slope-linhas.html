@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slope: volume vs intensidade</title>
+<style>
+body{font:14px/1.4 system-ui,sans-serif;background:#0D2619;color:#E8F1EA;margin:0;padding:32px 16px}
+.wrap{max-width:720px;margin:0 auto}
+h1{font-size:28px;margin:0 0 6px;font-weight:800}
+.sub{color:#9DB3A4;margin:0 0 28px}
+svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:16px;font-size:13px;color:#9DB3A4;margin-top:16px}
+.legend i{display:inline-block;width:24px;height:2px;margin-right:6px;vertical-align:middle}
+.up{background:#C5F03A}
+.down{background:#F0B83A}
+
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}
+.lang{float:right}.lang button{background:transparent;color:#E8F1EA;border:1px solid #1f4a33;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:#C5F03A;color:#0D2619;border-color:#C5F03A;font-weight:600}
+.limits{border:1px solid #1f4a33;border-left:4px solid #F0B83A;border-radius:12px;padding:14px 16px;margin-top:24px;color:#9DB3A4;font-size:13.5px}.limits a{color:#C5F03A}
+</style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
+</head>
+<body data-title-pt="Slope: volume vs intensidade" data-title-en="Slope: volume against intensity">
+<div class="wrap"><div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
+<h1>Slope: volume vs intensidade</h1>
+<p class="sub">Posição no volume (com bancos) → posição na intensidade sem bancos e com FGV separada. Linha verde sobe. Linha amarela desce.</p>
+
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <!-- axes labels -->
+  <text x="80" y="30" fill="#9DB3A4" font-size="13" text-anchor="middle">Volume (com bancos)</text>
+  <text x="560" y="30" fill="#9DB3A4" font-size="13" text-anchor="middle">Intensidade (sem bancos)</text>
+
+  <!-- Insper 13 → 1 -->
+  <line x1="120" y1="180" x2="520" y2="60" stroke="#C5F03A" stroke-width="2.5"/>
+  <text x="100" y="184" fill="#E8F1EA" font-size="12" text-anchor="end">Insper 13º</text>
+  <text x="540" y="64" fill="#C5F03A" font-size="12">1º</text>
+
+  <!-- PUCRS 9 → 2 -->
+  <line x1="120" y1="140" x2="520" y2="90" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="144" fill="#E8F1EA" font-size="12" text-anchor="end">PUCRS 9º</text>
+  <text x="540" y="94" fill="#C5F03A" font-size="12">2º</text>
+
+  <!-- PUC-Rio 19 → 3 -->
+  <line x1="120" y1="240" x2="520" y2="120" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="244" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-Rio 19º</text>
+  <text x="540" y="124" fill="#C5F03A" font-size="12">3º</text>
+
+  <!-- PUC-SP 11 → 4 -->
+  <line x1="120" y1="160" x2="520" y2="150" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="164" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-SP 11º</text>
+  <text x="540" y="154" fill="#C5F03A" font-size="12">4º</text>
+
+  <!-- ITA 34 → 5 -->
+  <line x1="120" y1="380" x2="520" y2="180" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="384" fill="#E8F1EA" font-size="12" text-anchor="end">ITA 34º</text>
+  <text x="540" y="184" fill="#C5F03A" font-size="12">5º</text>
+
+  <!-- USP 7 → 11 -->
+  <line x1="120" y1="110" x2="520" y2="240" stroke="#F0B83A" stroke-width="2"/>
+  <text x="100" y="114" fill="#E8F1EA" font-size="12" text-anchor="end">USP 7º</text>
+  <text x="540" y="244" fill="#F0B83A" font-size="12">11º</text>
+
+  <!-- Estácio 2 → 33 -->
+  <line x1="120" y1="70" x2="520" y2="360" stroke="#F0B83A" stroke-width="2.5"/>
+  <text x="100" y="74" fill="#E8F1EA" font-size="12" text-anchor="end">Estácio 2º</text>
+  <text x="540" y="364" fill="#F0B83A" font-size="12">33º</text>
+
+  <!-- Anhanguera 5 → 34 -->
+  <line x1="120" y1="95" x2="520" y2="390" stroke="#F0B83A" stroke-width="2"/>
+  <text x="100" y="99" fill="#E8F1EA" font-size="12" text-anchor="end">Anhanguera 5º</text>
+  <text x="540" y="394" fill="#F0B83A" font-size="12">34º</text>
+</svg>
+
+<div class="legend">
+<span><i class="up"></i> sobe na intensidade</span>
+<span><i class="down"></i> desce na intensidade</span>
+</div>
+<p class="sub" style="margin-top:20px">Intensidade = estoque de várias gerações ÷ fluxo de um ano. Não é taxa de emprego.<br>
+Fonte: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limites no mesmo quadro:</b> 166.627 menções nas 35 universidades selecionadas e 28 empresas, autorrelato agregado do LinkedIn, não pessoas únicas, não contratação, não qualidade de ensino. Os 3 bancos tradicionais são 50,6% do total; sem eles são 82.336 menções nas outras 25 empresas. Intensidade é estoque de várias gerações dividido pelo fluxo de formados de um ano, não taxa de emprego de uma turma. Amostra intencional, 18 de 35 em São Paulo com 71,8% das menções, FGV separada por risco de página agregada. Dados: <a href="data/matriz_universidade_empresa.csv">matriz</a> e <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html">Voltar ao site</a>.</div></div>
+<div data-lang="en">
+<h1>Slope: volume against intensity</h1>
+<p class="sub">Volume position (with banks) to intensity position without banks, FGV separate. Green lines rise. Yellow lines fall.</p>
+
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <!-- axes labels -->
+  <text x="80" y="30" fill="#9DB3A4" font-size="13" text-anchor="middle">Volume (with banks)</text>
+  <text x="560" y="30" fill="#9DB3A4" font-size="13" text-anchor="middle">Intensity (without banks)</text>
+
+  <!-- Insper 13 → 1 -->
+  <line x1="120" y1="180" x2="520" y2="60" stroke="#C5F03A" stroke-width="2.5"/>
+  <text x="100" y="184" fill="#E8F1EA" font-size="12" text-anchor="end">Insper 13th</text>
+  <text x="540" y="64" fill="#C5F03A" font-size="12">1st</text>
+
+  <!-- PUCRS 9 → 2 -->
+  <line x1="120" y1="140" x2="520" y2="90" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="144" fill="#E8F1EA" font-size="12" text-anchor="end">PUCRS 9th</text>
+  <text x="540" y="94" fill="#C5F03A" font-size="12">2nd</text>
+
+  <!-- PUC-Rio 19 → 3 -->
+  <line x1="120" y1="240" x2="520" y2="120" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="244" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-Rio 19th</text>
+  <text x="540" y="124" fill="#C5F03A" font-size="12">3rd</text>
+
+  <!-- PUC-SP 11 → 4 -->
+  <line x1="120" y1="160" x2="520" y2="150" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="164" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-SP 11st</text>
+  <text x="540" y="154" fill="#C5F03A" font-size="12">4th</text>
+
+  <!-- ITA 34 → 5 -->
+  <line x1="120" y1="380" x2="520" y2="180" stroke="#C5F03A" stroke-width="2"/>
+  <text x="100" y="384" fill="#E8F1EA" font-size="12" text-anchor="end">ITA 34th</text>
+  <text x="540" y="184" fill="#C5F03A" font-size="12">5th</text>
+
+  <!-- USP 7 → 11 -->
+  <line x1="120" y1="110" x2="520" y2="240" stroke="#F0B83A" stroke-width="2"/>
+  <text x="100" y="114" fill="#E8F1EA" font-size="12" text-anchor="end">USP 7th</text>
+  <text x="540" y="244" fill="#F0B83A" font-size="12">11st</text>
+
+  <!-- Estácio 2 → 33 -->
+  <line x1="120" y1="70" x2="520" y2="360" stroke="#F0B83A" stroke-width="2.5"/>
+  <text x="100" y="74" fill="#E8F1EA" font-size="12" text-anchor="end">Estácio 2nd</text>
+  <text x="540" y="364" fill="#F0B83A" font-size="12">33rd</text>
+
+  <!-- Anhanguera 5 → 34 -->
+  <line x1="120" y1="95" x2="520" y2="390" stroke="#F0B83A" stroke-width="2"/>
+  <text x="100" y="99" fill="#E8F1EA" font-size="12" text-anchor="end">Anhanguera 5th</text>
+  <text x="540" y="394" fill="#F0B83A" font-size="12">34th</text>
+</svg>
+
+<div class="legend">
+<span><i class="up"></i> rises in intensity</span>
+<span><i class="down"></i> falls in intensity</span>
+</div>
+<p class="sub" style="margin-top:20px">Intensity = stock of many generations divided by one year of graduates. It is not an employment rate.<br>
+Source: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limits in the same frame:</b> 166,627 mentions across the 35 selected universities and 28 companies, aggregated LinkedIn self-reports, not unique people, not hiring, not teaching quality. The 3 traditional banks are 50.6% of the total; without them there are 82,336 mentions at the other 25 companies. Intensity is a stock of many generations divided by one year of graduates, not a class employment rate. Intentional sample, 18 of 35 in São Paulo with 71.8% of mentions, FGV kept separate for aggregated-page risk. Data: <a href="data/matriz_universidade_empresa.csv">matrix</a> and <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html?lang=en">Back to the site</a>.</div></div>
+</div>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Não é o que parece</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;background:#0D2619;color:#E8F1EA;margin:0;padding:32px 16px}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:36px;margin:0 0 8px;font-weight:800}
+.sub{color:#9DB3A4;margin:0 0 28px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#123222;border:1px solid #1f4a33;border-radius:16px;padding:22px}
+.big{font-size:42px;font-weight:800;color:#C5F03A;line-height:1;margin-bottom:8px}
+.card p{margin:0;color:#9DB3A4;font-size:14.5px}
+
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}
+.lang{float:right}.lang button{background:transparent;color:#E8F1EA;border:1px solid #1f4a33;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:#C5F03A;color:#0D2619;border-color:#C5F03A;font-weight:600}
+.limits{border:1px solid #1f4a33;border-left:4px solid #F0B83A;border-radius:12px;padding:14px 16px;margin-top:24px;color:#9DB3A4;font-size:13.5px}.limits a{color:#C5F03A}
+</style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
+</head>
+<body data-title-pt="Não é o que parece" data-title-en="Not what it seems">
+<div class="wrap"><div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
+<h1>Não é o que parece</h1>
+<p class="sub">Quatro números que mudam a leitura da matriz 35 × 28.</p>
+<div class="grid">
+<div class="card"><div class="big">50,6%</div><p>das menções vêm dos 3 bancos tradicionais. A soma geral é dominada por banco.</p></div>
+<div class="card"><div class="big">estoque ÷ fluxo</div><p>Intensidade não é taxa de emprego de uma turma. É estoque de várias gerações dividido por 1 ano de formados.</p></div>
+<div class="card"><div class="big">18/35</div><p>universidades são de São Paulo e concentram 71,8% das menções. A lista faz parte do resultado.</p></div>
+<div class="card"><div class="big">447</div><p>ex-alunos no LinkedIn por formado anual na FGV. A página soma MBA e várias escolas.</p></div>
+</div>
+<p class="sub" style="margin-top:28px">Menções agregadas, não pessoas únicas. Amostra intencional, não censo.<br>
+Fonte: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limites no mesmo quadro:</b> 166.627 menções nas 35 universidades selecionadas e 28 empresas, autorrelato agregado do LinkedIn, não pessoas únicas, não contratação, não qualidade de ensino. Os 3 bancos tradicionais são 50,6% do total; sem eles são 82.336 menções nas outras 25 empresas. Intensidade é estoque de várias gerações dividido pelo fluxo de formados de um ano, não taxa de emprego de uma turma. Amostra intencional, 18 de 35 em São Paulo com 71,8% das menções, FGV separada por risco de página agregada. Dados: <a href="data/matriz_universidade_empresa.csv">matriz</a> e <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html">Voltar ao site</a>.</div></div>
+<div data-lang="en">
+<h1>Not what it seems</h1>
+<p class="sub">Four numbers that change how the 35 by 28 matrix reads.</p>
+<div class="grid">
+<div class="card"><div class="big">50.6%</div><p>of mentions come from the 3 traditional banks. The overall sum is bank-dominated.</p></div>
+<div class="card"><div class="big">stock / flow</div><p>Intensity is not a class employment rate. It is a stock of many generations divided by 1 year of graduates.</p></div>
+<div class="card"><div class="big">18/35</div><p>universities are in São Paulo and hold 71.8% of mentions. The list is part of the result.</p></div>
+<div class="card"><div class="big">447</div><p>LinkedIn alumni per annual graduate at FGV. The page aggregates MBAs and several schools.</p></div>
+</div>
+<p class="sub" style="margin-top:28px">Aggregated mentions, not unique people. Intentional sample, not a census.<br>
+Source: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limits in the same frame:</b> 166,627 mentions across the 35 selected universities and 28 companies, aggregated LinkedIn self-reports, not unique people, not hiring, not teaching quality. The 3 traditional banks are 50.6% of the total; without them there are 82,336 mentions at the other 25 companies. Intensity is a stock of many generations divided by one year of graduates, not a class employment rate. Intentional sample, 18 of 35 in São Paulo with 71.8% of mentions, FGV kept separate for aggregated-page risk. Data: <a href="data/matriz_universidade_empresa.csv">matrix</a> and <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html?lang=en">Back to the site</a>.</div></div>
+</div>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
+</body>
+</html>

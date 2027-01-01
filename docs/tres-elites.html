@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Três elites</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;background:#0D2619;color:#E8F1EA;margin:0;padding:32px 16px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:32px;margin:0 0 6px;font-weight:800}
+.sub{color:#9DB3A4;margin:0 0 28px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.col{background:#123222;border:1px solid #1f4a33;border-radius:14px;padding:16px}
+.col h2{font-size:16px;margin:0 0 12px;color:#C5F03A}
+.col ol{margin:0;padding-left:20px}
+.col li{margin:6px 0}
+.note{font-size:13px;color:#9DB3A4;margin-top:8px}
+
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}
+.lang{float:right}.lang button{background:transparent;color:#E8F1EA;border:1px solid #1f4a33;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:#C5F03A;color:#0D2619;border-color:#C5F03A;font-weight:600}
+.limits{border:1px solid #1f4a33;border-left:4px solid #F0B83A;border-radius:12px;padding:14px 16px;margin-top:24px;color:#9DB3A4;font-size:13.5px}.limits a{color:#C5F03A}
+</style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
+</head>
+<body data-title-pt="Três elites" data-title-en="Three elites">
+<div class="wrap"><div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
+<h1>Três perguntas, três elites</h1>
+<p class="sub">As mesmas 35 universidades ordenadas de três jeitos diferentes. Misturar as leituras produz a conclusão errada.</p>
+<div class="cols">
+<div class="col">
+<h2>Volume (com bancos)</h2>
+<ol>
+<li>FGV 21.048</li>
+<li>Estácio 17.852</li>
+<li>Unip 16.859</li>
+<li>Uninove 13.156</li>
+<li>Anhanguera 12.570</li>
+</ol>
+<p class="note">Os 3 bancos = 50,6% do total. Soma geral dominada por banco.</p>
+</div>
+<div class="col">
+<h2>Intensidade (sem bancos)</h2>
+<ol>
+<li>Insper 369</li>
+<li>PUCRS 273</li>
+<li>PUC-Rio 229</li>
+<li>PUC-SP 214</li>
+<li>ITA 177</li>
+</ol>
+<p class="note">Estoque de várias gerações ÷ fluxo de um ano. FGV separada. USP em 11º.</p>
+</div>
+<div class="col">
+<h2>Destino (% em bancos)</h2>
+<ol>
+<li>UFABC 67,1%</li>
+<li>Mackenzie 60,2%</li>
+<li>FEI 59,6%</li>
+<li>FGV 57,4%</li>
+<li>IME 12,0% (menor)</li>
+</ol>
+<p class="note">Parte das menções de cada universidade nos 3 bancos tradicionais.</p>
+</div>
+</div>
+<p class="sub" style="margin-top:24px">Menções agregadas do LinkedIn, não pessoas únicas. Amostra intencional.<br>
+Fonte: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limites no mesmo quadro:</b> 166.627 menções nas 35 universidades selecionadas e 28 empresas, autorrelato agregado do LinkedIn, não pessoas únicas, não contratação, não qualidade de ensino. Os 3 bancos tradicionais são 50,6% do total; sem eles são 82.336 menções nas outras 25 empresas. Intensidade é estoque de várias gerações dividido pelo fluxo de formados de um ano, não taxa de emprego de uma turma. Amostra intencional, 18 de 35 em São Paulo com 71,8% das menções, FGV separada por risco de página agregada. Dados: <a href="data/matriz_universidade_empresa.csv">matriz</a> e <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html">Voltar ao site</a>.</div></div>
+<div data-lang="en">
+<h1>Three questions, three elites</h1>
+<p class="sub">The same 35 universities ordered three different ways. Mixing the readings produces the wrong conclusion.</p>
+<div class="cols">
+<div class="col">
+<h2>Volume (with banks)</h2>
+<ol>
+<li>FGV 21,048</li>
+<li>Estácio 17,852</li>
+<li>Unip 16,859</li>
+<li>Uninove 13,156</li>
+<li>Anhanguera 12,570</li>
+</ol>
+<p class="note">The 3 banks = 50.6% of the total. The overall sum is bank-dominated.</p>
+</div>
+<div class="col">
+<h2>Intensity (without banks)</h2>
+<ol>
+<li>Insper 369</li>
+<li>PUCRS 273</li>
+<li>PUC-Rio 229</li>
+<li>PUC-SP 214</li>
+<li>ITA 177</li>
+</ol>
+<p class="note">Stock of many generations divided by one year of graduates. FGV separate. USP 11th.</p>
+</div>
+<div class="col">
+<h2>Destination (% at banks)</h2>
+<ol>
+<li>UFABC 67.1%</li>
+<li>Mackenzie 60.2%</li>
+<li>FEI 59.6%</li>
+<li>FGV 57.4%</li>
+<li>IME 12.0% (lowest)</li>
+</ol>
+<p class="note">Share of each university mentions at the 3 traditional banks.</p>
+</div>
+</div>
+<p class="sub" style="margin-top:24px">Aggregated LinkedIn mentions, not unique people. Intentional sample.<br>
+Source: <a href="https://tavarestn.github.io/universidades-tech/" style="color:#C5F03A">universidades-tech</a></p>
+<div class="limits"><b>Limits in the same frame:</b> 166,627 mentions across the 35 selected universities and 28 companies, aggregated LinkedIn self-reports, not unique people, not hiring, not teaching quality. The 3 traditional banks are 50.6% of the total; without them there are 82,336 mentions at the other 25 companies. Intensity is a stock of many generations divided by one year of graduates, not a class employment rate. Intentional sample, 18 of 35 in São Paulo with 71.8% of mentions, FGV kept separate for aggregated-page risk. Data: <a href="data/matriz_universidade_empresa.csv">matrix</a> and <a href="data/ranking_matriz.csv">ranking</a>. <a href="index.html?lang=en">Back to the site</a>.</div></div>
+</div>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
+</body>
+</html>

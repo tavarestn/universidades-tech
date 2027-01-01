@@ -57,3 +57,9 @@ def test_pagina_acessibilidade_e_historico_rotulado():
         assert legado in build  # removidos pelo build, nunca publicados com nome ambiguo
 
 
+def test_ci_permissao_minima():
+    ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    assert "permissions: {contents: read}" in ci
+    # escrita so no job publish, restrito a push na main
+    assert ci.count("contents: write") == 1
+    assert "github.ref == 'refs/heads/main' && github.event_name == 'push'" in ci

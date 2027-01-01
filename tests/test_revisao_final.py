@@ -63,3 +63,29 @@ def test_ci_permissao_minima():
     # escrita so no job publish, restrito a push na main
     assert ci.count("contents: write") == 1
     assert "github.ref == 'refs/heads/main' && github.event_name == 'push'" in ci
+
+
+def test_render_usa_chaves_publicadas_no_json():
+    """Regressao: renomear chave no build sem renomear no render quebrava a pagina."""
+    import json
+    import re
+
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    dados = json.loads((ROOT / "docs/data/resultados.json").read_text(encoding="utf-8"))
+    escopos = {
+        "D": dados,
+        "E": dados["externos"],
+        "R": dados["externos"]["resumo_matriz"],
+        "H": dados["historico"],
+    }
+    # Acessos diretos D/E/R/H.chave usados pelo render.
+    for escopo, chave in re.findall(r"\b([DERH])\.([A-Za-z_][A-Za-z0-9_]*)", html):
+        assert chave in escopos[escopo], f"{escopo}.{chave} nao existe no JSON publicado"
+    # Acessos aninhados D.externos.chave e D.historico.chave.
+    for pai, chave in re.findall(r"\bD\.(externos|historico)\.([A-Za-z_][A-Za-z0-9_]*)", html):
+        assert chave in dados[pai], f"D.{pai}.{chave} nao existe no JSON publicado"
+    assert "E.cobertura" not in html
+    assert "E.razao_linkedin_referencia" in html
+    # Erro de rede e erro de renderizacao nao podem cair no mesmo catch silencioso.
+    assert "console.error('Erro ao carregar os dados'" in html
+    assert "console.error('Erro ao renderizar os dados'" in html

@@ -55,6 +55,18 @@ html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-l
 <p class="lead" id="lead">Contamos 35 universidades em cada uma das 28 empresas. A página separa três perguntas: volume, intensidade em relação ao tamanho e destino por tipo de empresa.</p>
 <div class="card warn" id="warn"><b>Como ler sem cair na armadilha.</b> A base principal é a <b>matriz completa 35 x 28</b>. Os números são menções agregadas do LinkedIn (autorrelato, não pessoas únicas). Os 3 bancos tradicionais respondem por ~50,6% do total. Intensidade é estoque de várias gerações ÷ fluxo de um ano. Amostra intencional, 18/35 em SP. FGV e outras têm risco de página agregada.</div>
 <p class="sub" data-lang="pt"><a href="relatorio-1pagina.html">Relatório de 1 página</a> · <a href="nao-e-o-que-parece.html">Não é o que parece</a> · <a href="slope-visual.html">Slope visual</a> · <a href="slope-linhas.html">Slope de linhas</a> · <a href="tres-elites.html">Três elites</a> · <a href="cards-hero.html">Cards</a></p><p class="sub" data-lang="en"><a href="relatorio-1pagina.html?lang=en">One-page report</a> · <a href="nao-e-o-que-parece.html?lang=en">Not what it seems</a> · <a href="slope-visual.html?lang=en">Visual slope</a> · <a href="slope-linhas.html?lang=en">Line slope</a> · <a href="tres-elites.html?lang=en">Three elites</a> · <a href="cards-hero.html?lang=en">Cards</a></p>
+<div class="grid" style="margin:18px 0" data-lang="pt">
+<div class="fact"><b class="big">50,6%</b><span>das menções vêm dos 3 bancos tradicionais.</span></div>
+<div class="fact"><b class="big">estoque ÷ fluxo</b><span>Intensidade não é taxa de emprego de uma turma.</span></div>
+<div class="fact"><b class="big">18/35</b><span>universidades são de SP e concentram 71,8% das menções.</span></div>
+<div class="fact"><b class="big">447</b><span>ex-alunos por formado anual na FGV (página agregada).</span></div>
+</div>
+<div class="grid" style="margin:18px 0" data-lang="en">
+<div class="fact"><b class="big">50.6%</b><span>of mentions come from the 3 traditional banks.</span></div>
+<div class="fact"><b class="big">stock ÷ flow</b><span>Intensity is not a class employment rate.</span></div>
+<div class="fact"><b class="big">18/35</b><span>universities are in São Paulo and hold 71.8% of mentions.</span></div>
+<div class="fact"><b class="big">447</b><span>alumni per yearly graduate at FGV (aggregated page).</span></div>
+</div>
 <div class="card" id="nao-significam" data-lang="pt">
 <h2 style="margin-top:0">O que estes números não significam</h2>
 <ul>
@@ -301,7 +313,7 @@ const course=s=>L==='pt'?(COURSES[s]||s):s;
 let L=((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('lang')||(navigator.language||'pt').slice(0,2))==='en'?'en':'pt';
 let D=null;const t=()=>T[L];
 const fmt=(n,d=0)=>n==null||isNaN(n)?'–':Number(n).toLocaleString(L==='en'?'en-US':'pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
-const state={measure:'tech_fintech_por_100_formados',fgv:false,co:null,uni:null};
+const state={measure:'volume_sem_bancos',fgv:false,co:null,uni:null};
 const legend=()=>`<div class="legend"><i style="background:var(--lime)"></i>${t().pub}<i style="background:var(--mut)"></i>${t().priv}</div>`;
 function barRows(rows,showLegend=true){const max=Math.max(...rows.map(r=>r.value),1);return rows.map(r=>`<div class="row"><b>${esc(r.label)}${r.note?`<small>${esc(r.note)}</small>`:''}</b><div class="bar ${r.tipo==='privada'?'priv':r.tipo==='outra'?'out':''}" style="width:${Math.max(1.5,100*r.value/max)}%"></div><div class="num">${r.display}</div></div>`).join('')+(showLegend?legend():'')}
 const typeNote=r=>r.tipo==='publica'?t().pub:r.tipo==='privada'?t().priv:t().other;

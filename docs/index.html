@@ -38,7 +38,7 @@ svg text{fill:var(--mut);font:11px Montserrat,sans-serif}#tip{position:fixed;poi
 details{margin:8px 0}summary{cursor:pointer;font-weight:600}ul.lim li{margin:6px 0;color:var(--mut)}a{color:var(--lime)}footer{margin-top:48px;font-size:12px;color:var(--mut)}
 .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11.5px;margin:2px 4px 2px 0;color:var(--mut)}
 .downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.downloads a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px;text-decoration:none}.downloads small{display:block;color:var(--mut);margin-top:3px}
-label.field{display:block;font-weight:600;margin:0 0 6px}.search{width:100%;max-width:420px;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;margin:0 0 8px}
+.toc{position:sticky;top:0;z-index:4;background:rgba(13,38,25,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.verdict{border-left:4px solid var(--lime)}.verdict li{margin:7px 0}section{scroll-margin-top:76px}h2{scroll-margin-top:76px}label.field{display:block;font-weight:600;margin:0 0 6px}.search{width:100%;max-width:520px;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;margin:0 0 8px}
 caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:center}.heat th:first-child,.heat td:first-child{text-align:left}.slope{display:grid;gap:7px}.slope div{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center}.slope i{display:block;height:2px;background:var(--lime);position:relative}.slope i:after{content:"";position:absolute;right:0;top:-4px;border-left:8px solid var(--lime);border-top:5px solid transparent;border-bottom:5px solid transparent}.static li{margin:6px 0}
 @media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}svg text.dotlabel{display:none}.slope div{grid-template-columns:82px 1fr 82px;font-size:12px}}
 </style>
@@ -149,9 +149,29 @@ let D=null;const t=()=>T[L];
 const fmt=(n,d=0)=>n==null||isNaN(n)?'–':Number(n).toLocaleString(L==='en'?'en-US':'pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
 const state={measure:'tech_fintech_por_100_formados',fgv:false,co:null,uni:null};
 const legend=()=>`<div class="legend"><i style="background:var(--lime)"></i>${t().pub}<i style="background:var(--mut)"></i>${t().priv}</div>`;
-function barRows(rows){const max=Math.max(...rows.map(r=>r.value),1);return rows.map(r=>`<div class="row"><b>${esc(r.label)}${r.note?`<small>${esc(r.note)}</small>`:''}</b><div class="bar ${r.tipo==='privada'?'priv':r.tipo==='outra'?'out':''}" style="width:${Math.max(1.5,100*r.value/max)}%"></div><div class="num">${r.display}</div></div>`).join('')+legend()}
+function barRows(rows,showLegend=true){const max=Math.max(...rows.map(r=>r.value),1);return rows.map(r=>`<div class="row"><b>${esc(r.label)}${r.note?`<small>${esc(r.note)}</small>`:''}</b><div class="bar ${r.tipo==='privada'?'priv':r.tipo==='outra'?'out':''}" style="width:${Math.max(1.5,100*r.value/max)}%"></div><div class="num">${r.display}</div></div>`).join('')+(showLegend?legend():'')}
 const typeNote=r=>r.tipo==='publica'?t().pub:r.tipo==='privada'?t().priv:t().other;
 function matrix(){return D.externos.matriz}function longa(){return D.externos.matriz_longa}
+
+function conclusions(){
+ const R=D.externos.resumo_matriz,pub=Object.fromEntries(R.publicas_por_categoria.map(x=>[x.categoria,x.pct_publica])),sp=R.por_uf.find(x=>x.uf==='SP');
+ const items=L==='pt'?[
+ `<b>Volume não é intensidade.</b> FGV, Estácio e Unip lideram em números absolutos nas 28 empresas. Sem bancos e com a FGV separada, Insper, PUCRS, PUC-Rio e PUC-SP lideram por 100 formados anuais nas áreas-alvo.`,
+ `<b>USP é grande, não dominante em tudo.</b> Ela soma 10.440 menções e fica em 11º na intensidade sem bancos, com 126 por 100 formados nas áreas-alvo.`,
+ `<b>Públicas aparecem mais fora dos bancos.</b> São ${fmt(pub.big_tech,1)}% das menções em big techs e ${fmt(pub.fintech,1)}% em fintechs, contra ${fmt(pub.banco_tradicional,1)}% nos bancos tradicionais, sempre dentro das 35 universidades da lista.`,
+ `<b>São Paulo pesa na lista e no resultado.</b> Universidades paulistas são 18 das 35 e concentram ${fmt(sp.pct_mencoes,1)}% das menções. Isso é achado e viés de seleção ao mesmo tempo.`,
+ `<b>Presença não prova qualidade nem contratação.</b> A matriz mostra onde profissionais atuais estudaram. Não mede ensino, processo seletivo, salário ou contratação recente.`]:[
+ `<b>Volume is not intensity.</b> FGV, Estácio and Unip lead in absolute numbers across the 28 companies. Without banks and with FGV separate, Insper, PUCRS, PUC-Rio and PUC-SP lead per 100 yearly target-field graduates.`,
+ `<b>USP is large, not dominant everywhere.</b> It has 10,440 mentions and ranks 11th on intensity without banks, at 126 per 100 target-field graduates.`,
+ `<b>Public universities show up more outside banks.</b> They account for ${fmt(pub.big_tech,1)}% of big-tech mentions and ${fmt(pub.fintech,1)}% of fintech mentions, against ${fmt(pub.banco_tradicional,1)}% at traditional banks, always within the 35 listed universities.`,
+ `<b>São Paulo weighs on both list and result.</b> São Paulo universities are 18 of the 35 and hold ${fmt(sp.pct_mencoes,1)}% of mentions. That is both a finding and selection bias.`,
+ `<b>Presence does not prove quality or hiring.</b> The matrix shows where current professionals studied. It does not measure teaching, hiring processes, pay or recent hiring.`];
+ return `<section class="card verdict" id="conclusoes"><h2 style="margin-top:0">${L==='pt'?'Conclusões em 1 minuto':'Conclusions in 1 minute'}</h2><ol>${items.map(x=>`<li>${x}</li>`).join('')}</ol></section>`;
+}
+function toc(){
+ const items=L==='pt'?[['#conclusoes','Conclusões'],['#ranking-sec','Ranking'],['#exploradores','Exploradores'],['#destino','Destino'],['#geografia','Geografia'],['#metodo','Método e limites'],['#downloads','Dados']]:[['#conclusoes','Conclusions'],['#ranking-sec','Ranking'],['#exploradores','Explorers'],['#destino','Destination'],['#geografia','Geography'],['#metodo','Method and limits'],['#downloads','Data']];
+ return `<nav class="toc" aria-label="${L==='pt'?'Nesta página':'On this page'}"><b>${L==='pt'?'Nesta página':'On this page'}:</b>${items.map(([h,x])=>`<a href="${h}">${x}</a>`).join('')}</nav>`;
+}
 function story(){
  const m=matrix(),sem=m.filter(r=>!r.pagina_nao_comparavel);
  const vol=[...m].sort((a,b)=>b.profissionais-a.profissionais).slice(0,5);
@@ -195,11 +215,11 @@ function ranking(){
 }
 function expCo(){
  const rows=longa().filter(r=>r.empresa===state.co).sort((a,b)=>b.profissionais-a.profissionais);
- return barRows(rows.map(r=>({label:name(r.sigla),note:typeNote(r),tipo:r.tipo,value:r.profissionais,display:fmt(r.pct_das_mencoes_matriz_empresa,1)+'%'})))+`<p class="legend">% ${t().ofMatrix}. ${rows.reduce((s,r)=>s+r.profissionais,0).toLocaleString(L==='en'?'en-US':'pt-BR')} ${t().mentions}.</p>`;
+ const top3=rows.slice(0,3),share=top3.reduce((a,r)=>a+r.pct_das_mencoes_matriz_empresa,0);return `<p><b>${esc(state.co)}:</b> ${top3.map(r=>esc(name(r.sigla))+' '+fmt(r.pct_das_mencoes_matriz_empresa,1)+'%').join(' · ')} ${L==='pt'?'somam':'sum to'} ${fmt(share,1)}% ${t().ofMatrix}.</p>`+barRows(rows.map(r=>({label:name(r.sigla),note:typeNote(r),tipo:r.tipo,value:r.profissionais,display:fmt(r.pct_das_mencoes_matriz_empresa,1)+'%'})))+`<p class="legend">% ${t().ofMatrix}. ${rows.reduce((s,r)=>s+r.profissionais,0).toLocaleString(L==='en'?'en-US':'pt-BR')} ${t().mentions}.</p>`;
 }
 function expUni(){
  const rows=longa().filter(r=>r.sigla===state.uni).sort((a,b)=>b.profissionais-a.profissionais);
- return barRows(rows.map(r=>({label:r.empresa,note:t().cats[r.categoria],tipo:r.tipo,value:r.profissionais,display:fmt(r.profissionais)})))+`<p class="legend">${fmt(rows.reduce((s,r)=>s+r.profissionais,0))} ${t().mentions} · ${rows.filter(r=>r.profissionais===0).length} ${L==='pt'?'zeros explícitos':'explicit zeros'}.</p>`;
+ const top3=rows.slice(0,3);return `<p><b>${esc(name(state.uni))}:</b> ${L==='pt'?'maiores presenças em':'largest presences at'} ${top3.map(r=>esc(r.empresa)+' ('+fmt(r.profissionais)+')').join(' · ')}.</p>`+barRows(rows.map(r=>({label:r.empresa,note:t().cats[r.categoria],tipo:r.tipo,value:r.profissionais,display:fmt(r.profissionais)})))+`<p class="legend">${fmt(rows.reduce((s,r)=>s+r.profissionais,0))} ${t().mentions} · ${rows.filter(r=>r.profissionais===0).length} ${L==='pt'?'zeros explícitos':'explicit zeros'}.</p>`;
 }
 function scatter(){
  const rows=matrix().filter(r=>r.ex_alunos_linkedin&&r.profissionais),W=640,H=340,m={l:56,r:16,t:14,b:42};
@@ -269,14 +289,14 @@ function render(){
  const conc=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th>${L==='pt'?'Cinco maiores entre as 35':'Five largest among the 35'}</th><th class="num">% ${L==='pt'?'das menções':'of mentions'}</th><th class="num">% ${t().pub}</th></tr></thead><tbody>${R.concentracao.map(c=>`<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades.split(', ').map(name).join(', '))}</td><td class="num">${fmt(c.pct_top5_mencoes_matriz,1)}</td><td class="num">${fmt(c.pct_publica,1)}</td></tr>`).join('')}</tbody></table></div>`;
  const cov=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th class="num">${L==='pt'?'Menções às 35':'Mentions to the 35'}</th><th class="num">${L==='pt'?'Funcionários LinkedIn Brasil':'LinkedIn Brazil employees'}</th><th class="num">${L==='pt'?'Por 100 funcionários':'Per 100 employees'}</th></tr></thead><tbody>${R.cobertura_matriz.map(c=>`<tr><td>${esc(c.empresa)}</td><td class="num">${fmt(c.mencoes_35_universidades)}</td><td class="num">${fmt(c.funcionarios_brasil_linkedin)}</td><td class="num"><b>${fmt(c.mencoes_por_100_funcionarios_linkedin,1)}</b></td></tr>`).join('')}</tbody></table></div>`;
  const recon=D.externos.reconciliacao,out=D.historico.curiosidades_top5.outras_top.map(o=>`<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join('');
- app.innerHTML=`${story()}
+ app.innerHTML=`${toc()}${conclusions()}${story()}
  <h2>${t().curT}</h2><p class="sub">${t().curS}</p><div class="grid">${curiosidades()}</div>
- <h2 id="completa">${t().rankT}</h2><p class="sub">${t().rankS}</p><div class="card" id="ranking">${ranking()}</div>
- <h2>${t().heatT}</h2><p class="sub">${t().heatS}</p><div class="card">${heatmap()}</div>
+ <h2 id="ranking-sec">${t().rankT}</h2><p class="sub">${t().rankS}</p><div class="card" id="ranking">${ranking()}</div>
+ <h2 id="destino">${t().heatT}</h2><p class="sub">${t().heatS}</p><div class="card">${heatmap()}</div>
  <h2>${t().slopeT}</h2><p class="sub">${t().slopeS}</p><div class="card">${slope()}</div>
- <h2>${t().expCoT}</h2><p class="sub">${t().expCoS}</p><div class="card"><label class="field" for="selco">${t().pickCo}</label><input class="search" id="searchco" type="search" placeholder="${t().search} ${t().pickCo}" aria-label="${t().search} ${t().pickCo}"><select id="selco" aria-label="${t().pickCo}">${companies.map(e=>`<option ${e===state.co?'selected':''}>${esc(e)}</option>`).join('')}</select><div id="outco" style="margin-top:12px">${expCo()}</div></div>
- <h2>${t().expUniT}</h2><p class="sub">${t().expUniS}</p><div class="card"><label class="field" for="seluni">${t().pickUni}</label><input class="search" id="searchuni" type="search" placeholder="${t().search} ${t().pickUni}" aria-label="${t().search} ${t().pickUni}"><select id="seluni" aria-label="${t().pickUni}">${unis.map(u=>`<option value="${esc(u)}" ${u===state.uni?'selected':''}>${esc(name(u))}</option>`).join('')}</select><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
- <h2>${t().geoT}</h2><p class="sub">${t().geoS}</p><div class="card">${geo}</div>
+ <h2 id="exploradores">${t().expCoT}</h2><p class="sub">${t().expCoS}</p><div class="card"><label class="field" for="selco">${t().pickCo}</label><input class="search" id="selco" list="companies-list" value="${esc(state.co)}" placeholder="${t().search} ${t().pickCo}" aria-label="${t().pickCo}" autocomplete="off"><datalist id="companies-list">${companies.map(e=>`<option value="${esc(e)}"></option>`).join('')}</datalist><div id="outco" style="margin-top:12px">${expCo()}</div></div>
+ <h2>${t().expUniT}</h2><p class="sub">${t().expUniS}</p><div class="card"><label class="field" for="seluni">${t().pickUni}</label><input class="search" id="seluni" list="unis-list" value="${esc(name(state.uni))}" placeholder="${t().search} ${t().pickUni}" aria-label="${t().pickUni}" autocomplete="off"><datalist id="unis-list">${unis.map(u=>`<option value="${esc(name(u))}"></option>`).join('')}</datalist><div id="outuni" style="margin-top:12px">${expUni()}</div></div>
+ <h2 id="geografia">${t().geoT}</h2><p class="sub">${t().geoS}</p><div class="card">${geo}</div>
  <h2>${t().pvpT}</h2><p class="sub">${t().pvpS}</p><div class="card">${pvp}</div>
  <h2>${t().concT}</h2><p class="sub">${t().concS}</p><div class="card">${conc}</div>
  <h2>${t().coverageT}</h2><p class="sub">${t().coverageS}</p><div class="card">${cov}</div>
@@ -286,7 +306,7 @@ function render(){
  <h2>${t().histT}</h2><p class="sub">${t().histS}</p><div class="card"><p>${L==='pt'?`Comparamos ${recon.pares_comparados} pares presentes nas duas coletas. ${recon.pares_diferentes} mudaram, a maioria por poucos profissionais. As maiores diferenças estão nos bancos e são compatíveis com datas e divergências internas do LinkedIn.`:`We compared ${recon.pares_comparados} pairs present in both collections. ${recon.pares_diferentes} changed, most by a few professionals. The largest differences are at banks and fit different dates and internal LinkedIn disagreements.`}</p>
  <div class="tw"><table><thead><tr><th>${t().pickCo}</th><th>${t().pickUni}</th><th class="num">Top 5</th><th class="num">${L==='pt'?'Matriz':'Matrix'}</th><th class="num">${L==='pt'?'Diferença':'Difference'}</th></tr></thead><tbody>${recon.maiores_diferencas.map(r=>`<tr><td>${esc(r.empresa)}</td><td>${esc(name(r.sigla))}</td><td class="num">${fmt(r.primeira_coleta)}</td><td class="num">${fmt(r.matriz_completa)}</td><td class="num">${fmt(r.diferenca_matriz_menos_primeira)}</td></tr>`).join('')}</tbody></table></div>
  <h3>${L==='pt'?'Instituições fortes fora da lista de 35':'Strong institutions outside the list of 35'}</h3><p>${out}</p></div>
- <h2>${t().downT}</h2><p class="sub">${t().downS}</p><div class="card downloads">
+ <h2 id="downloads">${t().downT}</h2><p class="sub">${t().downS}</p><div class="card downloads">
  ${[
  ['matriz_universidade_empresa.csv','CSV · 980 células, base principal'],
  ['facetas_empresas.csv','CSV · 840 linhas, com modo de captura'],
@@ -306,14 +326,11 @@ function render(){
  ['historico_ranking_geral_top5.csv','CSV histórico · top 5, não usar como atual']
  ].map(([f,d])=>`<a href="data/${f}" download>${f}<small>${d}</small></a>`).join('')}</div>
  <h2>${t().faqT}</h2>${t().faq.map(([q,a])=>`<details class="card"><summary>${q}</summary><p>${a}</p></details>`).join('')}
- <h2>${t().limT}</h2><ul class="lim">${t().lim.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ <h2 id="metodo">${t().limT}</h2><ul class="lim">${t().lim.map(x=>`<li>${x}</li>`).join('')}</ul>`;
  document.getElementById('foot').innerHTML=t().foot(D);
  document.getElementById('measures').onclick=e=>{if(e.target.dataset.m){state.measure=e.target.dataset.m;render()}else if(e.target.id==='fgv'){state.fgv=!state.fgv;render()}};
- document.getElementById('selco').onchange=e=>{state.co=e.target.value;document.getElementById('outco').innerHTML=expCo()};
- document.getElementById('seluni').onchange=e=>{state.uni=e.target.value;document.getElementById('outuni').innerHTML=expUni()};
- const filter=(input,select)=>{const q=input.value.toLocaleLowerCase();[...select.options].forEach(o=>o.hidden=!o.textContent.toLocaleLowerCase().includes(q))};
- document.getElementById('searchco').oninput=e=>filter(e.target,document.getElementById('selco'));
- document.getElementById('searchuni').oninput=e=>filter(e.target,document.getElementById('seluni'));
+ document.getElementById('selco').onchange=e=>{const v=companies.find(x=>x.toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase());if(v){state.co=v;e.target.value=v;document.getElementById('outco').innerHTML=expCo();enhanceTables(app)}};
+ document.getElementById('seluni').onchange=e=>{const v=unis.find(x=>name(x).toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase()||x.toLocaleLowerCase()===e.target.value.trim().toLocaleLowerCase());if(v){state.uni=v;e.target.value=name(v);document.getElementById('outuni').innerHTML=expUni();enhanceTables(app)}};
  enhanceTables(app);quizStart();
 }
 document.querySelector('.lang').onclick=e=>{if(e.target.dataset.l){L=e.target.dataset.l;localStorage.setItem('lang',L);render()}};

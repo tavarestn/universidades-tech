@@ -12,8 +12,8 @@ Estudo aberto com uma **matriz completa de 35 universidades por 28 empresas**: c
 
 ## Três perguntas, três elites
 
-1. **Volume:** quem aparece mais nas 28 empresas? FGV 21.048, Estácio 17.852, Unip, Uninove, Anhanguera, Mackenzie e USP 10.440.
-2. **Intensidade:** sem bancos tradicionais e com a FGV separada, quem aparece mais por 100 formados anuais nas áreas-alvo do INEP? Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214, ITA 177, FEI 158, Mauá 155, Unicamp 146, Mackenzie 135, FIAP 128 e USP 126, em 11º.
+1. **Volume:** quem aparece mais nas 28 empresas? FGV 21.048, Estácio 17.852, Unip, Uninove, Anhanguera, Mackenzie e USP 10.440. **Os 3 bancos tradicionais respondem por 50,6% do total de menções; qualquer soma geral é dominada por banco.** Menção é autorrelato agregado, não pessoa única.
+2. **Intensidade (estoque/fluxo):** sem bancos tradicionais e com a FGV separada, quem aparece mais por 100 formados anuais nas áreas-alvo do INEP? Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214, ITA 177, FEI 158, Mauá 155, Unicamp 146, Mackenzie 135, FIAP 128 e USP 126, em 11º. Numerador é estoque de várias gerações; denominador é fluxo de um ano. Não é taxa de emprego de turma.
 3. **Destino:** UFABC tem 67,1% das menções em bancos tradicionais, Mackenzie 60,2% e FEI 59,6%. No outro extremo, IME tem 12,0%, UFMG 14,9% e PUC-Rio 16,5%.
 
 ## O que a matriz completa corrige

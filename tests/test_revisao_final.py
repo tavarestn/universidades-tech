@@ -130,3 +130,25 @@ def test_scatter_tamanho_presenca_dominio_e_rotulos():
     assert "Linhas tracejadas são as medianas" in html
     assert "Dashed lines are the medians" in html
     assert "svg text.dotlabel{display:none}" not in html
+
+
+def test_amostra_vieses_e_leitura_didatica():
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    for trecho in (
+        "Como ler sem cair na armadilha",
+        "How to read this without the trap",
+        "amostra intencional",
+        "purposive sample",
+        "8 big techs, 11 fintechs, 6 techs brasileiras e 3 bancos tradicionais",
+        "21 públicas e 14 privadas",
+        "Menção não é pessoa",
+        "A mention is not a person",
+        "Estoque dividido por fluxo",
+        "Stock divided by flow",
+        "38 diferenças em 118 pares",
+        "50,6% das menções",
+        'id="amostra"',
+        'class="hero"',
+        'class="skip"',
+    ):
+        assert trecho in html

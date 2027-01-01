@@ -1,8 +1,8 @@
 name: ci
 on: [push, pull_request]
-permissions: {contents: write}
+permissions: {contents: read}
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -10,9 +10,52 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: pytest -q
+      - name: build duas vezes e confere determinismo
+        run: |
+          python scripts/build.py --out /tmp/build1
+          python scripts/build.py --out /tmp/build2
+          diff -r --exclude='*.png' /tmp/build1 /tmp/build2
+          python - <<'PY'
+          import json, pathlib
+          d = json.loads(pathlib.Path('/tmp/build1/resultados.json').read_text())
+          assert d['schema_version'] == '2.0.0'
+          assert d['coleta_principal'] == 'matriz_completa_35x28'
+          assert 'historico' in d and 'ranking_geral' not in d
+          assert d['externos']['resumo_matriz']['celulas'] == 980
+          assert d['externos']['captura_facetas']['quadro_exibido'] == 280
+          assert d['externos']['captura_facetas']['total_filtrado'] == 560
+          for legado in ('ranking_geral.csv','por_formado.csv','contra_ruf.csv','concentracao.csv','cobertura_linkedin.csv','inflacao_linkedin.csv'):
+              assert not pathlib.Path('/tmp/build1', legado).exists(), legado
+          PY
+      - name: links locais da pagina e dos READMEs existem
+        run: |
+          python - <<'PY'
+          import pathlib, re
+          raiz = pathlib.Path('.')
+          faltando = []
+          for arquivo in [raiz/'docs/index.html', raiz/'README.md', raiz/'README.pt-BR.md']:
+              texto = arquivo.read_text(encoding='utf-8')
+              for alvo in re.findall(r'(?:href="|]\()([^")#]+)', texto):
+                  if alvo.startswith(('http://','https://','mailto:','data:')) or '${' in alvo:
+                      continue
+                  destino = (arquivo.parent / alvo.split('?')[0])
+                  if not destino.exists() and not (raiz/'docs/data'/pathlib.Path(alvo).name).exists():
+                      faltando.append(f'{arquivo}: {alvo}')
+          assert not faltando, faltando
+          print('links locais ok')
+          PY
+  publish:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -e ".[dev]"
       - run: python scripts/build.py
       - name: publica os resultados novos
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

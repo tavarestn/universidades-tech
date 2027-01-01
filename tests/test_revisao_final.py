@@ -152,3 +152,19 @@ def test_amostra_vieses_e_leitura_didatica():
         'class="skip"',
     ):
         assert trecho in html
+
+
+def test_ancoras_nao_ficam_sob_menu_fixo():
+    """Regressao: no celular o menu quebrava em 3 linhas e cobria o titulo da secao."""
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    # respiro maior que a altura do menu fixo, desktop e celular
+    assert "html{scroll-padding-top:92px" in html
+    assert "section,h2{scroll-margin-top:92px}" in html
+    assert "@media(max-width:640px){html{scroll-padding-top:84px}" in html
+    assert "section,h2{scroll-margin-top:84px}" in html
+    # regra movel do menu depois da regra base, senao flex-wrap:wrap vence
+    assert html.rindex(".toc{flex-wrap:nowrap;overflow-x:auto") > html.index(".toc{position:sticky")
+    assert "overflow-x:clip" in html
+    # toda ancora do menu existe na pagina
+    for ancora in ("conclusoes","amostra","ranking-sec","exploradores","destino","geografia","downloads","metodo"):
+        assert f"#{ancora}" in html and f'id="{ancora}"' in html, ancora

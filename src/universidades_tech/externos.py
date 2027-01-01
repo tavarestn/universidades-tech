@@ -43,7 +43,7 @@ def inflacao_linkedin(unis: pd.DataFrame, inep: pd.DataFrame) -> pd.DataFrame:
         return pd.DataFrame()
     x = unis[["sigla", "nome", "tipo", "ex_alunos_linkedin"]].merge(inep, on="sigla", how="inner")
     x["ex_alunos_por_formado_ano"] = x["ex_alunos_linkedin"] / x["formados_2025"]
-    return x.sort_values("ex_alunos_por_formado_ano", ascending=False).reset_index(drop=True)
+    return x.sort_values(["ex_alunos_por_formado_ano", "sigla"], ascending=[False, True]).reset_index(drop=True)
 
 
 def por_formado(ranking: pd.DataFrame, inep: pd.DataFrame) -> pd.DataFrame:
@@ -54,7 +54,7 @@ def por_formado(ranking: pd.DataFrame, inep: pd.DataFrame) -> pd.DataFrame:
     x = ranking.merge(inep[["sigla", "formados_2025", "formados_areas_alvo_2025", "pct_formados_ead"]], on="sigla", how="inner")
     x["por_100_formados_alvo"] = 100 * x["profissionais"] / x["formados_areas_alvo_2025"]
     x["rank_por_formado"] = x["por_100_formados_alvo"].rank(ascending=False, method="min").astype("Int64")
-    return x.sort_values("por_100_formados_alvo", ascending=False).reset_index(drop=True)
+    return x.sort_values(["por_100_formados_alvo", "sigla"], ascending=[False, True]).reset_index(drop=True)
 
 
 def contra_ruf(ranking: pd.DataFrame, ruf: pd.DataFrame, campo: str = "por_mil_ex_alunos") -> dict:
@@ -72,7 +72,7 @@ def contra_ruf(ranking: pd.DataFrame, ruf: pd.DataFrame, campo: str = "por_mil_e
     x["diferenca"] = x["rank_ruf_mercado"] - x["rank_estudo"]  # positivo = estudo vê mais do que o RUF
     # Spearman = Pearson sobre as posições (com média nos empates); assim não depende do scipy.
     rho = x[campo].rank(ascending=False).corr(x["ruf_mercado_posicao"].rank(ascending=True))
-    return {"tabela": x.sort_values("rank_estudo").reset_index(drop=True), "spearman": round(float(rho), 2), "n": len(x)}
+    return {"tabela": x.sort_values(["rank_estudo", "sigla"]).reset_index(drop=True), "spearman": round(float(rho), 2), "n": len(x)}
 
 
 def cobertura(empresas: pd.DataFrame, oficiais: pd.DataFrame) -> pd.DataFrame:
@@ -135,7 +135,7 @@ def matriz_completa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame
             g.loc[sem_fgv, rank] = g.loc[sem_fgv, campo].rank(ascending=False, method="min")
         g["rank_min_sensibilidade"] = g[["rank_intensidade_alvo", "rank_intensidade_todos"]].min(axis=1)
         g["rank_max_sensibilidade"] = g[["rank_intensidade_alvo", "rank_intensidade_todos"]].max(axis=1)
-    return g.sort_values("profissionais", ascending=False).reset_index(drop=True)
+    return g.sort_values(["profissionais", "sigla"], ascending=[False, True]).reset_index(drop=True)
 
 
 def matriz_longa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame) -> pd.DataFrame:
@@ -148,7 +148,7 @@ def matriz_longa(matriz: pd.DataFrame, unis: pd.DataFrame, emps: pd.DataFrame) -
     totais = m.groupby("empresa")["profissionais"].transform("sum")
     m["pct_das_mencoes_matriz_empresa"] = 100 * m["profissionais"] / totais
     m["mencoes_por_100_funcionarios_linkedin"] = 100 * m["profissionais"] / m["funcionarios_brasil_linkedin"]
-    return m.sort_values(["empresa", "profissionais"], ascending=[True, False]).reset_index(drop=True)
+    return m.sort_values(["empresa", "profissionais", "sigla"], ascending=[True, False, True]).reset_index(drop=True)
 
 
 def resumo_matriz(longa: pd.DataFrame) -> dict:
@@ -193,8 +193,8 @@ def resumo_matriz(longa: pd.DataFrame) -> dict:
         "zeros_explicitos": int((longa["profissionais"] == 0).sum()),
         "por_tipo": fatias("tipo"), "por_uf": fatias("uf"), "por_categoria": fatias("categoria"),
         "publicas_por_categoria": publicas_categoria,
-        "concentracao": sorted(concentracao, key=lambda x: -x["pct_top5_mencoes_matriz"]),
-        "cobertura_matriz": sorted(cobertura, key=lambda x: x["mencoes_por_100_funcionarios_linkedin"]),
+        "concentracao": sorted(concentracao, key=lambda x: (-x["pct_top5_mencoes_matriz"], x["empresa"])),
+        "cobertura_matriz": sorted(cobertura, key=lambda x: (x["mencoes_por_100_funcionarios_linkedin"], x["empresa"])),
     }
 
 
@@ -207,7 +207,8 @@ def reconciliacao(base: pd.DataFrame, longa: pd.DataFrame) -> pd.DataFrame:
     x = antiga.merge(nova, on=["empresa", "sigla"], how="inner")
     x = x.rename(columns={"funcionarios_formados": "primeira_coleta", "profissionais": "matriz_completa"})
     x["diferenca_matriz_menos_primeira"] = x["matriz_completa"] - x["primeira_coleta"]
-    return x.sort_values("diferenca_matriz_menos_primeira", key=lambda s: s.abs(), ascending=False).reset_index(drop=True)
+    x["diferenca_abs"] = x["diferenca_matriz_menos_primeira"].abs()
+    return x.sort_values(["diferenca_abs", "empresa", "sigla"], ascending=[False, True, True]).drop(columns="diferenca_abs").reset_index(drop=True)
 
 
 def contra_ruf_matriz(matriz: pd.DataFrame, ruf: pd.DataFrame) -> dict:
@@ -230,7 +231,7 @@ def contra_ruf_matriz(matriz: pd.DataFrame, ruf: pd.DataFrame) -> dict:
     cols = ["sigla", "nome", "tipo", "profissionais", "em_tech_e_fintech", "por_mil_ex_alunos",
             "por_100_formados_alvo", "tech_fintech_por_100_formados", "rank_estudo",
             "rank_ruf_mercado", "diferenca"]
-    return {"tabela": x[cols].sort_values("rank_estudo").reset_index(drop=True),
+    return {"tabela": x[cols].sort_values(["rank_estudo", "sigla"]).reset_index(drop=True),
             "spearman": spearman, "n": int(len(x))}
 
 
@@ -282,15 +283,34 @@ def perfil_empresas(facetas: pd.DataFrame, emps: pd.DataFrame) -> pd.DataFrame:
     }).fillna({"n_funcao_tecnica": 0})
     funcao["pct_funcao_tecnica"] = 100 * funcao["n_funcao_tecnica"] / funcao["denominador_15_itens_fazem"]
     t = funcao
-    top_est = est.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("curso_mais_comum")
-    top_fz = fz.sort_values("total", ascending=False).groupby("empresa")["item"].first().rename("funcao_mais_comum")
+    def topo(df, prefixo):
+        linhas = []
+        for empresa, grupo in df.groupby("empresa"):
+            maximo = grupo["total"].max()
+            itens = sorted(grupo.loc[grupo["total"] == maximo, "item"].astype(str))
+            linhas.append({
+                "empresa": empresa,
+                f"{prefixo}_mais_comum": itens[0],
+                f"{prefixo}s_mais_comuns": " | ".join(itens),
+                f"{prefixo}_empate": len(itens) > 1,
+                f"{prefixo}_mais_comum_total": float(maximo),
+            })
+        return pd.DataFrame(linhas).set_index("empresa")
+
+    top_est = topo(est, "curso")
+    top_fz = topo(fz, "funcao")
     out = emps[["empresa", "categoria"]].merge(a, left_on="empresa", right_index=True, how="inner")
     out = out.merge(t, left_on="empresa", right_index=True, how="left").merge(top_est, left_on="empresa", right_index=True, how="left").merge(top_fz, left_on="empresa", right_index=True, how="left")
+    out["engenharia_item_exibido"] = out["n_estudou_engenharia"] > 0
+    if "observacao" in f:
+        captura = f.assign(modo=lambda x: x["observacao"].fillna("").str.contains("filtrado").map({True: "total_filtrado", False: "quadro_exibido"})).pivot_table(index="empresa", columns="modo", values="item", aggfunc="count", fill_value=0)
+        for modo in ("quadro_exibido", "total_filtrado"):
+            out[f"facetas_{modo}"] = out["empresa"].map(captura.get(modo, pd.Series(dtype=float))).fillna(0).astype(int)
     # Contexto para não ler o índice dos 15 itens como fatia do quadro.
     out = out.merge(emps[["empresa", "funcionarios_brasil_linkedin"]], on="empresa", how="left")
     out["denominador_estudaram_por_100_funcionarios"] = 100 * out["denominador_15_itens_estudaram"] / out["funcionarios_brasil_linkedin"]
     out["denominador_fazem_por_100_funcionarios"] = 100 * out["denominador_15_itens_fazem"] / out["funcionarios_brasil_linkedin"]
-    return out.sort_values("pct_funcao_tecnica", ascending=False).reset_index(drop=True)
+    return out.sort_values(["pct_funcao_tecnica", "empresa"], ascending=[False, True]).reset_index(drop=True)
 
 
 def perfil_categorias_ponderado(perfil: pd.DataFrame) -> pd.DataFrame:
@@ -305,5 +325,7 @@ def perfil_categorias_ponderado(perfil: pd.DataFrame) -> pd.DataFrame:
         linha["pct_funcao_tecnica"] = 100 * g["n_funcao_tecnica"].sum() / g["denominador_15_itens_fazem"].sum()
         linha["denominador_15_itens_estudaram"] = float(g["denominador_15_itens_estudaram"].sum())
         linha["denominador_15_itens_fazem"] = float(g["denominador_15_itens_fazem"].sum())
+        linha["engenharia_item_exibido"] = bool((g["n_estudou_engenharia"] > 0).any())
+        linha["empresas_sem_item_engenharia"] = int((g["n_estudou_engenharia"] == 0).sum())
         linhas.append(linha)
     return pd.DataFrame(linhas)

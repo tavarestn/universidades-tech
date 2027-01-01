@@ -1,0 +1,20 @@
+sigla,nome,tipo,profissionais,empresas_com_dado,ex_alunos_linkedin,por_mil_ex_alunos,rank_bruto,rank_ajustado,formados_2025,formados_areas_alvo_2025,pct_formados_ead,por_100_formados_alvo,rank_por_formado
+FGV,Fundação Getulio Vargas,privada,21167,26,646895,32.7209,1,1,1448,1265,32.1,1673.28,1
+MACKENZIE,Universidade Presbiteriana Mackenzie,privada,6396,10,218337,29.2942,5,2,4472,3583,22.9,178.51,2
+UNIP,Universidade Paulista,privada,15538,17,963196,16.1317,3,4,35290,14158,59.7,109.747,3
+INSPER,Insper,privada,391,1,49606,7.88211,13,8,684,510,0,76.6667,4
+USP,Universidade de São Paulo,publica,3569,12,387412,9.21241,7,7,10056,4666,0,76.4895,5
+UNINOVE,Universidade Nove de Julho,privada,6690,9,454208,14.7289,4,5,26655,13165,48.3,50.8166,6
+FIAP,FIAP,privada,1676,7,75913,22.0779,8,3,3626,3489,63.7,48.0367,7
+UFMG,Universidade Federal de Minas Gerais,publica,851,3,145182,5.86161,10,10,5182,1983,0.1,42.9148,8
+PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,1502,2,261847,5.73617,9,11,6784,4263,19,35.2334,9
+PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,405,1,222851,1.81736,12,13,2245,1162,13.7,34.8537,10
+UFRGS,Universidade Federal do Rio Grande do Sul,publica,461,1,126035,3.65771,11,12,3410,1496,0.6,30.8155,11
+ESTACIO,Universidade Estácio de Sá,privada,16390,15,1.27924e+06,12.8123,2,6,97795,62987,73.9,26.0212,12
+UFF,Universidade Federal Fluminense,publica,276,1,156702,1.7613,14,14,5386,1844,10.3,14.9675,13
+PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,66,1,102777,0.642167,16,16,1450,685,0,9.63504,14
+ANHANGUERA,Anhanguera Educacional,privada,5435,8,835100,6.5082,6,9,139088,56412,90.3,9.63447,15
+UFPR,Universidade Federal do Paraná,publica,131,1,124145,1.05522,15,15,3269,1429,0.7,9.16725,16
+PUCSP,Pontifícia Universidade Católica de São Paulo,privada,41,1,131595,0.311562,18,19,2008,957,0,4.28422,17
+UTFPR,Universidade Tecnológica Federal do Paraná,publica,55,1,89313,0.615812,17,17,3357,2530,0,2.17391,18
+UFRJ,Universidade Federal do Rio de Janeiro,publica,41,1,114001,0.359646,18,18,5224,2052,3.7,1.99805,19

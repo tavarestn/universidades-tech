@@ -6,7 +6,7 @@ Full details in Portuguese: [METODOLOGIA.md](METODOLOGIA.md).
 
 `data/matriz_universidade_empresa.csv` contains every selected university at every selected company: 35 x 28 = 980 cells, collected on 2026-12-30. Totals come from each university Alumni tab on LinkedIn, Brazil filter, with the company added under “Where they work”. When that route was unavailable, name search was used and can include former employees. There are 20 explicit zeros. The sum is 166,627 mentions, not unique people.
 
-`data/facetas_empresas.csv` contains the “What they studied” and “What they do” boxes: 28 companies x 2 boxes x 15 displayed items = 840 rows, collected on 2026-12-30 and 2026-12-31. Facet percentages are indexes among the 15 displayed items. Their denominator is not the whole workforce, one person can appear in more than one item, and category averages are denominator-weighted.
+`data/facetas_empresas.csv` contains the “What they studied” and “What they do” boxes: 28 companies x 2 boxes x 15 displayed items = 840 rows, collected on 2026-12-30 and 2026-12-31. Capture is mixed by design and disclosed: in each box, the first 5 totals came from the displayed box and the next 10 from filtering the item, 280 and 560 rows, published as `modo_captura`. Facet percentages are indexes among the 15 displayed items. Their denominator is not the whole workforce, one person can appear in more than one item, and category averages are denominator-weighted. No engineering item among the 15 is shown as no item displayed, not zero engineers. Ties for most common field or function are published as ties.
 
 The first top-5 collection is a historical audit only. Among 118 comparable pairs, 38 values changed. The largest differences are at banks and fit different dates and internal LinkedIn disagreements. Full reconciliation is published in `docs/data/reconciliacao_coletas.csv`.
 
@@ -40,4 +40,4 @@ The first top-5 collection is a historical audit only. Among 118 comparable pair
 - Mentions are not unique people. Two degrees can count twice.
 - The list of 35 has a São Paulo bias. Institutions outside it can have strong regional pipelines.
 - Fatec is one campus, Estácio and Anhanguera are networks, FGV sums schools and courses, and Mackenzie is one institution.
-- LinkedIn numbers change and can disagree across tabs. Dates are stored per row and summarized in the JSON.
+- LinkedIn numbers change and can disagree across tabs. Dates are stored per row and summarized in the JSON. Company and university denominators are from 2026-12-29.

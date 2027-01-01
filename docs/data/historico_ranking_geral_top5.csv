@@ -1,0 +1,20 @@
+sigla,nome,tipo,profissionais,empresas_com_dado,ex_alunos_linkedin,por_mil_ex_alunos,rank_bruto,rank_ajustado
+FGV,Fundação Getulio Vargas,privada,21167,26,646895,32.7209,1,1
+ESTACIO,Universidade Estácio de Sá,privada,16390,15,1.27924e+06,12.8123,2,6
+UNIP,Universidade Paulista,privada,15538,17,963196,16.1317,3,4
+UNINOVE,Universidade Nove de Julho,privada,6690,9,454208,14.7289,4,5
+MACKENZIE,Universidade Presbiteriana Mackenzie,privada,6396,10,218337,29.2942,5,2
+ANHANGUERA,Anhanguera Educacional,privada,5435,8,835100,6.5082,6,9
+USP,Universidade de São Paulo,publica,3569,12,387412,9.21241,7,7
+FIAP,FIAP,privada,1676,7,75913,22.0779,8,3
+PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,1502,2,261847,5.73617,9,11
+UFMG,Universidade Federal de Minas Gerais,publica,851,3,145182,5.86161,10,10
+UFRGS,Universidade Federal do Rio Grande do Sul,publica,461,1,126035,3.65771,11,12
+PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,405,1,222851,1.81736,12,13
+INSPER,Insper,privada,391,1,49606,7.88211,13,8
+UFF,Universidade Federal Fluminense,publica,276,1,156702,1.7613,14,14
+UFPR,Universidade Federal do Paraná,publica,131,1,124145,1.05522,15,15
+PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,66,1,102777,0.642167,16,16
+UTFPR,Universidade Tecnológica Federal do Paraná,publica,55,1,89313,0.615812,17,17
+PUCSP,Pontifícia Universidade Católica de São Paulo,privada,41,1,131595,0.311562,18,19
+UFRJ,Universidade Federal do Rio de Janeiro,publica,41,1,114001,0.359646,18,18

@@ -56,10 +56,15 @@ Full methodology: [METHODOLOGY.md](METHODOLOGY.md) and [METODOLOGIA.md](METODOLO
 ## Main downloads
 
 - [Complete matrix](docs/data/matriz_universidade_empresa.csv)
-- [Facets](docs/data/facetas_empresas.csv)
+- [Facets with capture mode](docs/data/facetas_empresas.csv)
 - [Matrix ranking](docs/data/ranking_matriz.csv)
+- [Company facet profile](docs/data/perfil_empresas.csv)
+- [Weighted category profile](docs/data/perfil_categorias_ponderado.csv)
 - [Collection reconciliation](docs/data/reconciliacao_coletas.csv)
-- [Page JSON](docs/data/resultados.json)
+- [Data dictionary](docs/data/dicionario_dados.md)
+- [Page JSON, schema 2.0.0](docs/data/resultados.json)
+
+Historical top-5 artifacts carry a `historico_` prefix and are audit material only.
 
 ## Run it
 

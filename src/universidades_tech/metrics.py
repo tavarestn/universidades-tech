@@ -42,7 +42,7 @@ def ranking(b: pd.DataFrame, categoria: str | None = None) -> pd.DataFrame:
     g["por_mil_ex_alunos"] = 1000 * g["profissionais"] / g["ex_alunos_linkedin"]
     g["rank_bruto"] = g["profissionais"].rank(ascending=False, method="min").astype("Int64")
     g["rank_ajustado"] = g["por_mil_ex_alunos"].rank(ascending=False, method="min").astype("Int64")
-    return g.sort_values("profissionais", ascending=False).reset_index(drop=True)
+    return g.sort_values(["profissionais", "sigla"], ascending=[False, True]).reset_index(drop=True)
 
 
 def concentracao(b: pd.DataFrame, top: int = 5) -> pd.DataFrame:
@@ -50,7 +50,7 @@ def concentracao(b: pd.DataFrame, top: int = 5) -> pd.DataFrame:
     linhas = []
     for (emp, cat), grp in b.groupby(["empresa", "categoria"]):
         total = grp["funcionarios_brasil_linkedin"].iloc[0]
-        maiores = grp.nlargest(top, "funcionarios_formados")
+        maiores = grp.sort_values(["funcionarios_formados", "sigla"], ascending=[False, True]).head(top)
         linhas.append({
             "empresa": emp,
             "categoria": cat,
@@ -59,7 +59,7 @@ def concentracao(b: pd.DataFrame, top: int = 5) -> pd.DataFrame:
             "pct_publicas_listadas": 100 * grp.loc[grp["tipo"] == "publica", "funcionarios_formados"].sum()
             / grp["funcionarios_formados"].sum() if grp["funcionarios_formados"].sum() else pd.NA,
         })
-    return pd.DataFrame(linhas).sort_values(f"pct_top{top}", ascending=False, na_position="last")
+    return pd.DataFrame(linhas).sort_values([f"pct_top{top}", "empresa"], ascending=[False, True], na_position="last").reset_index(drop=True)
 
 
 def publica_vs_privada(b: pd.DataFrame) -> pd.DataFrame:
@@ -87,7 +87,7 @@ def curiosidades(b: pd.DataFrame, dados: dict[str, pd.DataFrame]) -> dict:
         .assign(nome=lambda x: x["sigla"].str.replace("OUTRA: ", "", regex=False))
         .groupby("nome", as_index=False)
         .agg(profissionais=("funcionarios_formados", "sum"), empresas=("empresa", "nunique"))
-        .sort_values("profissionais", ascending=False)
+        .sort_values(["profissionais", "nome"], ascending=[False, True])
     )
     sem_publica = [
         e for e, g in b.groupby("empresa") if not (g["tipo"] == "publica").any()

@@ -1,0 +1,29 @@
+empresa,categoria,top_universidades,pct_top5,pct_publicas_listadas
+EBANX,fintech,"UFPR, PUCPR, Universidade Positivo, FAE, UTFPR",54.0184,45.3659
+Meta,big_tech,"FGV, ESPM, USP, MACKENZIE, PUCSP",53.0303,21.7857
+Salesforce,big_tech,"FGV, FIAP, ESPM, USP, MACKENZIE",48.7119,16.5064
+SAP,big_tech,"Unisinos, UFRGS, PUCRS, FGV, Feevale",48.1143,18.2502
+Banco Inter,fintech,"PUCMINAS, UFMG, Una, ESTACIO, FGV",47.4214,20.6325
+Google,big_tech,"USP, FGV, ESPM, MACKENZIE, UFMG",40.0692,41.3983
+Oracle,big_tech,"FGV, FIAP, UNIP, USP, MACKENZIE",31.2186,15.3656
+C6 Bank,fintech,"UNINOVE, UNIP, FGV, MACKENZIE, Anhembi Morumbi",31.0608,0
+Microsoft,big_tech,"FGV, USP, FIAP, UNIP, MACKENZIE",27.8249,19.9037
+BTG Pactual,fintech,"FGV, USP, MACKENZIE, INSPER, FIAP",27.4169,21.3057
+XP Inc.,fintech,"FGV, MACKENZIE, USP, Ibmec, UNIP",26.1247,16.4819
+PagBank,fintech,"ESTACIO, UNIP, UNINOVE, ANHANGUERA, FGV",26.0087,0
+Creditas,fintech,"UNINOVE, UNIP, Anhembi Morumbi, FMU, ANHANGUERA",25.58,0
+Nubank,fintech,"USP, FGV, UNINOVE, Anhembi Morumbi, FIAP",23.7832,32.4592
+TOTVS,tech_br,"ESTACIO, FGV, UNIP, ANHANGUERA, UNINOVE",23.2928,0
+IBM,big_tech,"FGV, UNIP, ESTACIO, ANHANGUERA, PUC-Campinas",22.8438,0
+QuintoAndar,tech_br,"ESTACIO, UNIP, UNINOVE, FGV, Anhembi Morumbi",22.0328,0
+Stone,fintech,"ESTACIO, ANHANGUERA, FGV, UNIP, UFF",21.9145,10.832
+Itaú Unibanco,banco_tradicional,"FGV, ESTACIO, UNIP, MACKENZIE",20.8291,0
+Santander Brasil,banco_tradicional,"FGV, ESTACIO, UNIP, ANHANGUERA",20.2634,0
+Neon,fintech,"FGV, USP, UNINOVE, UNIP, MACKENZIE",17.9866,22.3881
+Amazon,big_tech,"FGV, ESTACIO, USP, UNIP, ANHANGUERA",16.0089,21.6203
+PicPay,fintech,"ESTACIO, FGV, FIAP, UNIP",15.5304,0
+Mercado Livre,tech_br,"ANHANGUERA, ESTACIO, UNIP, UNINOVE, FGV",15.2567,0
+VTEX,tech_br,"PUCRIO, FGV, ESTACIO, UFRJ, USP",15.2564,33.1933
+Bradesco,banco_tradicional,"UNIP, FGV, ESTACIO, UNINOVE",14.7861,0
+iFood,tech_br,"USP, ESTACIO, FGV, MBA USP/Esalq, FIAP",14.7476,40.7531
+Hotmart,tech_br,"PUCMINAS, UFMG, Una, ESTACIO, FGV",10.4987,19.9756

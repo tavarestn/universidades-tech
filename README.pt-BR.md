@@ -41,7 +41,7 @@ A FGV fica separada nas leituras ajustadas porque a página soma MBA, cursos cur
 
 Com a matriz completa, o Spearman entre RUF Mercado e presença é -0,07 por mil ex-alunos, 0,13 por 100 formados nas áreas-alvo e 0,19 sem bancos, em 26 universidades. O valor antigo de 0,34 era do top 5 e não deve ser usado como resultado atual.
 
-Nas facetas, percentuais usam a soma dos 15 itens exibidos, não todos os funcionários. Médias de categoria são ponderadas pelos denominadores: função técnica é 29,6% nas big techs, 26,1% nas fintechs, 22,2% nas techs brasileiras e 13,5% nos bancos tradicionais, sempre como índice entre itens exibidos.
+Nas facetas, percentuais usam a soma dos 15 itens exibidos, não todos os funcionários. Em cada quadro, os 5 primeiros totais vieram do quadro exibido e os 10 seguintes do total ao filtrar o item: 280 linhas em `quadro_exibido` e 560 em `total_filtrado`, marcados na coluna `modo_captura`. Médias de categoria são ponderadas pelos denominadores: função técnica é 29,6% nas big techs, 26,1% nas fintechs, 22,2% nas techs brasileiras e 13,5% nos bancos tradicionais, sempre como índice entre itens exibidos. Empates de curso e função mais comuns são publicados como empate, sem vencedor arbitrário.
 
 ## Escopo e ética
 
@@ -56,10 +56,15 @@ Metodologia completa: [METODOLOGIA.md](METODOLOGIA.md). Dicionário: [docs/data/
 ## Downloads principais
 
 - [Matriz completa](docs/data/matriz_universidade_empresa.csv)
-- [Facetas](docs/data/facetas_empresas.csv)
+- [Facetas com modo de captura](docs/data/facetas_empresas.csv)
 - [Ranking da matriz](docs/data/ranking_matriz.csv)
+- [Perfil de facetas por empresa](docs/data/perfil_empresas.csv)
+- [Perfil ponderado por categoria](docs/data/perfil_categorias_ponderado.csv)
 - [Reconciliação entre coletas](docs/data/reconciliacao_coletas.csv)
-- [JSON da página](docs/data/resultados.json)
+- [Dicionário de dados](docs/data/dicionario_dados.md)
+- [JSON da página, schema 2.0.0](docs/data/resultados.json)
+
+Artefatos históricos do top 5 levam o prefixo `historico_` e são só material de auditoria.
 
 ## Como rodar
 

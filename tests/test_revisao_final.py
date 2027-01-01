@@ -1,0 +1,65 @@
+from pathlib import Path
+
+from universidades_tech import externos
+from universidades_tech.load import load
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_empates_facetas_explicitos_e_deterministicos():
+    d = load(ROOT / "data")
+    e = externos.carregar(ROOT / "data")
+    perfil = externos.perfil_empresas(e["facetas"], d["empresas"]).set_index("empresa")
+    assert perfil.loc["Creditas", "curso_empate"]
+    assert "Business Administration, Management and Operations" in perfil.loc["Creditas", "cursos_mais_comuns"]
+    assert "Business/Commerce, General" in perfil.loc["Creditas", "cursos_mais_comuns"]
+    assert perfil.loc["Meta", "curso_empate"]
+    assert "Marketing" in perfil.loc["Meta", "cursos_mais_comuns"]
+    # ordem alfabetica estavel, sem vencedor arbitrario dependente da entrada
+    for texto in perfil["cursos_mais_comuns"]:
+        itens = texto.split(" | ")
+        assert itens == sorted(itens)
+
+
+def test_modo_captura_facetas_280_560():
+    e = externos.carregar(ROOT / "data")
+    obs = e["facetas"]["observacao"].fillna("")
+    assert int((obs == "").sum()) == 280
+    assert int(obs.str.contains("filtrado").sum()) == 560
+    d = load(ROOT / "data")
+    perfil = externos.perfil_empresas(e["facetas"], d["empresas"])
+    assert perfil["facetas_quadro_exibido"].sum() == 280
+    assert perfil["facetas_total_filtrado"].sum() == 560
+    assert set(perfil["facetas_quadro_exibido"]) == {10}
+    assert set(perfil["facetas_total_filtrado"]) == {20}
+
+
+def test_engenharia_sem_item_nao_e_zero_engenheiros():
+    d = load(ROOT / "data")
+    e = externos.carregar(ROOT / "data")
+    perfil = externos.perfil_empresas(e["facetas"], d["empresas"])
+    assert "engenharia_item_exibido" in perfil.columns
+    sem = perfil[~perfil["engenharia_item_exibido"]]
+    assert len(sem) > 0
+    assert (sem["n_estudou_engenharia"] == 0).all()
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    assert "sem item exibido" in html and "no item shown" in html
+
+
+def test_pagina_acessibilidade_e_historico_rotulado():
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    for trecho in ("<noscript>", "aria-pressed", "<caption>", 'scope="col"', "historico_ranking_geral_top5.csv"):
+        assert trecho in html, trecho
+    build = (ROOT / "scripts/build.py").read_text(encoding="utf-8")
+    assert '"schema_version": "2.0.0"' in build
+    assert '"historico"' in build
+    for legado in ("ranking_geral.csv", "por_formado.csv", "contra_ruf.csv", "concentracao.csv"):
+        assert legado in build  # removidos pelo build, nunca publicados com nome ambiguo
+
+
+def test_ci_permissao_minima():
+    ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    assert "permissions: {contents: read}" in ci
+    # escrita so no job publish, restrito a push na main
+    assert ci.count("contents: write") == 1
+    assert "github.ref == 'refs/heads/main' && github.event_name == 'push'" in ci

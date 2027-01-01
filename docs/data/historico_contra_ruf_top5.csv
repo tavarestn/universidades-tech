@@ -1,0 +1,16 @@
+sigla,nome,tipo,profissionais,por_mil_ex_alunos,ruf_posicao_geral,ruf_mercado_nota,ruf_mercado_posicao,rank_estudo,rank_ruf_mercado,diferenca
+MACKENZIE,Universidade Presbiteriana Mackenzie,privada,6396,29.2942,43,17.47,7,1,6,5
+UNIP,Universidade Paulista,privada,15538,16.1317,79,17.91,2,2,2,0
+UNINOVE,Universidade Nove de Julho,privada,6690,14.7289,70,15.18,33,3,13,10
+ESTACIO,Universidade Estácio de Sá,privada,16390,12.8123,100,17.12,11,4,8,4
+USP,Universidade de São Paulo,publica,3569,9.21241,1,18,1,5,1,-4
+UFMG,Universidade Federal de Minas Gerais,publica,851,5.86161,3,17.91,2,6,2,-4
+PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,1502,5.73617,59,17.56,6,7,5,-2
+UFRGS,Universidade Federal do Rio Grande do Sul,publica,461,3.65771,5,16.32,20,8,10,2
+PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,405,1.81736,23,16.32,20,9,10,1
+UFF,Universidade Federal Fluminense,publica,276,1.7613,16,16.15,22,10,12,2
+UFPR,Universidade Federal do Paraná,publica,131,1.05522,8,16.77,15,11,9,-2
+PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,66,0.642167,25,15.18,33,12,13,1
+UTFPR,Universidade Tecnológica Federal do Paraná,publica,55,0.615812,38,9.71,95,13,15,2
+UFRJ,Universidade Federal do Rio de Janeiro,publica,41,0.359646,4,17.74,4,14,4,-10
+PUCSP,Pontifícia Universidade Católica de São Paulo,privada,41,0.311562,51,17.38,8,15,7,-8

@@ -26,6 +26,14 @@ def _records(df):
     return json.loads(df.to_json(orient="records", force_ascii=False))
 
 
+def _csv(df, caminho):
+    """CSV determinístico e amigável fora do Python: booleanos minúsculos e floats curtos."""
+    x = df.copy()
+    for coluna in x.select_dtypes(include="bool").columns:
+        x[coluna] = x[coluna].map({True: "true", False: "false"})
+    x.to_csv(caminho, index=False, float_format="%.6g", lineterminator="\n")
+
+
 def grafico_ranking(r, campo, titulo, arquivo):
     r = r.dropna(subset=[campo]).nlargest(15, campo).iloc[::-1]
     fig, ax = plt.subplots(figsize=(8, 6), dpi=150)
@@ -50,10 +58,12 @@ def main():
 
     dados = load(a.data)
     b = metrics.base(dados)
-    resultado = {"gerado_em": date.today().isoformat(), "linhas_coletadas": int(b["funcionarios_formados"].notna().sum()),
-                 "coleta_principal": "matriz_completa_35x28", "coleta_historica": "top5_por_empresa"}
+    linhas_historicas = int(b["funcionarios_formados"].notna().sum())
+    resultado = {"schema_version": "2.0.0", "gerado_em": date.today().isoformat(),
+                 "coleta_principal": "matriz_completa_35x28", "coleta_historica": "top5_por_empresa",
+                 "historico": {"linhas_coletadas_top5": linhas_historicas}}
 
-    if resultado["linhas_coletadas"] == 0:
+    if linhas_historicas == 0:
         resultado["status"] = "aguardando_coleta"
         (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
         print("Coleta vazia: nada para analisar ainda. Preencha data/coleta.csv.")
@@ -61,15 +71,18 @@ def main():
 
     resultado["status"] = "ok"
     geral = metrics.ranking(b)
-    resultado["ranking_geral"] = _records(geral)
-    resultado["ranking_por_categoria"] = {k: _records(metrics.ranking(b, k)) for k in CATS}
-    resultado["concentracao"] = _records(metrics.concentracao(b))
-    resultado["publica_vs_privada"] = _records(metrics.publica_vs_privada(b))
     resultado["categorias"] = CATS
     resultado["empresas"] = _records(dados["empresas"][["empresa", "categoria", "funcionarios_brasil_linkedin"]])
-    resultado["curiosidades"] = metrics.curiosidades(b, dados)
     resultado["universidades"] = _records(dados["universidades"][["sigla", "nome", "tipo", "uf", "ex_alunos_linkedin"]])
-    resultado["base"] = _records(b[["empresa", "categoria", "sigla", "tipo", "funcionarios_formados", "pct_da_empresa", "por_mil_ex_alunos"]])
+    resultado["historico"].update({
+        "aviso": "Primeira coleta top 5. Auditoria histórica; não alimenta os resultados principais.",
+        "ranking_geral_top5": _records(geral),
+        "ranking_por_categoria_top5": {k: _records(metrics.ranking(b, k)) for k in CATS},
+        "concentracao_top5": _records(metrics.concentracao(b)),
+        "publica_vs_privada_top5": _records(metrics.publica_vs_privada(b)),
+        "curiosidades_top5": metrics.curiosidades(b, dados),
+        "base_top5": _records(b[["empresa", "categoria", "sigla", "tipo", "funcionarios_formados", "pct_da_empresa", "por_mil_ex_alunos"]]),
+    })
     # Comparações com fontes externas (INEP, RUF, relatórios das empresas, 2ª coleta)
     ext = externos.carregar(a.data)
     inf = externos.inflacao_linkedin(dados["universidades"], ext["inep"])
@@ -100,12 +113,9 @@ def main():
             datas[nome] = {"inicio": str(df[coluna].min()), "fim": str(df[coluna].max())}
     resultado["datas_coleta"] = datas
     resultado["externos"] = {
-        "inflacao_linkedin": _records(inf),
-        "por_formado": _records(pf),
-        # Histórico: RUF calculado só com o top 5. A leitura atual é ruf_matriz.
-        "ruf": {"tabela": _records(ruf["tabela"]), "spearman": ruf["spearman"], "n": ruf["n"]},
+        "paginas_linkedin_por_formado": _records(inf),
         "ruf_matriz": {"tabela": _records(ruf_matriz["tabela"]), "spearman": ruf_matriz["spearman"], "n": ruf_matriz["n"]},
-        "cobertura": _records(cob),
+        "razao_linkedin_referencia": _records(cob),
         "matriz": _records(mat),
         "matriz_longa": _records(longa),
         "resumo_matriz": resumo,
@@ -117,24 +127,54 @@ def main():
         "matriz_status": "ok" if not mat.empty else "aguardando_coleta",
         "perfil_empresas": _records(perf),
         "perfil_categorias": _records(perf_cat),
+        "captura_facetas": {
+            "quadro_exibido": int((ext["facetas"]["observacao"].fillna("") == "").sum()),
+            "total_filtrado": int(ext["facetas"]["observacao"].fillna("").str.contains("filtrado").sum()),
+            "nota": "Em cada quadro, os 5 primeiros totais vieram do quadro exibido e os 10 seguintes do total ao filtrar o item.",
+        },
     }
-    (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2))
-    for nome, df in [("inflacao_linkedin", inf), ("por_formado", pf), ("contra_ruf", ruf["tabela"]),
-                     ("contra_ruf_matriz", ruf_matriz["tabela"]), ("cobertura_linkedin", cob),
-                     ("ranking_matriz", mat), ("matriz_universidade_empresa", longa),
-                     ("reconciliacao_coletas", recon), ("perfil_empresas", perf),
-                     ("perfil_categorias_ponderado", perf_cat), ("facetas_empresas", ext["facetas"])]:
+    resultado["historico"]["externos_top5"] = {
+        "por_formado_top5": _records(pf),
+        "ruf_top5": {"tabela": _records(ruf["tabela"]), "spearman": ruf["spearman"], "n": ruf["n"]},
+    }
+    (out / "resultados.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2) + "\n")
+    facetas_publicadas = ext["facetas"].copy()
+    facetas_publicadas["modo_captura"] = facetas_publicadas["observacao"].fillna("").str.contains("filtrado").map(
+        {True: "total_filtrado", False: "quadro_exibido"})
+    import pandas as pd
+    tabelas = [
+        ("paginas_linkedin_por_formado", inf),
+        ("contra_ruf_matriz", ruf_matriz["tabela"]),
+        ("razao_linkedin_referencia", cob),
+        ("ranking_matriz", mat),
+        ("matriz_universidade_empresa", longa),
+        ("reconciliacao_coletas", recon),
+        ("perfil_empresas", perf),
+        ("perfil_categorias_ponderado", perf_cat),
+        ("facetas_empresas", facetas_publicadas),
+        ("concentracao_matriz", pd.DataFrame(resumo["concentracao"])),
+        ("cobertura_lista_35", pd.DataFrame(resumo["cobertura_matriz"])),
+        ("publicas_privadas_matriz", pd.DataFrame(resumo["publicas_por_categoria"])),
+        ("geografia_matriz", pd.DataFrame(resumo["por_uf"])),
+        ("historico_ranking_geral_top5", geral),
+        ("historico_por_formado_top5", pf),
+        ("historico_contra_ruf_top5", ruf["tabela"]),
+        ("historico_concentracao_top5", metrics.concentracao(b)),
+        ("historico_publicas_privadas_top5", metrics.publica_vs_privada(b)),
+    ]
+    for nome, df in tabelas:
         if not df.empty:
-            df.to_csv(out / f"{nome}.csv", index=False)
-
-    geral.to_csv(out / "ranking_geral.csv", index=False)
-    metrics.concentracao(b).to_csv(out / "concentracao.csv", index=False)
+            _csv(df, out / f"{nome}.csv")
+    # Remove nomes legados ambíguos de builds anteriores.
+    for legado in ("inflacao_linkedin.csv", "por_formado.csv", "contra_ruf.csv", "cobertura_linkedin.csv",
+                   "ranking_geral.csv", "concentracao.csv"):
+        (out / legado).unlink(missing_ok=True)
     # Gráficos de compartilhamento usam a matriz completa. O ajustado exclui
     # bancos tradicionais e separa a FGV, como a história principal.
     grafico_ranking(mat, "profissionais", "Matriz completa: profissionais nas 28 empresas (volume)", out / "ranking_bruto.png")
     ajustado = mat[~mat["pagina_nao_comparavel"]] if "pagina_nao_comparavel" in mat else mat
     grafico_ranking(ajustado, "tech_fintech_por_100_formados", "Sem bancos: profissionais por 100 formados/ano nas áreas-alvo (FGV separada)", out / "ranking_ajustado.png")
-    print(f"OK: matriz {len(longa)} células, {len(mat)} universidades; histórico top 5 com {resultado['linhas_coletadas']} linhas.")
+    print(f"OK: matriz {len(longa)} células, {len(mat)} universidades; histórico top 5 com {linhas_historicas} linhas.")
 
 
 if __name__ == "__main__":

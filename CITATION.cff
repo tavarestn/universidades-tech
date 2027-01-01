@@ -6,6 +6,7 @@ authors:
     given-names: Antonio
 repository-code: "https://github.com/tavarestn/universidades-tech"
 url: "https://tavarestn.github.io/universidades-tech/"
-license: MIT
+license: [MIT, CC-BY-4.0]
+version: "2.0.0"
 keywords: [universities, big tech, fintech, banks, Brazil, LinkedIn, open data, labor market]
-date-released: 2026-12-29
+date-released: 2026-12-31

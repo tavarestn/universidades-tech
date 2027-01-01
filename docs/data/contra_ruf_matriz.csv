@@ -1,27 +1,27 @@
 sigla,nome,tipo,profissionais,em_tech_e_fintech,por_mil_ex_alunos,por_100_formados_alvo,tech_fintech_por_100_formados,rank_estudo,rank_ruf_mercado,diferenca
-PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,6735.0,3172.0,30.22198688810012,579.6041308089501,272.9776247848537,1,16.0,15.0
-PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,1881.0,1570.0,18.301760121427947,274.5985401459854,229.1970802919708,2,21.0,19.0
-PUCSP,Pontifícia Universidade Católica de São Paulo,privada,4063.0,2050.0,30.875033245943996,424.5559038662487,214.2110762800418,3,8.0,5.0
-UNICAMP,Universidade Estadual de Campinas,publica,3709.0,2294.0,29.116915129962397,236.69432035737077,146.39438417358008,4,14.0,10.0
-MACKENZIE,Universidade Presbiteriana Mackenzie,privada,12120.0,4822.0,55.5105181439701,338.2640245604242,134.57996092659783,5,7.0,2.0
-USP,Universidade de São Paulo,publica,10440.0,5881.0,26.948055300300457,223.74624946420917,126.03943420488642,6,1.0,-5.0
-PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,6290.0,4128.0,24.02166150461911,147.5486746422707,96.83321604503871,7,6.0,-1.0
-UFMG,Universidade Federal de Minas Gerais,publica,2195.0,1869.0,15.118954140320426,110.69087241553203,94.25113464447806,8,2.0,-6.0
-UNESP,Universidade Estadual Paulista,publica,2331.0,1382.0,14.998552263295048,125.7960064759849,74.58175930922827,9,4.0,-5.0
-UFF,Universidade Federal Fluminense,publica,1925.0,1287.0,12.284463503975699,104.39262472885032,69.7939262472885,10,18.0,8.0
-UFRGS,Universidade Federal do Rio Grande do Sul,publica,1260.0,995.0,9.997222993612885,84.22459893048128,66.51069518716578,11,16.0,5.0
-UNIFESP,Universidade Federal de São Paulo,publica,1268.0,558.0,19.12980508116589,148.65181711606095,65.41617819460727,12,24.0,12.0
-UFABC,Universidade Federal do ABC,publica,3407.0,1122.0,106.41886615648914,194.90846681922196,64.18764302059496,13,26.0,13.0
-UERJ,Universidade do Estado do Rio de Janeiro,publica,986.0,697.0,8.602037967615857,84.49014567266495,59.72579263067695,14,11.0,-3.0
-UFSC,Universidade Federal de Santa Catarina,publica,992.0,779.0,9.191738554339668,75.37993920972644,59.19452887537994,15,20.0,5.0
-UNIP,Universidade Paulista,privada,16859.0,7218.0,17.503187305595123,119.07755332674107,50.9817770871592,16,2.0,-14.0
-UFPR,Universidade Federal do Paraná,publica,1327.0,623.0,10.689113536590277,92.86214135759272,43.596920923722884,17,14.0,-3.0
-UNINOVE,Universidade Nove de Julho,privada,13156.0,5689.0,28.964703395801042,99.93163691606533,43.21306494492974,18,21.0,3.0
-UFRJ,Universidade Federal do Rio de Janeiro,publica,1109.0,850.0,9.727984842238225,54.044834307992204,41.42300194931774,19,4.0,-15.0
-UFPE,Universidade Federal de Pernambuco,publica,909.0,526.0,8.830643986127438,66.98599852616064,38.76197494473102,20,8.0,-12.0
-UNB,Universidade de Brasília,publica,841.0,645.0,6.85920283176602,47.64872521246459,36.54390934844193,21,18.0,-3.0
-UFBA,Universidade Federal da Bahia,publica,618.0,384.0,7.069563128453276,55.32676812891674,34.37779767233662,22,8.0,-14.0
-UTFPR,Universidade Tecnológica Federal do Paraná,publica,1330.0,835.0,14.89144917313269,52.569169960474305,33.00395256916996,23,25.0,2.0
-UFSCAR,Universidade Federal de São Carlos,publica,434.0,270.0,21.423635107118177,45.780590717299575,28.481012658227847,24,23.0,-1.0
-UFC,Universidade Federal do Ceará,publica,566.0,321.0,8.259397618491711,29.25064599483204,16.589147286821706,25,11.0,-14.0
-ESTACIO,Universidade Estácio de Sá,privada,17852.0,8499.0,13.955204512693514,28.342356359248733,13.493260514074333,26,11.0,-15.0
+PUCRS,Pontifícia Universidade Católica do Rio Grande do Sul,privada,6735,3172,30.222,579.604,272.978,1,16,15
+PUCRIO,Pontifícia Universidade Católica do Rio de Janeiro,privada,1881,1570,18.3018,274.599,229.197,2,21,19
+PUCSP,Pontifícia Universidade Católica de São Paulo,privada,4063,2050,30.875,424.556,214.211,3,8,5
+UNICAMP,Universidade Estadual de Campinas,publica,3709,2294,29.1169,236.694,146.394,4,14,10
+MACKENZIE,Universidade Presbiteriana Mackenzie,privada,12120,4822,55.5105,338.264,134.58,5,7,2
+USP,Universidade de São Paulo,publica,10440,5881,26.9481,223.746,126.039,6,1,-5
+PUCMINAS,Pontifícia Universidade Católica de Minas Gerais,privada,6290,4128,24.0217,147.549,96.8332,7,6,-1
+UFMG,Universidade Federal de Minas Gerais,publica,2195,1869,15.119,110.691,94.2511,8,2,-6
+UNESP,Universidade Estadual Paulista,publica,2331,1382,14.9986,125.796,74.5818,9,4,-5
+UFF,Universidade Federal Fluminense,publica,1925,1287,12.2845,104.393,69.7939,10,18,8
+UFRGS,Universidade Federal do Rio Grande do Sul,publica,1260,995,9.99722,84.2246,66.5107,11,16,5
+UNIFESP,Universidade Federal de São Paulo,publica,1268,558,19.1298,148.652,65.4162,12,24,12
+UFABC,Universidade Federal do ABC,publica,3407,1122,106.419,194.908,64.1876,13,26,13
+UERJ,Universidade do Estado do Rio de Janeiro,publica,986,697,8.60204,84.4901,59.7258,14,11,-3
+UFSC,Universidade Federal de Santa Catarina,publica,992,779,9.19174,75.3799,59.1945,15,20,5
+UNIP,Universidade Paulista,privada,16859,7218,17.5032,119.078,50.9818,16,2,-14
+UFPR,Universidade Federal do Paraná,publica,1327,623,10.6891,92.8621,43.5969,17,14,-3
+UNINOVE,Universidade Nove de Julho,privada,13156,5689,28.9647,99.9316,43.2131,18,21,3
+UFRJ,Universidade Federal do Rio de Janeiro,publica,1109,850,9.72798,54.0448,41.423,19,4,-15
+UFPE,Universidade Federal de Pernambuco,publica,909,526,8.83064,66.986,38.762,20,8,-12
+UNB,Universidade de Brasília,publica,841,645,6.8592,47.6487,36.5439,21,18,-3
+UFBA,Universidade Federal da Bahia,publica,618,384,7.06956,55.3268,34.3778,22,8,-14
+UTFPR,Universidade Tecnológica Federal do Paraná,publica,1330,835,14.8914,52.5692,33.004,23,25,2
+UFSCAR,Universidade Federal de São Carlos,publica,434,270,21.4236,45.7806,28.481,24,23,-1
+UFC,Universidade Federal do Ceará,publica,566,321,8.2594,29.2506,16.5891,25,11,-14
+ESTACIO,Universidade Estácio de Sá,privada,17852,8499,13.9552,28.3424,13.4933,26,11,-15

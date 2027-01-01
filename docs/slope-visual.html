@@ -22,10 +22,14 @@ h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:18px 0 10px}h1 em{color
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mut)}.tw{overflow-x:auto}
 footer{margin-top:36px;color:var(--mut);font-size:13px}
 @media(max-width:620px){.row,.head{grid-template-columns:82px 1fr 104px;gap:8px;font-size:12.5px}}
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}.lang{float:right}.lang button{background:transparent;color:var(--txt);border:1px solid var(--line);padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:600}
 </style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
 </head>
-<body>
+<body data-title-pt="Slope visual: volume contra intensidade" data-title-en="Visual slope: volume against intensity">
 <main>
+<div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
 <a href="index.html">Voltar ao site completo</a>
 <h1>O ranking muda conforme <em>a pergunta</em></h1>
 <p class="lead">Slope de posição dentro da amostra: volume nas 28 empresas, entre as 35 universidades, contra intensidade sem os 3 bancos e com FGV separada, entre as 34 restantes. Menor número é melhor nesta ordenação.</p>
@@ -68,6 +72,49 @@ footer{margin-top:36px;color:var(--mut);font-size:13px}
 <p>Contexto que não pode sair do quadro: 166.627 menções nas 28 empresas, 50,6% vindas dos 3 bancos tradicionais, 82.336 menções nas outras 25 empresas e 71,8% das menções nas 18 universidades de São Paulo da amostra.</p>
 <p>Dados completos: <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> e <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>. Veja também o <a href="relatorio-1pagina.html">relatório de 1 página</a> e os <a href="nao-e-o-que-parece.html">4 cards de limites</a>.</p>
 <footer>Fonte: agregados públicos do LinkedIn, filtro Brasil, coleta de dezembro de 2026. Autorrelato, sem dados pessoais.</footer>
+</div>
+<div data-lang="en">
+<a href="index.html?lang=en">Back to the full site</a>
+<h1>The ordering changes with <em>the question</em></h1>
+<p class="lead">Position slope inside the sample: volume across the 28 companies, among the 35 universities, against intensity without the 3 banks and with FGV separated, among the remaining 34. Lower is better in this ordering.</p>
+<div class="card warn"><b>Before reading the arrow.</b> Intensity is mentions without banks per 100 yearly target-field graduates. The numerator is a multi-generation stock and the denominator is one year of graduates. It is not a class employment rate, teaching quality or employability. Mentions are aggregated self-reported LinkedIn data, not unique people.</div>
+<div class="card" aria-label="Visual position slope">
+<div class="head"><span>University</span><span>Volume across 28 to intensity without banks</span><span>Positions</span></div>
+<div class="slope">
+<div class="row"><b>ITA</b><div class="track"><div class="line" style="top:88%;transform:rotate(-3.4deg)"></div><span class="dot left" style="top:88%"></span><span class="dot right" style="top:15%"></span></div><div class="pos">34th to 5th<span>up 29, 177 per 100</span></div></div>
+<div class="row"><b>PUC-Rio</b><div class="track"><div class="line" style="top:52%;transform:rotate(-2deg)"></div><span class="dot left" style="top:52%"></span><span class="dot right" style="top:9%"></span></div><div class="pos">19th to 3rd<span>up 16, 229 per 100</span></div></div>
+<div class="row"><b>Insper</b><div class="track"><div class="line" style="top:34%;transform:rotate(-1.6deg)"></div><span class="dot left" style="top:34%"></span><span class="dot right" style="top:3%"></span></div><div class="pos">13th to 1st<span>up 12, 369 per 100</span></div></div>
+<div class="row"><b>PUCRS</b><div class="track"><div class="line" style="top:24%;transform:rotate(-1deg)"></div><span class="dot left" style="top:24%"></span><span class="dot right" style="top:6%"></span></div><div class="pos">9th to 2nd<span>up 7, 273 per 100</span></div></div>
+<div class="row"><b>PUC-SP</b><div class="track"><div class="line" style="top:29%;transform:rotate(-1deg)"></div><span class="dot left" style="top:29%"></span><span class="dot right" style="top:12%"></span></div><div class="pos">11th to 4th<span>up 7, 214 per 100</span></div></div>
+<div class="row"><b>USP</b><div class="track"><div class="line down" style="top:18%;transform:rotate(.6deg)"></div><span class="dot left" style="top:18%"></span><span class="dot right" style="top:32%"></span></div><div class="pos">7th to 11th<span>down 4, 126 per 100</span></div></div>
+<div class="row"><b>Anhanguera</b><div class="track"><div class="line down" style="top:12%;transform:rotate(4deg)"></div><span class="dot left" style="top:12%"></span><span class="dot right" style="top:97%"></span></div><div class="pos">5th to 34th<span>down 29, 11 per 100</span></div></div>
+<div class="row"><b>Estácio</b><div class="track"><div class="line down" style="top:5%;transform:rotate(4.2deg)"></div><span class="dot left" style="top:5%"></span><span class="dot right" style="top:94%"></span></div><div class="pos">2nd to 33rd<span>down 31, 13 per 100</span></div></div>
+</div>
+<p class="sub">Green line rises on intensity. Yellow line falls. The slope is visual and approximate. Exact numbers are in the table below and in the CSVs.</p>
+</div>
+<div class="card tw"><table>
+<thead><tr><th>University</th><th>Volume across 28</th><th>Intensity without banks</th><th>Mentions per 100 graduates</th><th>Movement</th></tr></thead>
+<tbody>
+<tr><td>Insper</td><td>13th</td><td>1st</td><td>369</td><td>up 12</td></tr>
+<tr><td>PUCRS</td><td>9th</td><td>2nd</td><td>273</td><td>up 7</td></tr>
+<tr><td>PUC-Rio</td><td>19th</td><td>3rd</td><td>229</td><td>up 16</td></tr>
+<tr><td>PUC-SP</td><td>11th</td><td>4th</td><td>214</td><td>up 7</td></tr>
+<tr><td>ITA</td><td>34th</td><td>5th</td><td>177</td><td>up 29</td></tr>
+<tr><td>USP</td><td>7th</td><td>11th</td><td>126</td><td>down 4</td></tr>
+<tr><td>Estácio</td><td>2nd</td><td>33rd</td><td>13</td><td>down 31</td></tr>
+<tr><td>Anhanguera</td><td>5th</td><td>34th</td><td>11</td><td>down 29</td></tr>
+</tbody></table></div>
+<p>Context that cannot leave the frame: 166,627 mentions across the 28 companies, 50.6% from the 3 traditional banks, 82,336 mentions at the other 25 companies and 71.8% of mentions at the 18 São Paulo universities in the sample.</p>
+<p>Full data: <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>. See also the <a href="relatorio-1pagina.html?lang=en">one-page report</a> and the <a href="nao-e-o-que-parece.html?lang=en">4 limit cards</a>.</p>
+<footer>Source: public LinkedIn aggregates, Brazil filter, December 2026 collection. Self-reported, no personal data.</footer>
+</div>
 </main>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
 </body>
 </html>

@@ -14,10 +14,14 @@ h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:18px 0 10px}h1 em{color
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.card b.big{display:block;font-size:34px;color:var(--lime);line-height:1.05;margin:8px 0}
 .eyebrow{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .card p{color:var(--mut)}.card strong{color:var(--txt)}footer{margin-top:36px;color:var(--mut);font-size:13px}
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}.lang{float:right}.lang button{background:transparent;color:var(--txt);border:1px solid var(--line);padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:600}
 </style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
 </head>
-<body>
+<body data-title-pt="Não é o que parece: 4 leituras que os números não sustentam" data-title-en="Not what it seems: 4 readings the numbers do not support">
 <main>
+<div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
 <a href="index.html">Voltar ao site completo</a>
 <h1>Não é <em>o que parece</em></h1>
 <p class="lead">A matriz soma 166.627 menções autorrelatadas no LinkedIn, em 35 universidades selecionadas e 28 empresas. Menção não é pessoa única. Estes 4 cards mostram onde a leitura rápida quebra.</p>
@@ -60,6 +64,41 @@ h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:18px 0 10px}h1 em{color
 <p>Dados: <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> e <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
 </div>
 <footer>Fonte: agregados públicos do LinkedIn, filtro Brasil, coleta de dezembro de 2026. Autorrelato, sem dados pessoais.</footer>
+</div>
+<div data-lang="en">
+<a href="index.html?lang=en">Back to the full site</a>
+<h1>Not <em>what it seems</em></h1>
+<p class="lead">The matrix totals 166,627 self-reported LinkedIn mentions, across 35 selected universities and 28 companies. A mention is not a unique person. These 4 cards show where a quick reading breaks.</p>
+<div class="grid">
+<section class="card"><span class="eyebrow">Card 1</span><b class="big">50.6%</b>
+<p><strong>Half of the total came from just 3 traditional banks.</strong> Without Itaú Unibanco, Bradesco and Santander Brasil, 82,336 mentions remain at the other 25 companies. Overall volume without that warning becomes a bank reading disguised as a tech reading.</p></section>
+<section class="card"><span class="eyebrow">Card 2</span><b class="big">369</b>
+<p><strong>Insper has 369 mentions without banks per 100 yearly target-field graduates.</strong> That does not mean 369% of a class was hired. The numerator is a multi-generation stock. The denominator is one year of graduates.</p></section>
+<section class="card"><span class="eyebrow">Card 3</span><b class="big">71.8%</b>
+<p><strong>São Paulo concentrates 71.8% of matrix mentions.</strong> Eighteen of the 35 selected universities are in São Paulo state. The sample is purposive and does not represent Brazil. An institution outside the list can have a strong regional pipeline and stay invisible here.</p></section>
+<section class="card"><span class="eyebrow">Card 4</span><b class="big">447</b>
+<p><strong>FGV has 447 LinkedIn alumni per yearly undergraduate graduate.</strong> The median across the 35 is close to 31. The FGV page combines MBA, short courses and several schools, so it stays separate in adjusted readings. ITA, PUCRS, FEI, Insper, PUC-Rio and PUC-SP also carry a page warning.</p></section>
+</div>
+<div class="card">
+<h2>What these numbers do not mean</h2>
+<ul>
+<li>They do not measure teaching quality.</li>
+<li>They do not measure employability or class hiring.</li>
+<li>They are not a census of universities, companies or professionals.</li>
+<li>They are not a share of the whole company workforce. They are a share within the 35 selected universities.</li>
+</ul>
+<p>See volume, intensity and destination with method and open data on the <a href="index.html?lang=en">full site</a>, in the <a href="relatorio-1pagina.html?lang=en">one-page report</a> and in the <a href="slope-visual.html?lang=en">visual slope</a>.</p>
+<p>Data: <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> and <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
+</div>
+<footer>Source: public LinkedIn aggregates, Brazil filter, December 2026 collection. Self-reported, no personal data.</footer>
+</div>
 </main>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
 </body>
 </html>

@@ -42,18 +42,20 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}ul.lim li{margin:6px
 .toc{position:sticky;top:0;z-index:4;background:rgba(13,38,25,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.verdict{border-left:4px solid var(--lime)}.verdict li{margin:7px 0}html{scroll-padding-top:92px;overflow-x:clip}body{overflow-x:clip}section,h2{scroll-margin-top:92px}img,svg{max-width:100%}@media(max-width:640px){html{scroll-padding-top:84px}section,h2{scroll-margin-top:84px}.toc{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.toc b,.toc a{flex:0 0 auto}}label.field{display:block;font-weight:600;margin:0 0 6px}.combo{position:relative;max-width:520px;margin:0 0 8px}.search{width:100%;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 44px 9px 12px;font:inherit}.combo-btn{position:absolute;right:4px;top:4px;height:calc(100% - 8px);width:36px;border:0;border-radius:8px;background:transparent;color:var(--lime);font:inherit;font-size:16px;cursor:pointer}.combo-btn:hover{background:var(--card)}.combo-list{position:absolute;z-index:6;left:0;right:0;top:calc(100% + 4px);max-height:280px;overflow:auto;margin:0;padding:4px;list-style:none;background:#0a1f14;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.45)}.combo-list[hidden]{display:none}.combo-list li{padding:8px 10px;border-radius:7px;cursor:pointer}.combo-list li:hover,.combo-list li.active{background:var(--card);color:var(--lime)}.combo-list li[aria-selected="true"]{font-weight:700}.combo-empty{color:var(--mut);cursor:default!important}
 caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:center}.heat th:first-child,.heat td:first-child{text-align:left}.slope{display:grid;gap:7px}.slope div{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center}.slope i{display:block;height:2px;background:var(--lime);position:relative}.slope i:after{content:"";position:absolute;right:0;top:-4px;border-left:8px solid var(--lime);border-top:5px solid transparent;border-bottom:5px solid transparent}.static li{margin:6px 0}
 @media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}svg text.dotlabel{font-size:9px}.slope div{grid-template-columns:82px 1fr 82px;font-size:12px}}
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}
 </style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
 </head>
 <body>
 <main id="conteudo">
-<a class="skip" href="#conclusoes">Pular para conclusões / Skip to conclusions</a>
+<a class="skip" data-lang="pt" href="#conclusoes">Pular para conclusões</a><a class="skip" data-lang="en" href="#conclusoes">Skip to conclusions</a>
 <div class="top"><a href="https://github.com/tavarestn/universidades-tech">github.com/tavarestn/universidades-tech</a>
 <div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div></div>
 <h1 id="h1">De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil</h1>
 <p class="lead" id="lead">Contamos 35 universidades em cada uma das 28 empresas. A página separa três perguntas: volume, intensidade em relação ao tamanho e destino por tipo de empresa.</p>
 <div class="card warn" id="warn"><b>Como ler sem cair na armadilha.</b> A base principal é a <b>matriz completa 35 x 28</b>. Os números são menções agregadas do LinkedIn (autorrelato, não pessoas únicas). Os 3 bancos tradicionais respondem por ~50,6% do total. Intensidade é estoque de várias gerações ÷ fluxo de um ano. Amostra intencional, 18/35 em SP. FGV e outras têm risco de página agregada.</div>
-<p class="sub"><a href="relatorio-1pagina.html">Relatório de 1 página</a> · <a href="nao-e-o-que-parece.html">Não é o que parece</a> · <a href="slope-visual.html">Slope visual</a></p>
-<div class="card" id="nao-significam">
+<p class="sub" data-lang="pt"><a href="relatorio-1pagina.html">Relatório de 1 página</a> · <a href="nao-e-o-que-parece.html">Não é o que parece</a> · <a href="slope-visual.html">Slope visual</a></p><p class="sub" data-lang="en"><a href="relatorio-1pagina.html?lang=en">One-page report</a> · <a href="nao-e-o-que-parece.html?lang=en">Not what it seems</a> · <a href="slope-visual.html?lang=en">Visual slope</a></p>
+<div class="card" id="nao-significam" data-lang="pt">
 <h2 style="margin-top:0">O que estes números não significam</h2>
 <ul>
 <li>Não é ranking de qualidade de ensino nem de empregabilidade.</li>
@@ -61,9 +63,8 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <li>Não é censo. Amostra intencional de 35 universidades e 28 empresas. Menção é autorrelato agregado do LinkedIn, não pessoa única.</li>
 <li>Não é participação em todo o quadro da empresa. É participação dentro das 35 universidades selecionadas.</li>
 </ul>
-<p class="sub">What these numbers do not mean: this is not a teaching-quality or employability ranking. It is not a class employment rate, because intensity divides a multi-generation stock by one year of graduates. It is not a census: the sample is 35 selected universities and 28 companies, and a mention is aggregated self-reported LinkedIn data, not a unique person. It is not a share of the whole company workforce, only a share within the 35 selected universities.</p>
 </div>
-<div class="card">
+<div class="card" data-lang="pt">
 <h2 style="margin-top:0">Volume com e sem os 3 bancos</h2>
 <p class="sub">Os 3 bancos tradicionais respondem por 50,6% do total. A soma geral é dominada por banco. Abaixo, as 7 maiores em volume nas 28 empresas e o volume exato sem Itaú Unibanco, Bradesco e Santander Brasil, calculado da matriz.</p>
 <div class="tw"><table>
@@ -77,10 +78,9 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <tr><td>Mackenzie</td><td>12.120</td><td>4.822</td></tr>
 <tr><td>USP</td><td>10.440</td><td>5.881</td></tr>
 </tbody></table></div>
-<p class="sub">Volume with and without the 3 traditional banks: the 3 traditional banks account for 50.6% of the total, so the overall sum is bank-dominated. The table shows the 7 largest by volume across the 28 companies and their exact volume without Itaú Unibanco, Bradesco and Santander Brasil, calculated from the matrix. Exact numbers for all 35 in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> and <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
 <p class="sub">Números exatos das 35 em <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> e <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
 </div>
-<div class="card">
+<div class="card" data-lang="pt">
 <h2 style="margin-top:0">Alerta de página agregada</h2>
 <p class="sub">Ex-alunos no LinkedIn por formado anual de graduação. FGV soma MBA, cursos curtos e várias escolas. As outras recebem alerta, sem exclusão silenciosa. Mediana das 35 ≈ 31.</p>
 <div class="tw"><table>
@@ -94,10 +94,9 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <tr><td>PUC-Rio</td><td>71</td><td>alerta</td></tr>
 <tr><td>PUC-SP</td><td>66</td><td>alerta</td></tr>
 </tbody></table></div>
-<p class="sub">Aggregated-page alert: LinkedIn alumni per yearly undergraduate graduate. FGV combines MBA, short courses and several schools, so it is separated in adjusted readings. The others carry a warning, with no silent exclusion. Median across the 35 is about 31. Source data in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
 <p class="sub">Dados em <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> e <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
 </div>
-<div class="card">
+<div class="card" data-lang="pt">
 <h2 style="margin-top:0">Posição: volume vs intensidade</h2>
 <p class="sub">Quem sobe ou desce quando saímos do volume bruto (com bancos) para a intensidade sem bancos e com FGV separada. Menor número é melhor. Dados completos no explorador e no CSV.</p>
 <ul>
@@ -105,10 +104,9 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <li>USP: 11º na intensidade (126 por 100 formados nas áreas-alvo).</li>
 <li>Universidades grandes em volume absoluto perdem posição relativa quando o denominador é fluxo de formados.</li>
 </ul>
-<p class="sub">Position: volume versus intensity. Who moves up or down when we go from raw volume, with banks, to intensity without banks and with FGV separated. Lower is better. Full data in the explorer and in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
 </div>
 
-<div class="card" id="slope">
+<div class="card" id="slope" data-lang="pt">
 <h2 style="margin-top:0">Slope: volume vs intensidade</h2>
 <p class="sub">Posição no volume nas 28 empresas, entre as 35 universidades, contra posição na intensidade sem os 3 bancos e com FGV separada, entre as 34 restantes. Intensidade é menções sem bancos por 100 formados anuais nas áreas-alvo, estoque de várias gerações dividido por fluxo de um ano, não taxa de emprego de turma. Menor número é melhor nesta ordenação da amostra.</p>
 <div class="tw"><table>
@@ -123,12 +121,80 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <tr><td>Estácio</td><td>2º</td><td>33º</td><td>13</td><td>desce 31</td></tr>
 <tr><td>Anhanguera</td><td>5º</td><td>34º</td><td>11</td><td>desce 29</td></tr>
 </tbody></table></div>
-<p class="sub">Slope: volume position across the 28 companies, among the 35 universities, versus intensity position without the 3 banks and with FGV separated, among the remaining 34. Intensity is mentions without banks per 100 yearly target-field graduates, a multi-generation stock divided by one year of graduates, not a class employment rate. Insper moves from 13th to 1st, ITA from 34th to 5th, USP from 7th to 11th, Estácio from 2nd to 33rd. Full data in the explorer, in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
 </div>
 
-<noscript><div class="card warn"><b>Sem JavaScript:</b> o resumo verificável abaixo continua disponível, mas gráficos, exploradores e quiz precisam de JavaScript. Os dados completos estão no repositório. <b>Without JavaScript:</b> the verified summary below remains available, but charts, explorers and the quiz need JavaScript. Full data are in the repository.</div></noscript>
 
-<section class="card static" aria-labelledby="static-title">
+<div class="card" data-lang="en">
+<h2 style="margin-top:0">What these numbers do not mean</h2>
+<ul>
+<li>This is not a teaching-quality or employability ranking.</li>
+<li>It is not a class employment rate. Intensity divides a multi-generation stock by one year of graduates.</li>
+<li>It is not a census. The sample is 35 selected universities and 28 companies, and a mention is aggregated self-reported LinkedIn data, not a unique person.</li>
+<li>It is not a share of the whole company workforce. It is a share within the 35 selected universities.</li>
+</ul>
+</div>
+<div class="card" data-lang="en">
+<h2 style="margin-top:0">Volume with and without the 3 banks</h2>
+<p class="sub">The 3 traditional banks account for 50.6% of the total, so the overall sum is bank-dominated. Below are the 7 largest by volume across the 28 companies and their exact volume without Itaú Unibanco, Bradesco and Santander Brasil, calculated from the matrix.</p>
+<div class="tw"><table>
+<thead><tr><th>University</th><th>Volume across 28</th><th>Volume without the 3 banks</th></tr></thead>
+<tbody>
+<tr><td>FGV</td><td>21,048</td><td>8,965</td></tr>
+<tr><td>Estácio</td><td>17,852</td><td>8,499</td></tr>
+<tr><td>Unip</td><td>16,859</td><td>7,218</td></tr>
+<tr><td>Uninove</td><td>13,156</td><td>5,689</td></tr>
+<tr><td>Anhanguera</td><td>12,570</td><td>5,975</td></tr>
+<tr><td>Mackenzie</td><td>12,120</td><td>4,822</td></tr>
+<tr><td>USP</td><td>10,440</td><td>5,881</td></tr>
+</tbody></table></div>
+<p class="sub">Exact numbers for all 35 in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> and <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
+</div>
+<div class="card" data-lang="en">
+<h2 style="margin-top:0">Aggregated-page alert</h2>
+<p class="sub">LinkedIn alumni per yearly undergraduate graduate. FGV combines MBA, short courses and several schools. The others carry a warning, with no silent exclusion. Median across the 35 is about 31.</p>
+<div class="tw"><table>
+<thead><tr><th>University</th><th>Ratio (alumni / graduates)</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>FGV</td><td>447</td><td>aggregated page, separate in adjusted readings</td></tr>
+<tr><td>ITA</td><td>105</td><td>warning</td></tr>
+<tr><td>PUCRS</td><td>99</td><td>warning</td></tr>
+<tr><td>FEI</td><td>89</td><td>warning</td></tr>
+<tr><td>Insper</td><td>73</td><td>warning</td></tr>
+<tr><td>PUC-Rio</td><td>71</td><td>warning</td></tr>
+<tr><td>PUC-SP</td><td>66</td><td>warning</td></tr>
+</tbody></table></div>
+<p class="sub">Data in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
+</div>
+<div class="card" data-lang="en">
+<h2 style="margin-top:0">Position: volume vs intensity</h2>
+<p class="sub">Who moves up or down when we go from raw volume, with banks, to intensity without banks and with FGV separated. Lower is better. Full data in the explorer and in the CSV.</p>
+<ul>
+<li>Insper, PUCRS, PUC-Rio, PUC-SP and ITA lead intensity without banks.</li>
+<li>USP: 11th on intensity (126 per 100 target-field graduates).</li>
+<li>Universities that are large in absolute volume lose relative position when the denominator is the graduate flow.</li>
+</ul>
+</div>
+<div class="card" data-lang="en">
+<h2 style="margin-top:0">Slope: volume vs intensity</h2>
+<p class="sub">Volume position across the 28 companies, among the 35 universities, versus intensity position without the 3 banks and with FGV separated, among the remaining 34. Intensity is mentions without banks per 100 yearly target-field graduates, a multi-generation stock divided by one year of graduates, not a class employment rate. Lower is better in this sample ordering.</p>
+<div class="tw"><table>
+<thead><tr><th>University</th><th>Volume across 28</th><th>Intensity without banks</th><th>Mentions per 100 graduates</th><th>Movement</th></tr></thead>
+<tbody>
+<tr><td>Insper</td><td>13th</td><td>1st</td><td>369</td><td>up 12</td></tr>
+<tr><td>PUCRS</td><td>9th</td><td>2nd</td><td>273</td><td>up 7</td></tr>
+<tr><td>PUC-Rio</td><td>19th</td><td>3rd</td><td>229</td><td>up 16</td></tr>
+<tr><td>PUC-SP</td><td>11th</td><td>4th</td><td>214</td><td>up 7</td></tr>
+<tr><td>ITA</td><td>34th</td><td>5th</td><td>177</td><td>up 29</td></tr>
+<tr><td>USP</td><td>7th</td><td>11th</td><td>126</td><td>down 4</td></tr>
+<tr><td>Estácio</td><td>2nd</td><td>33rd</td><td>13</td><td>down 31</td></tr>
+<tr><td>Anhanguera</td><td>5th</td><td>34th</td><td>11</td><td>down 29</td></tr>
+</tbody></table></div>
+<p class="sub">Full data in the explorer, in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
+</div>
+
+<noscript><div class="card warn" data-lang="pt"><b>Sem JavaScript:</b> o resumo verificável abaixo continua disponível, mas gráficos, exploradores e quiz precisam de JavaScript. Os dados completos estão no repositório.</div><div class="card warn" data-lang="en"><b>Without JavaScript:</b> the verified summary below remains available, but charts, explorers and the quiz need JavaScript. Full data are in the repository.</div></noscript>
+
+<section class="card static" data-lang="pt" aria-labelledby="static-title">
 <h2 id="static-title" style="margin-top:0">Resumo verificável da matriz completa</h2>
 <ul>
 <li>35 universidades contadas em cada uma das 28 empresas: 980 células e 166.627 menções agregadas. Menção não é pessoa única.</li>
@@ -138,7 +204,18 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <li>18 das 35 universidades são de São Paulo e concentram 71,8% das menções. A lista e a localização das empresas fazem parte do resultado.</li>
 <li>Amostra intencional, não censo: 8 big techs, 11 fintechs, 6 techs brasileiras e 3 bancos tradicionais; 21 universidades públicas e 14 privadas. LinkedIn é autorrelato, só entra quem tem perfil no Brasil e preencheu formação, e a mesma pessoa pode gerar mais de uma menção.</li>
 </ul>
-<p class="sub">Full matrix summary: across the 35 selected universities and 28 companies, self-reported LinkedIn mentions, not unique people, total 166,627 across 980 cells. The 3 traditional banks account for 50.6% of that total, so the overall sum is bank-dominated. Without those banks and excluding FGV for aggregated-page risk, the stock/flow ordering per 100 yearly target-field graduates shows Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214 and ITA 177. The numerator is a multi-generation stock and the denominator is one year of graduates. It is not a class employment rate.</p>
+</section>
+
+<section class="card static" data-lang="en" aria-labelledby="static-title-en">
+<h2 id="static-title-en" style="margin-top:0">Verified summary of the complete matrix</h2>
+<ul>
+<li>35 universities counted at each of the 28 companies: 980 cells and 166,627 aggregate mentions. A mention is not a unique person.</li>
+<li>Across the 35 selected universities and 28 companies, self-reported LinkedIn mentions, not unique people, total 166,627. The 3 traditional banks account for 50.6% of that total, so the overall sum is bank-dominated. In that frame, FGV totals 21,048 mentions, with an aggregated page, and Estácio totals 17,852.</li>
+<li>Without the 3 traditional banks and excluding FGV for aggregated-page risk, the stock/flow ordering per 100 yearly target-field graduates shows Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214 and ITA 177. The numerator is a multi-generation stock and the denominator is one year of graduates. It is not a class employment rate.</li>
+<li>In the matrix, public universities account for 32.1% of mentions at big techs, 27.8% at fintechs, 24.0% at Brazilian techs and 18.2% at traditional banks.</li>
+<li>18 of the 35 universities are in São Paulo state and concentrate 71.8% of mentions. The list and company locations are part of the result.</li>
+<li>Purposive sample, not a census: 8 big techs, 11 fintechs, 6 Brazilian techs and 3 traditional banks; 21 public and 14 private universities. LinkedIn is self-reported, only people with a Brazil-filter profile and education filled in are counted, and the same person can generate more than one mention.</li>
+</ul>
 </section>
 
 <div id="app"><div class="card">Carregando dados…</div></div>
@@ -221,7 +298,7 @@ const NAMES={PUCRIO:'PUC-Rio',PUCSP:'PUC-SP',PUCMINAS:'PUC Minas',ESTACIO:'Está
 const name=s=>NAMES[s]||s;
 const COURSES={'Computer Science':'Ciência da Computação','Business Administration and Management, General':'Administração de Empresas','Marketing':'Marketing','Finance, General':'Finanças','Accounting':'Contabilidade','Economics':'Economia','Law':'Direito','Information Technology':'Tecnologia da Informação','Computer Engineering':'Engenharia de Computação','Electrical and Electronics Engineering':'Engenharia Elétrica e Eletrônica','Mechanical Engineering':'Engenharia Mecânica','Civil Engineering':'Engenharia Civil','Psychology':'Psicologia','Communication, General':'Comunicação','Advertising':'Publicidade','Human Resources Management':'Gestão de Recursos Humanos','Logistics, Materials, and Supply Chain Management':'Logística e Cadeia de Suprimentos','Banking and Financial Support Services':'Serviços Bancários e Financeiros','Investments and Securities':'Investimentos e Valores Mobiliários','Artificial Intelligence':'Inteligência Artificial','Informatics':'Informática','Business Administration, Management and Operations':'Administração, Gestão e Operações','Business/Commerce, General':'Negócios e Comércio','BUSINESS, MANAGEMENT, MARKETING, AND RELATED SUPPORT SERVICES':'Negócios, Gestão e Marketing','Analysis and Functional Analysis':'Análise e Análise Funcional','Computational Science':'Ciência Computacional','Computer Engineering Technologies/Technicians':'Tecnologia em Engenharia de Computação','Computer Engineering Technology/Technician':'Tecnologia em Engenharia de Computação','Computer Software Engineering':'Engenharia de Software','Computer Software Technology/Technician':'Tecnologia em Software','Computer Systems Analysis':'Análise de Sistemas','Computer Systems Analysis/Analyst':'Análise de Sistemas','Computer Systems Networking and Telecommunications':'Redes e Telecomunicações','Computer/Information Technology Administration and Management':'Gestão de Tecnologia da Informação','Data Science':'Ciência de Dados','Design and Visual Communications, General':'Design e Comunicação Visual','ENGINEERING':'Engenharia','ENGLISH LANGUAGE AND LITERATURE/LETTERS':'Letras e Literatura em Inglês','Electrical, Electronic and Communications Engineering Technology/Technician':'Tecnologia em Engenharia Elétrica e de Comunicações','Finance and Financial Management Services':'Finanças e Gestão Financeira','High School/Secondary Certificate Programs':'Ensino Médio','Human Resources Management/Personnel Administration, General':'Gestão de Recursos Humanos','International Business/Trade/Commerce':'Negócios Internacionais','Journalism':'Jornalismo','Manufacturing Engineering':'Engenharia de Produção','Organizational Leadership':'Liderança Organizacional','Political Science and Government':'Ciência Política e Governo','Project Management':'Gestão de Projetos','Real Estate':'Mercado Imobiliário'};
 const course=s=>L==='pt'?(COURSES[s]||s):s;
-let L=(localStorage.getItem('lang')||(navigator.language||'pt').slice(0,2))==='en'?'en':'pt';
+let L=((new URLSearchParams(location.search).get('lang'))||localStorage.getItem('lang')||(navigator.language||'pt').slice(0,2))==='en'?'en':'pt';
 let D=null;const t=()=>T[L];
 const fmt=(n,d=0)=>n==null||isNaN(n)?'–':Number(n).toLocaleString(L==='en'?'en-US':'pt-BR',{maximumFractionDigits:d,minimumFractionDigits:d});
 const state={measure:'tech_fintech_por_100_formados',fgv:false,co:null,uni:null};
@@ -434,7 +511,7 @@ function setupCombo(inputId,btnId,listId,options,current,onPick){
 }
 
 function render(){
- document.documentElement.lang=L==='en'?'en':'pt-BR';
+ document.documentElement.lang=L==='en'?'en':'pt-BR';document.title=L==='en'?"Where Brazil's tech and finance talent studied":"De onde vêm os profissionais das big techs, fintechs e bancos no Brasil";
  document.querySelectorAll('.lang button').forEach(b=>{b.classList.toggle('on',b.dataset.l===L);b.setAttribute('aria-pressed',b.dataset.l===L)});
  document.getElementById('h1').innerHTML=t().h1;document.getElementById('lead').textContent=t().lead;document.getElementById('warn').innerHTML=t().warn;
  const app=document.getElementById('app');if(!D){app.innerHTML=`<div class="card">${t().loading}</div>`;return}
@@ -445,7 +522,7 @@ function render(){
  const conc=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th>${L==='pt'?'Cinco maiores entre as 35':'Five largest among the 35'}</th><th class="num">% ${L==='pt'?'das menções':'of mentions'}</th><th class="num">% ${t().pub}</th></tr></thead><tbody>${R.concentracao.map(c=>`<tr><td>${esc(c.empresa)}</td><td>${esc(c.top_universidades.split(', ').map(name).join(', '))}</td><td class="num">${fmt(c.pct_top5_mencoes_matriz,1)}</td><td class="num">${fmt(c.pct_publica,1)}</td></tr>`).join('')}</tbody></table></div>`;
  const cov=`<div class="tw"><table><thead><tr><th>${t().pickCo}</th><th class="num">${L==='pt'?'Menções às 35':'Mentions to the 35'}</th><th class="num">${L==='pt'?'Funcionários LinkedIn Brasil':'LinkedIn Brazil employees'}</th><th class="num">${L==='pt'?'Por 100 funcionários':'Per 100 employees'}</th></tr></thead><tbody>${R.cobertura_matriz.map(c=>`<tr><td>${esc(c.empresa)}</td><td class="num">${fmt(c.mencoes_35_universidades)}</td><td class="num">${fmt(c.funcionarios_brasil_linkedin)}</td><td class="num"><b>${fmt(c.mencoes_por_100_funcionarios_linkedin,1)}</b></td></tr>`).join('')}</tbody></table></div>`;
  const recon=D.externos.reconciliacao,out=D.historico.curiosidades_top5.outras_top.map(o=>`<span class="chip">${esc(o.nome)} · ${fmt(o.profissionais)}</span>`).join('');
- app.innerHTML=`${toc()}<div class="hero" aria-label="${L==='pt'?'Números da amostra':'Sample numbers'}"><div><b>35 × 28</b><span>${L==='pt'?'universidades por empresas':'universities by companies'}</span></div><div><b>980</b><span>${L==='pt'?'células contadas, sem top 5':'cells counted, no top-5 cut'}</span></div><div><b>166.627</b><span>${L==='pt'?'menções agregadas, não pessoas únicas':'aggregate mentions, not unique people'}</span></div><div><b>30/12/2026</b><span>${L==='pt'?'data da matriz no LinkedIn, filtro Brasil':'matrix date on LinkedIn, Brazil filter'}</span></div></div>${conclusions()}${method()}${story()}
+ app.innerHTML=`${toc()}<div class="hero" aria-label="${L==='pt'?'Números da amostra':'Sample numbers'}"><div><b>35 × 28</b><span>${L==='pt'?'universidades por empresas':'universities by companies'}</span></div><div><b>980</b><span>${L==='pt'?'células contadas, sem top 5':'cells counted, no top-5 cut'}</span></div><div><b>${fmt(166627)}</b><span>${L==='pt'?'menções agregadas, não pessoas únicas':'aggregate mentions, not unique people'}</span></div><div><b>30/12/2026</b><span>${L==='pt'?'data da matriz no LinkedIn, filtro Brasil':'matrix date on LinkedIn, Brazil filter'}</span></div></div>${conclusions()}${method()}${story()}
  <h2>${t().curT}</h2><p class="sub">${t().curS}</p><div class="grid">${curiosidades()}</div>
  <h2 id="ranking-sec">${t().rankT}</h2><p class="sub">${t().rankS}</p><div class="card" id="ranking">${ranking()}</div>
  <h2 id="destino">${t().heatT}</h2><p class="sub">${t().heatS}</p><div class="card">${heatmap()}</div>

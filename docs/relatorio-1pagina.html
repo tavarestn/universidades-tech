@@ -17,10 +17,14 @@ h2{font-size:20px;margin:34px 0 8px}.sub,.lead{color:var(--mut);max-width:760px}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mut)}
 .tw{overflow-x:auto}li{margin:7px 0}footer{margin-top:40px;color:var(--mut);font-size:13px}
 @media print{body{background:#fff;color:#111}.card,.fact{background:#fff;border-color:#bbb}.sub,.lead,footer,th{color:#444}a{color:#14532d}main{padding:12px}}
+html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}.lang{float:right}.lang button{background:transparent;color:var(--txt);border:1px solid var(--line);padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}.lang button:first-child{border-radius:999px 0 0 999px}.lang button:last-child{border-radius:0 999px 999px 0}.lang button.on{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:600}
 </style>
+<script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
 </head>
-<body>
+<body data-title-pt="Relatório de 1 página: universidades, big techs, fintechs e bancos" data-title-en="One-page report: universities, big techs, fintechs and banks">
 <main>
+<div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+<div data-lang="pt">
 <a href="index.html">Voltar ao site completo</a>
 <h1>Metade das menções veio de <em>só 3 bancos</em></h1>
 <p class="lead">Relatório de 1 página para leitura rápida, com os limites no mesmo quadro. Nas 35 universidades selecionadas e nas 28 empresas, as menções autorrelatadas no LinkedIn somam 166.627. Menção não é pessoa única.</p>
@@ -88,6 +92,63 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 
 <p>Dados completos: <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> e <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>. Método, exploradores e limites: <a href="index.html">site completo</a>.</p>
 <footer>Fonte: agregados públicos do LinkedIn, filtro Brasil, coleta de dezembro de 2026. Autorrelato, sem dados pessoais. Coleta é foto do período, com divergências entre coletas registradas no repositório.</footer>
+</div>
+<div data-lang="en">
+<a href="index.html?lang=en">Back to the full site</a>
+<h1>Half of the mentions came from <em>just 3 banks</em></h1>
+<p class="lead">One-page report for a quick read, with the limits in the same frame. Across the 35 selected universities and 28 companies, self-reported LinkedIn mentions total 166,627. A mention is not a unique person.</p>
+<div class="grid">
+<div class="fact"><b>35 x 28</b><span>980 cells in the complete matrix</span></div>
+<div class="fact"><b>166,627</b><span>self-reported mentions, not unique people</span></div>
+<div class="fact"><b>50.6%</b><span>of the total came from the 3 traditional banks</span></div>
+<div class="fact"><b>82,336</b><span>mentions at the other 25 companies, without the 3 banks</span></div>
+<div class="fact"><b>71.8%</b><span>of mentions are at the 18 São Paulo universities in the sample</span></div>
+</div>
+<div class="card warn"><b>How to read this without falling into the trap.</b>
+<ul>
+<li>This is not a teaching-quality or employability ranking.</li>
+<li>It is not a census. Purposive sample of 35 universities and 28 companies: 8 big techs, 11 fintechs, 6 Brazilian techs and 3 traditional banks.</li>
+<li>Intensity is a multi-generation stock divided by one year of graduates. It is not a class employment rate.</li>
+<li>FGV carries aggregated-page risk, with MBA, short courses and several schools. It stays separate in adjusted readings.</li>
+</ul></div>
+<h2>Volume with and without the 3 banks</h2>
+<p class="sub">The overall sum is bank-dominated. That is why volume across the 28 and volume without Itaú Unibanco, Bradesco and Santander Brasil appear side by side.</p>
+<div class="card tw"><table>
+<thead><tr><th>University</th><th>Volume across 28</th><th>Volume without the 3 banks</th></tr></thead>
+<tbody>
+<tr><td>FGV, with aggregated-page warning</td><td>21,048</td><td>8,965</td></tr>
+<tr><td>Estácio</td><td>17,852</td><td>8,499</td></tr>
+<tr><td>Unip</td><td>16,859</td><td>7,218</td></tr>
+<tr><td>Uninove</td><td>13,156</td><td>5,689</td></tr>
+<tr><td>Anhanguera</td><td>12,570</td><td>5,975</td></tr>
+<tr><td>Mackenzie</td><td>12,120</td><td>4,822</td></tr>
+<tr><td>USP</td><td>10,440</td><td>5,881</td></tr>
+</tbody></table></div>
+<h2>Intensity without banks, with FGV separate</h2>
+<p class="sub">Mentions without the 3 banks per 100 yearly target-field graduates. The numerator is a multi-generation stock and the denominator is one year of graduates.</p>
+<div class="card tw"><table>
+<thead><tr><th>University</th><th>Mentions per 100 graduates</th></tr></thead>
+<tbody>
+<tr><td>Insper</td><td>369</td></tr><tr><td>PUCRS</td><td>273</td></tr><tr><td>PUC-Rio</td><td>229</td></tr>
+<tr><td>PUC-SP</td><td>214</td></tr><tr><td>ITA</td><td>177</td></tr><tr><td>USP</td><td>126</td></tr>
+</tbody></table></div>
+<h2>What changes with the question</h2>
+<div class="card"><ul>
+<li>Volume answers where mentions concentrate inside the sample. Banks weigh half of the total.</li>
+<li>Intensity answers how much appears relative to the yearly flow of target-field graduates, without banks and with FGV separate.</li>
+<li>Destination answers which company type mentions go to. Public universities account for 32.1% of mentions at big techs, 27.8% at fintechs, 24.0% at Brazilian techs and 18.2% at traditional banks, always within the selected 35.</li>
+<li>Geography is part of the result. Eighteen of the 35 universities are in São Paulo state and concentrate 71.8% of matrix mentions. The sample does not represent Brazil.</li>
+</ul></div>
+<p>Full data: <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> and <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>. Method, explorers and limits: <a href="index.html?lang=en">full site</a>.</p>
+<footer>Source: public LinkedIn aggregates, Brazil filter, December 2026 collection. Self-reported, no personal data. The collection is a snapshot of the period, with cross-collection disagreements recorded in the repository.</footer>
+</div>
 </main>
+<script>
+(function(){var q=new URLSearchParams(location.search).get("lang");var l=(q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2))==="en"?"en":"pt";
+function apply(x){l=x;document.documentElement.lang=x==="en"?"en":"pt-BR";localStorage.setItem("lang",x);
+document.title=x==="en"?document.body.dataset.titleEn:document.body.dataset.titlePt;
+document.querySelectorAll(".lang button").forEach(function(b){var on=b.dataset.l===x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})}
+document.querySelector(".lang").addEventListener("click",function(e){if(e.target.dataset.l)apply(e.target.dataset.l)});apply(l)})();
+</script>
 </body>
 </html>

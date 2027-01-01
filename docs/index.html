@@ -61,7 +61,7 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <li>Não é censo. Amostra intencional de 35 universidades e 28 empresas. Menção é autorrelato agregado do LinkedIn, não pessoa única.</li>
 <li>Não é participação em todo o quadro da empresa. É participação dentro das 35 universidades selecionadas.</li>
 </ul>
-<p class="sub">What these numbers do not mean: not a teaching-quality or employability ranking; not a class employment rate; not a census; not a share of the whole company workforce.</p>
+<p class="sub">What these numbers do not mean: this is not a teaching-quality or employability ranking. It is not a class employment rate, because intensity divides a multi-generation stock by one year of graduates. It is not a census: the sample is 35 selected universities and 28 companies, and a mention is aggregated self-reported LinkedIn data, not a unique person. It is not a share of the whole company workforce, only a share within the 35 selected universities.</p>
 </div>
 <div class="card">
 <h2 style="margin-top:0">Volume com e sem os 3 bancos</h2>
@@ -77,7 +77,8 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <tr><td>Mackenzie</td><td>12.120</td><td>4.822</td></tr>
 <tr><td>USP</td><td>10.440</td><td>5.881</td></tr>
 </tbody></table></div>
-<p class="sub">Volume with and without the 3 traditional banks. The overall sum is bank-dominated. Exact split calculated from the matrix CSV.</p>
+<p class="sub">Volume with and without the 3 traditional banks: the 3 traditional banks account for 50.6% of the total, so the overall sum is bank-dominated. The table shows the 7 largest by volume across the 28 companies and their exact volume without Itaú Unibanco, Bradesco and Santander Brasil, calculated from the matrix. Exact numbers for all 35 in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> and <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
+<p class="sub">Números exatos das 35 em <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a> e <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
 </div>
 <div class="card">
 <h2 style="margin-top:0">Alerta de página agregada</h2>
@@ -93,7 +94,8 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <tr><td>PUC-Rio</td><td>71</td><td>alerta</td></tr>
 <tr><td>PUC-SP</td><td>66</td><td>alerta</td></tr>
 </tbody></table></div>
-<p class="sub">Aggregation alert. FGV is excluded from adjusted intensity readings. Others carry a warning only.</p>
+<p class="sub">Aggregated-page alert: LinkedIn alumni per yearly undergraduate graduate. FGV combines MBA, short courses and several schools, so it is separated in adjusted readings. The others carry a warning, with no silent exclusion. Median across the 35 is about 31. Source data in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
+<p class="sub">Dados em <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> e <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
 </div>
 <div class="card">
 <h2 style="margin-top:0">Posição: volume vs intensidade</h2>
@@ -103,7 +105,25 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 <li>USP: 11º na intensidade (126 por 100 formados nas áreas-alvo).</li>
 <li>Universidades grandes em volume absoluto perdem posição relativa quando o denominador é fluxo de formados.</li>
 </ul>
-<p class="sub">Position slope: volume rank (with banks) vs intensity rank (without banks, FGV separate). Full numbers in the explorer and ranking CSV.</p>
+<p class="sub">Position: volume versus intensity. Who moves up or down when we go from raw volume, with banks, to intensity without banks and with FGV separated. Lower is better. Full data in the explorer and in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a>.</p>
+</div>
+
+<div class="card" id="slope">
+<h2 style="margin-top:0">Slope: volume vs intensidade</h2>
+<p class="sub">Posição no volume nas 28 empresas, entre as 35 universidades, contra posição na intensidade sem os 3 bancos e com FGV separada, entre as 34 restantes. Intensidade é menções sem bancos por 100 formados anuais nas áreas-alvo, estoque de várias gerações dividido por fluxo de um ano, não taxa de emprego de turma. Menor número é melhor nesta ordenação da amostra.</p>
+<div class="tw"><table>
+<thead><tr><th>Universidade</th><th>Volume nas 28</th><th>Intensidade sem bancos</th><th>Menções por 100 formados</th><th>Movimento</th></tr></thead>
+<tbody>
+<tr><td>Insper</td><td>13º</td><td>1º</td><td>369</td><td>sobe 12</td></tr>
+<tr><td>PUCRS</td><td>9º</td><td>2º</td><td>273</td><td>sobe 7</td></tr>
+<tr><td>PUC-Rio</td><td>19º</td><td>3º</td><td>229</td><td>sobe 16</td></tr>
+<tr><td>PUC-SP</td><td>11º</td><td>4º</td><td>214</td><td>sobe 7</td></tr>
+<tr><td>ITA</td><td>34º</td><td>5º</td><td>177</td><td>sobe 29</td></tr>
+<tr><td>USP</td><td>7º</td><td>11º</td><td>126</td><td>desce 4</td></tr>
+<tr><td>Estácio</td><td>2º</td><td>33º</td><td>13</td><td>desce 31</td></tr>
+<tr><td>Anhanguera</td><td>5º</td><td>34º</td><td>11</td><td>desce 29</td></tr>
+</tbody></table></div>
+<p class="sub">Slope: volume position across the 28 companies, among the 35 universities, versus intensity position without the 3 banks and with FGV separated, among the remaining 34. Intensity is mentions without banks per 100 yearly target-field graduates, a multi-generation stock divided by one year of graduates, not a class employment rate. Insper moves from 13th to 1st, ITA from 34th to 5th, USP from 7th to 11th, Estácio from 2nd to 33rd. Full data in the explorer, in <a href="data/ranking_matriz.csv">ranking_matriz.csv</a> and in <a href="data/matriz_universidade_empresa.csv">matriz_universidade_empresa.csv</a>.</p>
 </div>
 
 <noscript><div class="card warn"><b>Sem JavaScript:</b> o resumo verificável abaixo continua disponível, mas gráficos, exploradores e quiz precisam de JavaScript. Os dados completos estão no repositório. <b>Without JavaScript:</b> the verified summary below remains available, but charts, explorers and the quiz need JavaScript. Full data are in the repository.</div></noscript>
@@ -297,8 +317,8 @@ function ranking(){
  const table=`<details><summary>${L==='pt'?'Tabela completa':'Full table'} (${rows.length})</summary><div class="tw"><table><thead><tr><th>#</th><th>${t().pickUni}</th><th>${L==='pt'?'Tipo':'Type'}</th><th class="num">${t().measures[state.measure]}</th><th class="num">${L==='pt'?'Formados áreas-alvo':'Target graduates'}</th><th class="num">${L==='pt'?'Todos os formados':'All graduates'}</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(name(r.sigla))}</td><td>${typeNote(r)}</td><td class="num">${fmt(r[state.measure],dec)}${suffix}</td><td class="num">${fmt(r.formados_areas_alvo_2025)}</td><td class="num">${fmt(r.formados_2025)}</td></tr>`).join('')}</tbody></table></div></details>`;
  const volTotal=all.reduce((a,r)=>a+(state.measure==='volume_sem_bancos'?r.volume_sem_bancos:r.profissionais),0);
  const volNote=state.measure==='volume_sem_bancos'
-  ?(L==='pt'?`Sem Itaú Unibanco, Bradesco e Santander Brasil: ${fmt(volTotal)} menções nas outras 25 empresas, calculadas da matriz (total nas 28 menos os 3 bancos). Menções autorrelatadas, não pessoas únicas.`:`Without Itaú Unibanco, Bradesco and Santander Brasil: ${fmt(volTotal)} mentions across the other 25 companies, calculated from the matrix (28-company total minus the 3 banks). Self-reported mentions, not unique people.`)
-  :(L==='pt'?`Nas 28 empresas: ${fmt(volTotal)} menções. Os 3 bancos tradicionais são 50,6% do total. Use o toggle para ver sem eles.`:`Across the 28 companies: ${fmt(volTotal)} mentions. The 3 traditional banks are 50.6% of the total. Use the toggle to see volume without them.`);
+  ?(L==='pt'?`166.627 menções nas 28 (bancos 50,6%). Sem os 3 bancos: 82.336 nas outras 25 empresas, calculadas da matriz (total nas 28 menos Itaú Unibanco, Bradesco e Santander Brasil). Menções autorrelatadas, não pessoas únicas.`:`166,627 mentions across the 28 (banks 50.6%). Without the 3 banks: 82,336 across the other 25 companies, calculated from the matrix (28-company total minus Itaú Unibanco, Bradesco and Santander Brasil). Self-reported mentions, not unique people.`)
+  :(L==='pt'?`166.627 menções nas 28 (bancos 50,6%). Sem os 3 bancos: 82.336 nas outras 25. Menções autorrelatadas, não pessoas únicas. Use o toggle para trocar a ordenação.`:`166,627 mentions across the 28 (banks 50.6%). Without the 3 banks: 82,336 across the other 25. Self-reported mentions, not unique people. Use the toggle to switch the ordering.`);
  const volToggle=`<div class="tabs" id="volToggle" role="group" aria-label="${L==='pt'?'Volume com ou sem os 3 bancos':'Volume with or without the 3 banks'}"><button data-vol="all" class="${state.measure!=='volume_sem_bancos'?'on':''}" aria-pressed="${state.measure!=='volume_sem_bancos'}">${L==='pt'?'Volume nas 28':'Volume across the 28'}</button><button data-vol="nobanks" class="${state.measure==='volume_sem_bancos'?'on':''}" aria-pressed="${state.measure==='volume_sem_bancos'}">${L==='pt'?'Volume sem os 3 bancos':'Volume without the 3 banks'}</button></div><p class="sub" id="volNote">${volNote}</p>`;
  return `${volToggle}<div class="tabs" id="measures">${Object.entries(t().measures).map(([k,v])=>`<button data-m="${k}" class="${k===state.measure?'on':''}" aria-pressed="${k===state.measure}">${v}</button>`).join('')}${state.measure.startsWith('tech_')?`<button id="fgv" class="${state.fgv?'on':''}" aria-pressed="${state.fgv}">${state.fgv?t().fgvOn:t().fgvOff}</button>`:''}</div>${bars}<p class="legend">${t().topNote} ⚠ = ${L==='pt'?'página do LinkedIn muito acima da mediana por formado anual':'LinkedIn page far above the median per yearly graduate'}.</p>${table}`;
 }

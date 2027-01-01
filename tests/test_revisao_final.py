@@ -105,3 +105,28 @@ def test_explorador_mostra_todas_opcoes_com_campo_preenchido():
     assert "list.addEventListener('pointerdown'" in html
     assert "e.key==='Enter'" in html
     assert "Mostrar opções" in html and "Show options" in html
+
+
+def test_scatter_tamanho_presenca_dominio_e_rotulos():
+    """Regressao: dominio largo comprimia pontos e rotular as 35 sobrepunha nomes."""
+    import json
+    import math
+
+    html = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+    dados = json.loads((ROOT / "docs/data/resultados.json").read_text(encoding="utf-8"))
+    rows = dados["externos"]["matriz"]
+    assert len(rows) == 35
+    # eixos nao trocados: x = ex-alunos da pagina, y = mencoes na matriz
+    assert "X(Math.log10(r.ex_alunos_linkedin))" in html
+    assert "Y(Math.log10(r.profissionais))" in html
+    # dominio justo aos dados, sem espaco morto ate milhoes/100 mil
+    assert "const x0=3.65,x1=6.25,y0=1.88,y1=4.48" in html
+    for r in rows:
+        assert 3.65 < math.log10(r["ex_alunos_linkedin"]) < 6.25
+        assert 1.88 < math.log10(r["profissionais"]) < 4.48
+    # so destaques rotulados, FGV com anel de alerta, medianas e nota PT/EN
+    assert "const labels={FGV:" in html
+    assert "pagina_nao_comparavel" in html and "scatNote" in html
+    assert "Linhas tracejadas são as medianas" in html
+    assert "Dashed lines are the medians" in html
+    assert "svg text.dotlabel{display:none}" not in html

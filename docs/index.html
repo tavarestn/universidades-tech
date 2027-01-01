@@ -40,7 +40,7 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}ul.lim li{margin:6px
 .downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.downloads a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px;text-decoration:none}.downloads small{display:block;color:var(--mut);margin-top:3px}
 .toc{position:sticky;top:0;z-index:4;background:rgba(13,38,25,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}.verdict{border-left:4px solid var(--lime)}.verdict li{margin:7px 0}section{scroll-margin-top:76px}h2{scroll-margin-top:76px}label.field{display:block;font-weight:600;margin:0 0 6px}.combo{position:relative;max-width:520px;margin:0 0 8px}.search{width:100%;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 44px 9px 12px;font:inherit}.combo-btn{position:absolute;right:4px;top:4px;height:calc(100% - 8px);width:36px;border:0;border-radius:8px;background:transparent;color:var(--lime);font:inherit;font-size:16px;cursor:pointer}.combo-btn:hover{background:var(--card)}.combo-list{position:absolute;z-index:6;left:0;right:0;top:calc(100% + 4px);max-height:280px;overflow:auto;margin:0;padding:4px;list-style:none;background:#0a1f14;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.45)}.combo-list[hidden]{display:none}.combo-list li{padding:8px 10px;border-radius:7px;cursor:pointer}.combo-list li:hover,.combo-list li.active{background:var(--card);color:var(--lime)}.combo-list li[aria-selected="true"]{font-weight:700}.combo-empty{color:var(--mut);cursor:default!important}
 caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:center}.heat th:first-child,.heat td:first-child{text-align:left}.slope{display:grid;gap:7px}.slope div{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center}.slope i{display:block;height:2px;background:var(--lime);position:relative}.slope i:after{content:"";position:absolute;right:0;top:-4px;border-left:8px solid var(--lime);border-top:5px solid transparent;border-bottom:5px solid transparent}.static li{margin:6px 0}
-@media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}svg text.dotlabel{display:none}.slope div{grid-template-columns:82px 1fr 82px;font-size:12px}}
+@media(max-width:560px){main{padding:20px 12px 64px}.card{padding:14px}.row{grid-template-columns:82px 1fr 62px;gap:7px;font-size:12px}.fact b.big{font-size:25px}table{font-size:12px}svg text.dotlabel{font-size:9px}.slope div{grid-template-columns:82px 1fr 82px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -87,7 +87,7 @@ geoT:'Geografia e viés da lista',geoS:'18 das 35 universidades são de São Pau
 concT:'Concentração dentro da matriz',concS:'Parte das menções às 35 universidades que vem das cinco maiores em cada empresa. Não é parte de todo o quadro.',
 pvpT:'Públicas x privadas na matriz',pvpS:'Parte pública das menções às 35 universidades, por categoria de empresa.',
 coverageT:'Quanto da empresa a lista de 35 alcança',coverageS:'Menções às 35 universidades por 100 funcionários da empresa no LinkedIn, filtro Brasil. Instituições fora da lista ficam de fora e dupla formação pode contar duas vezes.',
-scatT:'Tamanho x presença',scatS:'Cada ponto é uma universidade. Horizontal: ex-alunos no LinkedIn. Vertical: menções na matriz completa. Ambos em escala log. Pontos são focáveis por teclado.',
+scatT:'Tamanho x presença',scatS:'Cada ponto é uma universidade. Para a direita, página maior no LinkedIn. Para cima, mais menções na matriz completa. Escala log nos dois eixos: cada marca multiplica por 10. Só os destaques têm nome; toque, passe o mouse ou use o teclado nos pontos para ver todos.',scatNote:'Linhas tracejadas são as medianas das 35. Acima e à esquerda da mediana está quem aparece muito para o tamanho da página, como FIAP, UFABC e Insper. FGV tem anel de alerta: a página soma várias escolas e cursos, então o tamanho dela não é comparável ao das outras.',median:'mediana',
 alumni:'ex-alunos',pros:'menções',companies:'empresas',
 quizT:'Adivinhe com a matriz completa',quizS:'5 rodadas. Qual universidade tem mais menções na empresa?',quizQ:c=>`Em <b>${c}</b>, qual destas universidades tem <b>mais</b> menções?`,right:'Acertou!',wrong:'Não foi dessa vez.',top:'Cinco maiores na matriz:',next:'Próxima',end:(a,n)=>`Você fez ${a} de ${n}.`,again:'Jogar de novo',start:'Começar',
 extT:'Fontes oficiais e sensibilidade',extS:'INEP, RUF e números públicos das empresas ajudam, mas cada comparação tem escopo próprio.',
@@ -122,7 +122,7 @@ geoT:'Geography and list bias',geoS:'18 of the 35 universities are in São Paulo
 concT:'Concentration within the matrix',concS:'Share of mentions to the 35 universities coming from the five largest at each company. It is not a share of the whole workforce.',
 pvpT:'Public vs. private in the matrix',pvpS:'Public share of mentions to the 35 universities, by company category.',
 coverageT:'How much of each company the list of 35 reaches',coverageS:'Mentions to the 35 universities per 100 company employees on LinkedIn, Brazil filter. Institutions outside the list are excluded and two degrees can count twice.',
-scatT:'Size vs. presence',scatS:'Each dot is a university. Horizontal: LinkedIn alumni. Vertical: mentions in the complete matrix. Both log scale. Dots are keyboard focusable.',
+scatT:'Size vs. presence',scatS:'Each dot is a university. Right means a larger LinkedIn page. Up means more mentions in the complete matrix. Both axes are log scale: each tick multiplies by 10. Only highlights are named; tap, hover or use the keyboard on dots to see all.',scatNote:'Dashed lines are the medians of the 35. Above and left of the median are universities that show up a lot for their page size, such as FIAP, UFABC and Insper. FGV has a warning ring: its page sums several schools and courses, so its size is not comparable with the others.',median:'median',
 alumni:'alumni',pros:'mentions',companies:'companies',
 quizT:'Guess with the complete matrix',quizS:'5 rounds. Which university has the most mentions at the company?',quizQ:c=>`At <b>${c}</b>, which of these universities has the <b>most</b> mentions?`,right:'Correct!',wrong:'Not this time.',top:'Five largest in the matrix:',next:'Next',end:(a,n)=>`You got ${a} of ${n}.`,again:'Play again',start:'Start',
 extT:'Official sources and sensitivity',extS:'INEP, RUF and public company numbers help, but each comparison has its own scope.',
@@ -222,16 +222,28 @@ function expUni(){
  const top3=rows.slice(0,3);return `<p><b>${esc(name(state.uni))}:</b> ${L==='pt'?'maiores presenças em':'largest presences at'} ${top3.map(r=>esc(r.empresa)+' ('+fmt(r.profissionais)+')').join(' · ')}.</p>`+barRows(rows.map(r=>({label:r.empresa,note:t().cats[r.categoria],tipo:r.tipo,value:r.profissionais,display:fmt(r.profissionais)})))+`<p class="legend">${fmt(rows.reduce((s,r)=>s+r.profissionais,0))} ${t().mentions} · ${rows.filter(r=>r.profissionais===0).length} ${L==='pt'?'zeros explícitos':'explicit zeros'}.</p>`;
 }
 function scatter(){
- const rows=matrix().filter(r=>r.ex_alunos_linkedin&&r.profissionais),W=640,H=340,m={l:56,r:16,t:14,b:42};
- const xs=rows.map(r=>Math.log10(r.ex_alunos_linkedin)),ys=rows.map(r=>Math.log10(r.profissionais));
- const x0=Math.floor(Math.min(...xs)*2)/2-.1,x1=Math.ceil(Math.max(...xs)*2)/2+.1,y0=Math.floor(Math.min(...ys))-.1,y1=Math.ceil(Math.max(...ys))+.1;
- const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);let g='';
- for(let v=Math.ceil(x0);v<=x1;v++)g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="#1f4a33"/><text x="${X(v)}" y="${H-m.b+16}" text-anchor="middle">${fmt(10**v)}</text>`;
- for(let v=Math.ceil(y0);v<=y1;v++)g+=`<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W-m.r}" stroke="#1f4a33"/><text y="${Y(v)+4}" x="${m.l-6}" text-anchor="end">${fmt(10**v)}</text>`;
- g+=`<text x="${(W+m.l)/2}" y="${H-4}" text-anchor="middle">${t().alumni} (log)</text><text transform="translate(12 ${H/2}) rotate(-90)" text-anchor="middle">${t().pros} (log)</text>`;
- const dots=rows.map(r=>{const tip=`<b>${esc(name(r.sigla))}</b> · ${fmt(r.ex_alunos_linkedin)} ${t().alumni}<br>${fmt(r.profissionais)} ${t().pros} · ${typeNote(r)}`;return `<circle tabindex="0" role="img" aria-label="${esc(name(r.sigla))}: ${fmt(r.ex_alunos_linkedin)} ${t().alumni}, ${fmt(r.profissionais)} ${t().pros}" cx="${X(Math.log10(r.ex_alunos_linkedin))}" cy="${Y(Math.log10(r.profissionais))}" r="7" fill="${r.tipo==='publica'?'#C5F03A':'#9DB3A4'}" fill-opacity=".85" stroke="#0D2619" data-tip='${tip.replace(/'/g,'&#39;')}'/><text class="dotlabel" x="${X(Math.log10(r.ex_alunos_linkedin))+8}" y="${Y(Math.log10(r.profissionais))-7}" style="font-size:10px">${esc(name(r.sigla))}</text>`}).join('');
+ const rows=matrix().filter(r=>r.ex_alunos_linkedin>0&&r.profissionais>0),W=680,H=420,m={l:64,r:24,t:18,b:48};
+ // Dominios justos aos dados (ex-alunos 5.804 a 1.279.236; mencoes 100 a 21.048),
+ // sem o espaco morto do dominio antigo, que ia ate 3,98 milhoes x 125 mil e comprimia os pontos.
+ const x0=3.65,x1=6.25,y0=1.88,y1=4.48;
+ const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+ const compact=v=>L==='pt'?(v>=1e6?'1 mi':(v/1000)+' mil'):(v>=1e6?'1M':(v/1000)+'k');
+ const med=a=>{const b=[...a].sort((p,q)=>p-q);return b[Math.floor(b.length/2)]};
+ const mx=med(rows.map(r=>r.ex_alunos_linkedin)),my=med(rows.map(r=>r.profissionais));let g='';
+ for(const v of [4,5,6])g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="#1f4a33"/><text x="${X(v)}" y="${H-m.b+17}" text-anchor="middle">${compact(10**v)}</text>`;
+ for(const v of [2,3,4])g+=`<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W-m.r}" stroke="#1f4a33"/><text y="${Y(v)+4}" x="${m.l-7}" text-anchor="end">${compact(10**v)}</text>`;
+ g+=`<line x1="${X(Math.log10(mx))}" x2="${X(Math.log10(mx))}" y1="${m.t}" y2="${H-m.b}" stroke="#F0B83A" stroke-dasharray="4 4" opacity=".65"/><line y1="${Y(Math.log10(my))}" y2="${Y(Math.log10(my))}" x1="${m.l}" x2="${W-m.r}" stroke="#F0B83A" stroke-dasharray="4 4" opacity=".65"/>`;
+ g+=`<text x="${X(Math.log10(mx))+5}" y="${m.t+11}" fill="#F0B83A">${t().median} ${fmt(mx)}</text><text x="${W-m.r}" y="${Y(Math.log10(my))-6}" text-anchor="end" fill="#F0B83A">${t().median} ${fmt(my)}</text>`;
+ g+=`<text x="${(W+m.l)/2}" y="${H-5}" text-anchor="middle">${t().alumni} (log)</text><text transform="translate(14 ${H/2}) rotate(-90)" text-anchor="middle">${t().pros} (log)</text>`;
+ // So destaques rotulados, com deslocamento manual: rotular as 35 sobrepunha os nomes no aglomerado central.
+ const labels={FGV:[-10,-11,'end'],ESTACIO:[-10,-11,'end'],UNIP:[-10,16,'end'],ANHANGUERA:[0,20,'end'],UNINOVE:[-10,-10,'end'],USP:[2,20,'middle'],MACKENZIE:[-4,-12,'end'],FIAP:[0,-13,'middle'],INSPER:[0,-13,'middle'],UFABC:[0,-13,'middle'],ITA:[11,4,'start'],IME:[11,4,'start']};
+ const dots=rows.map(r=>{const cx=X(Math.log10(r.ex_alunos_linkedin)),cy=Y(Math.log10(r.profissionais));
+  const tip=`<b>${esc(name(r.sigla))}</b> · ${fmt(r.ex_alunos_linkedin)} ${t().alumni}<br>${fmt(r.profissionais)} ${t().pros} · ${typeNote(r)}${r.pagina_nao_comparavel?(L==='pt'?'<br>⚠ página não comparável':'<br>⚠ non-comparable page'):''}`;
+  const ring=r.pagina_nao_comparavel?`<circle cx="${cx}" cy="${cy}" r="11" fill="none" stroke="#F0B83A" stroke-width="2"/>`:'';
+  const lb=labels[r.sigla]?`<text class="dotlabel" x="${cx+labels[r.sigla][0]}" y="${cy+labels[r.sigla][1]}" text-anchor="${labels[r.sigla][2]}" style="font-size:11px;fill:var(--txt)">${esc(name(r.sigla))}${r.pagina_nao_comparavel?' ⚠':''}</text>`:'';
+  return `${ring}<circle tabindex="0" role="img" aria-label="${esc(name(r.sigla))}: ${fmt(r.ex_alunos_linkedin)} ${t().alumni}, ${fmt(r.profissionais)} ${t().pros}" cx="${cx}" cy="${cy}" r="6.5" fill="${r.tipo==='publica'?'#C5F03A':'#9DB3A4'}" fill-opacity=".9" stroke="#0D2619" data-tip='${tip.replace(/'/g,'&#39;')}'><title>${esc(name(r.sigla))}</title></circle>${lb}`}).join('');
  const table=`<details><summary>${L==='pt'?'Tabela equivalente do gráfico':'Chart data table'}</summary><div class="tw"><table><thead><tr><th>${t().pickUni}</th><th class="num">${t().alumni}</th><th class="num">${t().pros}</th></tr></thead><tbody>${[...rows].sort((a,b)=>b.profissionais-a.profissionais).map(r=>`<tr><td>${esc(name(r.sigla))}</td><td class="num">${fmt(r.ex_alunos_linkedin)}</td><td class="num">${fmt(r.profissionais)}</td></tr>`).join('')}</tbody></table></div></details>`;
- return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t().scatT}">${g}${dots}</svg>${legend()}${table}`;
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t().scatT}">${g}${dots}</svg><p class="legend">${t().scatNote}</p>${legend()}${table}`;
 }
 const Q={n:0,score:0,round:null,done:false,started:false};
 const shuf=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
@@ -370,9 +382,10 @@ function render(){
 }
 document.querySelector('.lang').onclick=e=>{if(e.target.dataset.l){L=e.target.dataset.l;localStorage.setItem('lang',L);render()}};
 const tip=document.getElementById('tip');
-function showTip(c,x,y){tip.innerHTML=c.dataset.tip;tip.style.display='block';tip.style.left=Math.min(x+12,innerWidth-220)+'px';tip.style.top=(y+12)+'px'}
+function placeTip(x,y){tip.style.left=Math.max(8,Math.min(x+12,innerWidth-228))+'px';tip.style.top=(y+54>innerHeight?Math.max(8,y-58):y+12)+'px'}
+function showTip(c,x,y){tip.innerHTML=c.dataset.tip;tip.style.display='block';placeTip(x,y)}
 document.addEventListener('pointerover',e=>{const c=e.target.closest&&e.target.closest('circle[data-tip]');if(c)showTip(c,e.clientX,e.clientY);else tip.style.display='none'});
-document.addEventListener('pointermove',e=>{if(tip.style.display==='block'){tip.style.left=Math.min(e.clientX+12,innerWidth-220)+'px';tip.style.top=(e.clientY+12)+'px'}});
+document.addEventListener('pointermove',e=>{if(tip.style.display==='block')placeTip(e.clientX,e.clientY)});
 document.addEventListener('focusin',e=>{const c=e.target.closest&&e.target.closest('circle[data-tip]');if(c){const r=c.getBoundingClientRect();showTip(c,r.left,r.bottom)}});
 document.addEventListener('focusout',()=>tip.style.display='none');
 render();

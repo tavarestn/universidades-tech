@@ -1,1 +1,70 @@
-PLACEHOLDER_SLOPE
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slope: volume vs intensidade</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;background:#0D2619;color:#E8F1EA;margin:0;padding:32px 16px}
+.wrap{max-width:780px;margin:0 auto}
+h1{font-size:30px;margin:0 0 8px;font-weight:800}
+.sub{color:#9DB3A4;margin:0 0 24px;font-size:14.5px}
+svg{width:100%;height:auto;display:block;background:#0a1f14;border-radius:12px;padding:8px}
+.legend{display:flex;gap:20px;font-size:13px;color:#9DB3A4;margin-top:14px}
+.legend i{display:inline-block;width:28px;height:3px;margin-right:8px;vertical-align:middle;border-radius:2px}
+.up{background:#C5F03A}
+.down{background:#F0B83A}
+a{color:#C5F03A}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Slope: volume vs intensidade</h1>
+<p class="sub">Posição no volume (com bancos) → posição na intensidade sem bancos e com FGV separada. Linha verde sobe. Linha amarela desce. Menor número é melhor.</p>
+
+<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg">
+  <text x="100" y="28" fill="#9DB3A4" font-size="13" text-anchor="middle">Volume (com bancos)</text>
+  <text x="600" y="28" fill="#9DB3A4" font-size="13" text-anchor="middle">Intensidade (sem bancos)</text>
+
+  <line x1="140" y1="200" x2="560" y2="55" stroke="#C5F03A" stroke-width="3"/>
+  <text x="125" y="204" fill="#E8F1EA" font-size="12" text-anchor="end">Insper 13º</text>
+  <text x="575" y="59" fill="#C5F03A" font-size="12" font-weight="700">1º · 369</text>
+
+  <line x1="140" y1="155" x2="560" y2="85" stroke="#C5F03A" stroke-width="2.5"/>
+  <text x="125" y="159" fill="#E8F1EA" font-size="12" text-anchor="end">PUCRS 9º</text>
+  <text x="575" y="89" fill="#C5F03A" font-size="12">2º · 273</text>
+
+  <line x1="140" y1="260" x2="560" y2="115" stroke="#C5F03A" stroke-width="2.5"/>
+  <text x="125" y="264" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-Rio 19º</text>
+  <text x="575" y="119" fill="#C5F03A" font-size="12">3º · 229</text>
+
+  <line x1="140" y1="175" x2="560" y2="145" stroke="#C5F03A" stroke-width="2"/>
+  <text x="125" y="179" fill="#E8F1EA" font-size="12" text-anchor="end">PUC-SP 11º</text>
+  <text x="575" y="149" fill="#C5F03A" font-size="12">4º · 214</text>
+
+  <line x1="140" y1="410" x2="560" y2="175" stroke="#C5F03A" stroke-width="2.5"/>
+  <text x="125" y="414" fill="#E8F1EA" font-size="12" text-anchor="end">ITA 34º</text>
+  <text x="575" y="179" fill="#C5F03A" font-size="12">5º · 177</text>
+
+  <line x1="140" y1="125" x2="560" y2="255" stroke="#F0B83A" stroke-width="2"/>
+  <text x="125" y="129" fill="#E8F1EA" font-size="12" text-anchor="end">USP 7º</text>
+  <text x="575" y="259" fill="#F0B83A" font-size="12">11º · 126</text>
+
+  <line x1="140" y1="75" x2="560" y2="385" stroke="#F0B83A" stroke-width="3"/>
+  <text x="125" y="79" fill="#E8F1EA" font-size="12" text-anchor="end">Estácio 2º</text>
+  <text x="575" y="389" fill="#F0B83A" font-size="12" font-weight="700">33º · 13</text>
+
+  <line x1="140" y1="100" x2="560" y2="420" stroke="#F0B83A" stroke-width="2.5"/>
+  <text x="125" y="104" fill="#E8F1EA" font-size="12" text-anchor="end">Anhanguera 5º</text>
+  <text x="575" y="424" fill="#F0B83A" font-size="12">34º · 11</text>
+</svg>
+
+<div class="legend">
+<span><i class="up"></i> sobe na intensidade</span>
+<span><i class="down"></i> desce na intensidade</span>
+</div>
+<p class="sub" style="margin-top:18px">Intensidade = estoque de várias gerações ÷ fluxo de um ano. Não é taxa de emprego.<br>
+Fonte: <a href="https://tavarestn.github.io/universidades-tech/">universidades-tech</a> · menções agregadas, não pessoas únicas</p>
+</div>
+</body>
+</html>

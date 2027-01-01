@@ -28,7 +28,7 @@ An open study built on a **complete matrix of 35 universities by 28 companies**:
 
 Intensity divides a stock of professionals from many generations by one year of graduates. It is not the share of a class employed. We therefore publish two denominators: target fields and all graduates. Without banks, the top changes from Insper, PUCRS, PUC-Rio, PUC-SP and ITA to Insper 275, ITA 177, FEI 158, PUCRS 141 and Mauá 137.
 
-FGV is separate in adjusted readings because its page counts MBAs, short courses and several schools: 447 LinkedIn alumni per yearly graduate. ITA 105, PUCRS 99, FEI 89, Insper 73 and PUC-Rio 71 carry a warning, with no silent exclusion. The median across the 35 is about 31.
+FGV is separate in adjusted readings because its page counts MBAs, short courses and several schools: 447 LinkedIn alumni per yearly graduate. ITA 105, PUCRS 99, FEI 89, Insper 73, PUC-Rio 71 and PUC-SP 66 carry a warning, with no silent exclusion. The median across the 35 is about 31.
 
 ## External sources
 

@@ -28,7 +28,7 @@ Estudo aberto com uma **matriz completa de 35 universidades por 28 empresas**: c
 
 Intensidade divide um estoque de profissionais de várias gerações pelo fluxo de formados de um ano. Não é percentual de uma turma empregada. Por isso publicamos duas réguas: áreas-alvo e todos os formados. Sem bancos, o topo muda de Insper, PUCRS, PUC-Rio, PUC-SP e ITA para Insper 275, ITA 177, FEI 158, PUCRS 141 e Mauá 137.
 
-A FGV fica separada nas leituras ajustadas porque a página soma MBA, cursos curtos e várias escolas: 447 ex-alunos no LinkedIn por formado anual. ITA 105, PUCRS 99, FEI 89, Insper 73 e PUC-Rio 71 recebem alerta, sem exclusão silenciosa. A mediana das 35 é cerca de 31.
+A FGV fica separada nas leituras ajustadas porque a página soma MBA, cursos curtos e várias escolas: 447 ex-alunos no LinkedIn por formado anual. ITA 105, PUCRS 99, FEI 89, Insper 73, PUC-Rio 71 e PUC-SP 66 recebem alerta, sem exclusão silenciosa. A mediana das 35 é cerca de 31.
 
 ## Fontes externas
 

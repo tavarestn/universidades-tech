@@ -12,8 +12,8 @@ An open study built on a **complete matrix of 35 universities by 28 companies**:
 
 ## Three questions, three elites
 
-1. **Volume:** who appears most across the 28 companies? FGV 21,048, Estácio 17,852, then Unip, Uninove, Anhanguera, Mackenzie and USP 10,440.
-2. **Intensity:** without traditional banks and with FGV shown separately, who appears most per 100 yearly target-field graduates in INEP? Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214, ITA 177, FEI 158, Mauá 155, Unicamp 146, Mackenzie 135, FIAP 128 and USP 126, in 11th.
+1. **Volume:** who appears most across the 28 companies? FGV 21,048, Estácio 17,852, then Unip, Uninove, Anhanguera, Mackenzie and USP 10,440. **The 3 traditional banks account for 50.6% of total mentions; any overall sum is dominated by banks.** Mentions are aggregate self-reports, not unique people.
+2. **Intensity (stock/flow):** without traditional banks and with FGV shown separately, who appears most per 100 yearly target-field graduates in INEP? Insper 369, PUCRS 273, PUC-Rio 229, PUC-SP 214, ITA 177, FEI 158, Mauá 155, Unicamp 146, Mackenzie 135, FIAP 128 and USP 126, in 11th. Numerator is a multi-generation stock; denominator is one year of flow. Not a class employment rate.
 3. **Destination:** UFABC has 67.1% of its mentions at traditional banks, Mackenzie 60.2% and FEI 59.6%. At the other end, IME has 12.0%, UFMG 14.9% and PUC-Rio 16.5%.
 
 ## What the complete matrix corrects

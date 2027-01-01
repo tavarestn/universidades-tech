@@ -171,9 +171,9 @@ def main():
         (out / legado).unlink(missing_ok=True)
     # Gráficos de compartilhamento usam a matriz completa. O ajustado exclui
     # bancos tradicionais e separa a FGV, como a história principal.
-    grafico_ranking(mat, "profissionais", "Matriz completa: profissionais nas 28 empresas (volume)", out / "ranking_bruto.png")
+    grafico_ranking(mat, "profissionais", "Volume nas 28 empresas (3 bancos = 50,6% do total; menções agregadas)", out / "ranking_bruto.png")
     ajustado = mat[~mat["pagina_nao_comparavel"]] if "pagina_nao_comparavel" in mat else mat
-    grafico_ranking(ajustado, "tech_fintech_por_100_formados", "Sem bancos: profissionais por 100 formados/ano nas áreas-alvo (FGV separada)", out / "ranking_ajustado.png")
+    grafico_ranking(ajustado, "tech_fintech_por_100_formados", "Intensidade (estoque/fluxo): sem bancos, FGV separada, por 100 formados/ano áreas-alvo", out / "ranking_ajustado.png")
     print(f"OK: matriz {len(longa)} células, {len(mat)} universidades; histórico top 5 com {linhas_historicas} linhas.")
 
 

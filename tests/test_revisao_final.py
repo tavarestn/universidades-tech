@@ -168,3 +168,11 @@ def test_ancoras_nao_ficam_sob_menu_fixo():
     # toda ancora do menu existe na pagina
     for ancora in ("conclusoes","amostra","ranking-sec","exploradores","destino","geografia","downloads","metodo"):
         assert f"#{ancora}" in html and f'id="{ancora}"' in html, ancora
+
+
+def test_grok_review_qualifiers_in_same_frame():
+    html=(ROOT/"docs"/"index.html").read_text(encoding="utf-8")
+    for phrase in ["50,6% desse total","estoque/fluxo","Não é taxa de emprego de turma","50.6% of that total","stock/flow","not a class employment rate"]:
+        assert phrase in html
+    for bait in ["USP fica em 11º","USP is 11th","três elites","three different elites"]:
+        assert bait not in html

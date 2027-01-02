@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from universidades_tech import externos, metrics  # noqa: E402
 from universidades_tech.load import load  # noqa: E402
 
-VERDE, LIMA, CINZA = "#0D2619", "#C5F03A", "#8A9A90"
+PRETO, GRAFITE, FUNDO, EIXO = "#111111", "#59595E", "#FAFAF7", "#3A3A3D"
 CATS = {"big_tech": "Big techs", "tech_br": "Techs brasileiras", "fintech": "Fintechs", "banco_tradicional": "Bancos tradicionais"}
 
 
@@ -37,14 +37,20 @@ def _csv(df, caminho):
 def grafico_ranking(r, campo, titulo, arquivo):
     r = r.dropna(subset=[campo]).nlargest(15, campo).iloc[::-1]
     fig, ax = plt.subplots(figsize=(8, 6), dpi=150)
-    cores = [LIMA if t == "publica" else CINZA for t in r["tipo"]]
+    fig.patch.set_facecolor(FUNDO)
+    ax.set_facecolor(FUNDO)
+    cores = [PRETO if t == "publica" else GRAFITE for t in r["tipo"]]
     ax.barh(r["sigla"], r[campo], color=cores)
-    ax.set_title(titulo, loc="left", fontsize=12, color=VERDE, fontweight="bold")
+    ax.set_title(titulo, loc="left", fontsize=12, color=PRETO, fontweight="bold")
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    ax.text(1, -0.08, "verde-limão = pública · cinza = privada", transform=ax.transAxes, ha="right", fontsize=8, color=CINZA)
+    for s in ("left", "bottom"):
+        ax.spines[s].set_color(EIXO)
+    ax.tick_params(axis="x", colors=EIXO, labelcolor=EIXO)
+    ax.tick_params(axis="y", colors=EIXO, labelcolor=PRETO)
+    ax.text(1, -0.08, "preto = pública · grafite = privada", transform=ax.transAxes, ha="right", fontsize=8, color=GRAFITE)
     fig.tight_layout()
-    fig.savefig(arquivo)
+    fig.savefig(arquivo, facecolor=FUNDO)
     plt.close(fig)
 
 

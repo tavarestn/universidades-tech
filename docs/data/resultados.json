@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "gerado_em": "2027-01-01",
+  "gerado_em": "2027-01-02",
   "coleta_principal": "matriz_completa_35x28",
   "coleta_historica": "top5_por_empresa",
   "historico": {

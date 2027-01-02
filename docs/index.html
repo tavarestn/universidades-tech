@@ -60,16 +60,36 @@ caption{text-align:left;font-weight:600;padding:8px 6px}.heat td{text-align:cent
 .logochip .logobox img{max-width:20px;max-height:20px}
 .logochip .logobox .init{font-size:9.5px}
 html[lang="en"] [data-lang="pt"]{display:none!important}html[lang^="pt"] [data-lang="en"]{display:none!important}
+.band{background-color:#111111;background-image:linear-gradient(180deg,rgba(17,17,17,.78),rgba(17,17,17,.86) 55%,rgba(17,17,17,.92)),url("img/praca-relogio-usp.svg");background-size:cover;background-position:center 30%;background-repeat:no-repeat;color:#FAFAF7}
+.band-in{max-width:920px;margin:0 auto;padding:24px 18px 28px}
+.band .top a{color:#FAFAF7}
+.band .lang button{color:#FAFAF7;border-color:rgba(250,250,247,.55)}
+.band .lang button.on{background:#FAFAF7;color:#111111;border-color:#FAFAF7}
+.band h1{color:#FAFAF7;margin:26px 0 12px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.band h1 em{color:#FAFAF7;border-bottom:4px solid #8A5A00}
+.band .lead{color:#EDEDE8;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.bandstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0 2px}
+.bandstats div{background:rgba(17,17,17,.55);border:1px solid rgba(250,250,247,.38);border-radius:14px;padding:14px}
+.bandstats b{display:block;font-size:26px;color:#FAFAF7}
+.bandstats span{font-size:12.5px;color:#EDEDE8}
+.band .credit{margin:14px 0 0;text-align:right;font-size:11px;color:#D8D8D2}
+.bandh{background-color:#111111;background-image:linear-gradient(180deg,rgba(17,17,17,.82),rgba(17,17,17,.88)),url("img/praca-relogio-usp.svg");background-size:cover;background-position:center 58%;background-repeat:no-repeat;color:#FAFAF7;border-radius:14px;padding:30px 20px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+@media(max-width:640px){.band-in{padding:20px 12px 24px}.bandstats{grid-template-columns:1fr 1fr}.bandh{padding:24px 16px}}
 </style>
 <script>try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lang")||(navigator.language||"pt").slice(0,2);document.documentElement.lang=l==="en"?"en":"pt-BR"}catch(e){}</script>
 </head>
 <body>
-<main id="conteudo">
-<a class="skip" data-lang="pt" href="#conclusoes">Pular para conclusões</a><a class="skip" data-lang="en" href="#conclusoes">Skip to conclusions</a>
+<header class="band"><div class="band-in">
 <div class="top"><a href="https://github.com/tavarestn/universidades-tech">github.com/tavarestn/universidades-tech</a>
 <div class="lang" role="group" aria-label="Language / Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div></div>
 <h1 id="h1">De onde vêm os profissionais das <em>big techs</em>, <em>fintechs</em> e bancos no Brasil</h1>
 <p class="lead" id="lead">Contamos 35 universidades em cada uma das 28 empresas. A página separa três perguntas: volume, intensidade em relação ao tamanho e destino por tipo de empresa.</p>
+<div class="bandstats" data-lang="pt" aria-label="Números da amostra"><div><b>35 × 28</b><span>universidades por empresas</span></div><div><b>980</b><span>células contadas, sem top 5</span></div><div><b>166.627</b><span>menções agregadas, não pessoas únicas</span></div><div><b>30/12/2026</b><span>data da matriz no LinkedIn, filtro Brasil</span></div></div>
+<div class="bandstats" data-lang="en" aria-label="Sample numbers"><div><b>35 × 28</b><span>universities by companies</span></div><div><b>980</b><span>cells counted, no top-5 cut</span></div><div><b>166,627</b><span>aggregate mentions, not unique people</span></div><div><b>30/12/2026</b><span>matrix date on LinkedIn, Brazil filter</span></div></div>
+<p class="credit"><span data-lang="pt">Foto: vista aérea da Praça do Relógio, na USP</span><span data-lang="en">Photo: aerial view of Praça do Relógio, at USP</span></p>
+</div></header>
+<main id="conteudo">
+<a class="skip" data-lang="pt" href="#conclusoes">Pular para conclusões</a><a class="skip" data-lang="en" href="#conclusoes">Skip to conclusions</a>
 <div class="card warn" id="warn"><b>Como ler sem cair na armadilha.</b> A base principal é a <b>matriz completa 35 x 28</b>. Os números são menções agregadas do LinkedIn (autorrelato, não pessoas únicas). Os 3 bancos tradicionais respondem por ~50,6% do total. Intensidade é estoque de várias gerações ÷ fluxo de um ano. Amostra intencional, 18/35 em SP. FGV e outras têm risco de página agregada.</div>
 <p class="sub" data-lang="pt"><a href="relatorio-1pagina.html">Relatório de 1 página</a> · <a href="nao-e-o-que-parece.html">Não é o que parece</a> · <a href="slope-visual.html">Slope visual</a> · <a href="slope-linhas.html">Slope de linhas</a> · <a href="tres-elites.html">Três elites</a> · <a href="cards-hero.html">Cards</a></p><p class="sub" data-lang="en"><a href="relatorio-1pagina.html?lang=en">One-page report</a> · <a href="nao-e-o-que-parece.html?lang=en">Not what it seems</a> · <a href="slope-visual.html?lang=en">Visual slope</a> · <a href="slope-linhas.html?lang=en">Line slope</a> · <a href="tres-elites.html?lang=en">Three elites</a> · <a href="cards-hero.html?lang=en">Cards</a></p>
 <div class="grid" style="margin:18px 0" data-lang="pt">
@@ -342,7 +362,7 @@ function spotlight(){
  const picks=[['Itaú Unibanco','Quem aparece mais no Itaú?'],['Google','Quem aparece mais no Google?'],['Nubank','Quem aparece mais no Nubank?'],['Mercado Livre','Quem aparece mais no Mercado Livre?'],['Microsoft','Quem aparece mais na Microsoft?'],['Bradesco','Quem aparece mais no Bradesco?']];
  const cards=picks.map(([e,q])=>{const rows=longa().filter(r=>r.empresa===e).sort((a,b)=>b.profissionais-a.profissionais).slice(0,3);
  return `<div class="spotcard"><div class="cohead">${logoBox(e)}<div><h3>${esc(e)}</h3><p class="q">${L==='pt'?q:`Who shows up most at ${e}?`}</p></div></div>${rows.map(r=>`<div class="srow"><b>${esc(name(r.sigla))}</b><span class="n">${fmt(r.profissionais)}<small>${fmt(r.pct_das_mencoes_matriz_empresa,1)}% ${t().ofMatrix}</small></span></div>`).join('')}<p class="legend"><a href="#exploradores" data-co="${esc(e)}">${L==='pt'?'Ver as 35 nesta empresa':'See all 35 at this company'}</a></p></div>`}).join('');
- return `<h2>${L==='pt'?'A curiosidade em 30 segundos':'The curiosity in 30 seconds'}</h2><p class="sub">${L==='pt'?'Seis empresas, seis retratos diferentes. Os números são menções às 35 universidades da amostra em cada empresa, não ao quadro inteiro, e não são pessoas únicas. Toque numa empresa para abrir o explorador completo dela.':'Six companies, six different pictures. The numbers are mentions to the 35 sampled universities at each company, not the whole workforce, and they are not unique people. Tap a company to open its full explorer.'}</p><div class="spot">${cards}</div>`;
+ return `<h2 class="bandh">${L==='pt'?'A curiosidade em 30 segundos':'The curiosity in 30 seconds'}</h2><p class="sub">${L==='pt'?'Seis empresas, seis retratos diferentes. Os números são menções às 35 universidades da amostra em cada empresa, não ao quadro inteiro, e não são pessoas únicas. Toque numa empresa para abrir o explorador completo dela.':'Six companies, six different pictures. The numbers are mentions to the 35 sampled universities at each company, not the whole workforce, and they are not unique people. Tap a company to open its full explorer.'}</p><div class="spot">${cards}</div>`;
 }
 function logowall(){
  const companies=[...new Set(longa().map(r=>r.empresa))].sort();
